@@ -34,7 +34,10 @@ class CreatorEvidenceAdmission(unittest.TestCase):
     def test_real_reviewed_bundle_bytes_are_preserved(self):
         run = self.build(self.source)
         self.assertEqual(run.returncode, 0, run.stderr)
-        self.assertEqual(self.bundle.read_bytes(), self.before)
+        # Git may check out the tracked JSON with CRLF on Windows. The
+        # generator's canonical UTF-8 output always uses LF.
+        expected = self.before.replace(b"\r\n", b"\n")
+        self.assertEqual(self.bundle.read_bytes(), expected)
 
     def test_same_creator_can_have_separately_scoped_projects(self):
         data = copy.deepcopy(self.source)
