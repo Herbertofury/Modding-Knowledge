@@ -75,3 +75,24 @@ links official API documentation and tests synthetic responses for distinguishin
 file-version requirements, DLC groups, and materialized candidates. It is not a
 supported provider client, an admission decision, or a live collector. It does not
 change the catalog, fetch anything, or recommend or install mods.
+
+### Read the recorded Modrinth team for an exact project
+
+```sh
+cargo run --locked --example query -- FILE modrinth:project:AANobbMI --modrinth-project-creators
+```
+
+This additive read-only view returns only memberships for the exact,
+case-sensitive project ID, verified project/team observation, and immutable
+Modrinth account IDs. It applies the current publication and retention policy
+and checks the canonical account and team URLs before returning their evidence.
+Membership rows must come from the same observation time as the project team.
+Same display names do not merge accounts. The result is bounded at 100
+memberships; an ambiguous or oversized result is not silently truncated.
+
+`partial` means at least one recorded public team membership, not sole
+authorship, complete team coverage, current provider state, or an inferred
+cross-platform identity. `unknown` means no qualifying evidence is available
+(for example, absent, withdrawn, inconsistent or out of scope), not that the
+project has no creators. This command does not fetch the provider or modify
+the database. Existing generic and predicate queries are unchanged.
