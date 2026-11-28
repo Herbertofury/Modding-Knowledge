@@ -33,3 +33,15 @@ Bethesda runtime/storefront facts remain provider-declared and version-specific,
 ## Verification
 
 Actual Rust Store import, duplicate replay and reopened field-by-field equality passed for all 164 observations. Python read-only verification independently confirms exact manifest equality, no FK violations and integrity `ok`. Reusing the output path was rejected and its SHA256 remained identical. Six Rust unit/example tests and strict Clippy passed before this local integration; final aggregate rerun is recorded separately. No remote publication, native UI, live condition evaluation, full data coverage or game acceptance claimed.
+
+
+## Modrinth creator-link publication gate
+
+The offline bundle builder verifies every retained creator membership against its
+exact policy-approved project ID and the project’s declared team, the canonical
+provider endpoints, the creator’s stable account-profile URL, and the shared
+observation time. Duplicate memberships of the same project and account refuse
+the bundle before replacing the existing output. The same account may still have
+independently scoped rows for several projects. Titles and usernames do not
+establish identity or sole authorship. This checks consistency of retained
+public metadata, not new provider facts or full creator coverage.
