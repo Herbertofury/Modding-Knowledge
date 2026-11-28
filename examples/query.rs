@@ -56,6 +56,16 @@ impl ModProjection {
 
 fn main() -> Result<()> {
     let args: Vec<String> = std::env::args().collect();
+    if let [database, project, flag] = &args[1..]
+        && flag == "--modrinth-project-creators"
+    {
+        let store = Store::open_read_only(database)?;
+        println!(
+            "{}",
+            serde_json::to_string_pretty(&store.modrinth_project_creators(project)?)?
+        );
+        return Ok(());
+    }
     let (database, entity, offset, selection) = match &args[1..] {
         [db, entity] => (db, entity, 0, Selection::All),
         [db, entity, flag] if flag == "--loot-relations" => {
@@ -97,7 +107,7 @@ fn main() -> Result<()> {
         ),
         _ => {
             return Err(
-                "Usage: query DATABASE ENTITY_ID [OFFSET] [--predicate EXACT_PREDICATE | --loot-relations | --loot-fallout4-relations | --mod-relations | --mod-relations-v2]".into()
+                "Usage: query DATABASE ENTITY_ID [OFFSET] [--predicate EXACT_PREDICATE | --loot-relations | --loot-fallout4-relations | --mod-relations | --mod-relations-v2] or query DATABASE EXACT_MODRINTH_PROJECT --modrinth-project-creators".into()
             );
         }
     };
