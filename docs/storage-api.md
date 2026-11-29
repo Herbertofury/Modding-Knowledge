@@ -96,3 +96,14 @@ cross-platform identity. `unknown` means no qualifying evidence is available
 (for example, absent, withdrawn, inconsistent or out of scope), not that the
 project has no creators. This command does not fetch the provider or modify
 the database. Existing generic and predicate queries are unchanged.
+
+### Nasuno Skyrim SE SMP source observations
+
+The reviewed bundle preserves [Nasuno's creator catalog](https://nasunosakuragawa.blogspot.com/) and three source-backed SMP records: [Vanilla Nocturnal](https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html), [Osare Culort](https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html), and the [Mage's Daily Outfit SMP patch](https://nasunosakuragawa.blogspot.com/2025/09/mages-daily-outfit-smp-patch.html). The last is a separately credited patch, not the Nexus project's parent outfit.
+
+```sh
+cargo run --locked --example query -- FILE blogger:creator:nasunosakuragawa
+cargo run --locked --example query -- FILE blogger:skyrim-se:mod:osare-culort-outfit-smp --mod-relations-v2
+```
+
+The creator query links to each recorded project. The project query without a flag includes source-linked variants and acquisition pages, with report/download counts and game runtime compatibility unknown. The Relations query separates author-listed requirements from optional entries. These are partial observations: historical variants can differ, file access was not verified, and no file is downloaded or installed by these queries.
