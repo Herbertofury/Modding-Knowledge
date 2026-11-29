@@ -33,12 +33,12 @@ class DistributorPacks(unittest.TestCase):
             admit_distributor_packs(self.base, self.root)
         self.assertEqual(self.base, before)
 
-    def test_exact_two_packs_and_windows_line_endings(self):
+    def test_exact_packs_and_windows_line_endings(self):
         expected = copy.deepcopy(self.base)
         admit_distributor_packs(expected, self.root)
-        self.assertEqual((len(expected['entities']),len(expected['observations'])), (67,177))
+        self.assertEqual((len(expected['entities']),len(expected['observations'])), (72,194))
         self.assertEqual(set(expected['games']), {'skyrim-se','sims4'})
-        self.assertEqual(len(expected['sources']),4)
+        self.assertEqual(len(expected['sources']),7)
         for name in PINS:
             file=self.root/'data'/name
             lf = file.read_bytes().replace(b'\r\n', b'\n')
@@ -66,8 +66,8 @@ class DistributorPacks(unittest.TestCase):
         self.base['entities']=[prior.copy()]
         admit_distributor_packs(self.base,self.root)
         self.assertEqual([x for x in self.base['entities'] if x['id']==prior['id']],[prior])
-        self.assertEqual(len(self.base['entities']),67)
-        self.assertEqual(len(self.base['observations']),177)
+        self.assertEqual(len(self.base['entities']),72)
+        self.assertEqual(len(self.base['observations']),194)
 
     def test_casefold_collision_and_exact_observation_collision_fail_closed(self):
         old={'id':'github:creator:POWEROF3','kind':'creator','game_id':'skyrim-se','name':'unknown'}

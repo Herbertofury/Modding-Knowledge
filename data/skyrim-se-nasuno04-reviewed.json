@@ -1,0 +1,277 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Standalone factual creator and Skyrim Special Edition HDT-SMP project observations. Source-scoped versions and variants, not current runtime acceptance, file inspection, download permission, or complete catalog.",
+  "games": {
+    "skyrim-se": "Skyrim Special Edition"
+  },
+  "sources": {
+    "nasuno04-public-blog": "https://nasunosakuragawa.blogspot.com/",
+    "nasuno04-public-video-channel": "https://www.youtube.com/channel/UCkOZ0Z6uqayo-2hN8dDiY1w",
+    "nexus-skyrimse-mages-daily-outfit-credit": "https://www.nexusmods.com/skyrimspecialedition/mods/155656"
+  },
+  "entities": [
+    {
+      "id": "blogger:creator:nasunosakuragawa",
+      "game_id": "skyrim-se",
+      "kind": "creator",
+      "name": "なすの (nasuno04)",
+      "source_id": "nasuno04-public-blog"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Vanilla Nocturnal SMP",
+      "source_id": "nasuno04-public-blog"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:osare-culort-outfit-smp",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Osare Culort Outfit SMP",
+      "source_id": "nasuno04-public-blog"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Mage's Daily Outfit SMP Patch",
+      "source_id": "nasuno04-public-blog"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:155656",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Mage's Daily Outfit",
+      "source_id": "nexus-skyrimse-mages-daily-outfit-credit"
+    }
+  ],
+  "observations": [
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-23:creator_website",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/",
+      "predicate": "creator_website",
+      "value": "https://nasunosakuragawa.blogspot.com/",
+      "observed_unix": 1795457880,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-23:creator_public_social_link",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/",
+      "predicate": "creator_public_social_link",
+      "value": "https://x.com/nasuno04 (the public blog links the matching twitter.com handle).",
+      "observed_unix": 1795457880,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-23:creator_public_channel",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-video-channel",
+      "source_url": "https://www.youtube.com/channel/UCkOZ0Z6uqayo-2hN8dDiY1w",
+      "predicate": "creator_public_channel",
+      "value": "https://www.youtube.com/channel/UCkOZ0Z6uqayo-2hN8dDiY1w (public channel uses @nasuno04 and identifies Skyrim/HDT-SMP work).",
+      "observed_unix": 1795457880,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-23:creator_discovery_scope",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/",
+      "predicate": "creator_discovery_scope",
+      "value": "Skyrim Special Edition HDT-SMP outfit and physics patches. Public titles for review: Ziitch Sexy Onepiece 2 SMP, Osare Culort Outfit SMP, Noble Knight Armor, Vanilla DLC1 Dawnguard SMP Patch, and Mage’s Daily Outfit SMP Patch. These are selected discovery leads, not a complete list or verified files, versions, requirements, licenses or compatibility.",
+      "observed_unix": 1795457880,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-23:credited_patch_attribution",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nexus-skyrimse-mages-daily-outfit-credit",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/155656",
+      "predicate": "credited_patch_attribution",
+      "value": "The upstream Mage’s Daily Outfit credits nasuno04 for the Mage’s Daily Outfit SMP Patch only; it does not establish authorship of the base mod or a verified Nexus account.",
+      "observed_unix": 1795457880,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-29:vanilla-nocturnal-smp:reviewed.project_link",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html",
+      "predicate": "reviewed.project_link",
+      "value": "{\"project_id\":\"blogger:skyrim-se:mod:vanilla-nocturnal-smp\",\"relationship\":\"creator-posted replacer\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-3",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp:2026-11-29:vanilla-nocturnal-smp:reviewed.project_attribution",
+      "entity_id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html",
+      "predicate": "reviewed.project_attribution",
+      "value": "{\"creator_id\":\"blogger:creator:nasunosakuragawa\",\"project\":{\"name\":\"Vanilla Nocturnal SMP\",\"url\":\"https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html\",\"post_date\":\"2024-07-02\",\"version_label\":\"0-3\",\"attribution\":\"creator-posted replacer\",\"acquisition\":[{\"url\":\"https://drive.google.com/file/d/1xGpZNbiP0CxhaZf2kpipfTH_ivt9ZxR5/view\",\"variant\":\"Vanilla / ENB 0-3\",\"status\":\"source-listed; Drive view showed sign-in; bytes and access unknown\"},{\"url\":\"https://drive.google.com/file/d/1ONpyjZzUxHfSFGTblT7BY5AsnneuGsw9/view\",\"variant\":\"Community Shaders PBR 0-3\",\"status\":\"source-listed; Drive view showed sign-in; bytes and access unknown\"},{\"url\":\"https://drive.google.com/file/d/1FrH36pMck9hOk2CsGtE3AWMkI3CCppMr/view\",\"variant\":\"legacy 0-2 (3BA/BHUNP)\",\"status\":\"source-listed; Drive view showed sign-in; bytes and access unknown\"}],\"bug_count\":null,\"download_count\":null,\"runtime_compatibility\":\"unknown\"}}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-3",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp:2026-11-29:vanilla-nocturnal-smp:mod.relationships.v1",
+      "entity_id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html",
+      "predicate": "mod.relationships.v1",
+      "value": "{\"version\":1,\"review\":\"reviewed\",\"coverage\":{\"required\":\"partial\",\"optional\":\"partial\"},\"none_evidence\":{},\"relationships\":[{\"target_id\":null,\"label\":\"Faster HDT-SMP\",\"relation\":\"required\",\"raw_relation\":\"FSMP 4+\",\"version_constraint\":\"4+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"FSMP 4+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"XP32 Maximum Skeleton Special Extended\",\"relation\":\"required\",\"raw_relation\":\"XPMSE 4.71+\",\"version_constraint\":\"4.71+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"XPMSE 4.71+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"CBBE 3BA\",\"relation\":\"required\",\"raw_relation\":\"3BA\",\"version_constraint\":null,\"condition\":\"For the current listing; not carried back to the legacy variant.\",\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"3BA\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"BodySlide / Outfit Studio\",\"relation\":\"optional\",\"raw_relation\":\"BodySlide / OutfitStudio (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"BodySlide / OutfitStudio (Option)\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"Community Shaders\",\"relation\":\"optional\",\"raw_relation\":\"Community Shaders (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"Community Shaders (Option)\",\"location\":\"listing requirements\"}}]}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-3",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-29:osare-culort-outfit-smp:reviewed.project_link",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html",
+      "predicate": "reviewed.project_link",
+      "value": "{\"project_id\":\"blogger:skyrim-se:mod:osare-culort-outfit-smp\",\"relationship\":\"creator-posted SMP adaptation; source outfit credited separately to anano\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:osare-culort-outfit-smp:2026-11-29:osare-culort-outfit-smp:reviewed.project_attribution",
+      "entity_id": "blogger:skyrim-se:mod:osare-culort-outfit-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html",
+      "predicate": "reviewed.project_attribution",
+      "value": "{\"creator_id\":\"blogger:creator:nasunosakuragawa\",\"project\":{\"name\":\"Osare Culort Outfit SMP\",\"url\":\"https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html\",\"post_date\":\"2026-07-30\",\"version_label\":\"0-1\",\"attribution\":\"creator-posted SMP adaptation; source outfit credited separately to anano\",\"acquisition\":[{\"url\":\"https://drive.google.com/file/d/1lZC1BDpMjt0xuA9wy8JHXN7eS2DJkUZD/view\",\"variant\":\"Vanilla / ENB\",\"status\":\"source-listed; Drive view showed sign-in; bytes and access unknown\"},{\"url\":\"https://drive.google.com/file/d/1jfVpmDBtjKFEUgSbNfdbpfQDHPO-sQG0/view\",\"variant\":\"Community Shaders PBR\",\"status\":\"source-listed; Drive view showed sign-in; bytes and access unknown\"}],\"bug_count\":null,\"download_count\":null,\"runtime_compatibility\":\"unknown\"}}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:osare-culort-outfit-smp:2026-11-29:osare-culort-outfit-smp:mod.relationships.v1",
+      "entity_id": "blogger:skyrim-se:mod:osare-culort-outfit-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html",
+      "predicate": "mod.relationships.v1",
+      "value": "{\"version\":1,\"review\":\"reviewed\",\"coverage\":{\"required\":\"partial\",\"optional\":\"partial\"},\"none_evidence\":{},\"relationships\":[{\"target_id\":null,\"label\":\"Faster HDT-SMP\",\"relation\":\"required\",\"raw_relation\":\"FSMP 4+\",\"version_constraint\":\"4+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"FSMP 4+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"XP32 Maximum Skeleton Special Extended\",\"relation\":\"required\",\"raw_relation\":\"XPMSE 4.71+\",\"version_constraint\":\"4.71+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"XPMSE 4.71+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"CBBE 3BA\",\"relation\":\"optional\",\"raw_relation\":\"3BA (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"3BA (Option)\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"BodySlide / Outfit Studio\",\"relation\":\"optional\",\"raw_relation\":\"BodySlide / OutfitStudio (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"BodySlide / OutfitStudio (Option)\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"Community Shaders\",\"relation\":\"optional\",\"raw_relation\":\"Community Shaders (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"Community Shaders (Option)\",\"location\":\"listing requirements\"}}]}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp:2026-11-29:vanilla-nocturnal-smp:reviewed.variant_setup_note",
+      "entity_id": "blogger:skyrim-se:mod:vanilla-nocturnal-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2024/07/vanilla-nocturnal-smp-0-2-3ba-bhunpv4.html",
+      "predicate": "reviewed.variant_setup_note",
+      "value": "{\"variant\":\"Community Shaders PBR\",\"tool\":\"PGPatcher\",\"guidance\":\"Author says the PBR variant is already usable and should not go through PGPatcher.\",\"scope\":\"PBR build only; not a blanket tool conflict or verified runtime result.\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-3",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:osare-culort-outfit-smp:2026-11-29:osare-culort-outfit-smp:reviewed.variant_setup_note",
+      "entity_id": "blogger:skyrim-se:mod:osare-culort-outfit-smp",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2026/07/osare-culort-outfit-smp.html",
+      "predicate": "reviewed.variant_setup_note",
+      "value": "{\"variant\":\"Community Shaders PBR\",\"tool\":\"PGPatcher\",\"guidance\":\"Author says the PBR variant is already usable and should not go through PGPatcher.\",\"scope\":\"PBR build only; not a blanket tool conflict or verified runtime result.\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:creator:nasunosakuragawa:2026-11-29:mages-daily-outfit-smp-patch:reviewed.project_link",
+      "entity_id": "blogger:creator:nasunosakuragawa",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2025/09/mages-daily-outfit-smp-patch.html",
+      "predicate": "reviewed.project_link",
+      "value": "{\"project_id\":\"blogger:skyrim-se:mod:mages-daily-outfit-smp-patch\",\"relationship\":\"patch co-credited to Suna203 and nasuno04; no base outfit authorship or linked personal Nexus account\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch:2026-11-29:mages-daily-outfit-smp-patch:reviewed.project_attribution",
+      "entity_id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2025/09/mages-daily-outfit-smp-patch.html",
+      "predicate": "reviewed.project_attribution",
+      "value": "{\"creator_id\":\"blogger:creator:nasunosakuragawa\",\"project\":{\"name\":\"Mage's Daily Outfit SMP Patch\",\"url\":\"https://nasunosakuragawa.blogspot.com/2025/09/mages-daily-outfit-smp-patch.html\",\"post_date\":\"2025-09-24\",\"version_label\":\"0-1\",\"attribution\":\"patch co-credited to Suna203 and nasuno04; no base outfit authorship or linked personal Nexus account\",\"acquisition\":[{\"url\":\"https://www.nexusmods.com/skyrimspecialedition/mods/155656?show_file=667812&tab=files\",\"variant\":\"Optional SMP shawl patch, public Nexus file 667812\",\"status\":\"indexed file citation corroborates patch scope; no file bytes or download access verified\"}],\"bug_count\":null,\"download_count\":null,\"runtime_compatibility\":\"unknown\"}}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch:2026-11-29:mages-daily-outfit-smp-patch:mod.relationships.v1",
+      "entity_id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch",
+      "source_id": "nasuno04-public-blog",
+      "source_url": "https://nasunosakuragawa.blogspot.com/2025/09/mages-daily-outfit-smp-patch.html",
+      "predicate": "mod.relationships.v1",
+      "value": "{\"version\":1,\"review\":\"reviewed\",\"coverage\":{\"required\":\"partial\",\"optional\":\"partial\"},\"none_evidence\":{},\"relationships\":[{\"target_id\":\"nexus:skyrimspecialedition:mod:155656\",\"label\":\"Mage's Daily Outfit main file\",\"relation\":\"required\",\"raw_relation\":\"Main File\",\"version_constraint\":null,\"condition\":\"When installing the SMP patch.\",\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"Main File\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"Faster HDT-SMP\",\"relation\":\"required\",\"raw_relation\":\"FSMP 4+\",\"version_constraint\":\"4+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"FSMP 4+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"XP32 Maximum Skeleton Special Extended\",\"relation\":\"required\",\"raw_relation\":\"XPMSE 4.71+\",\"version_constraint\":\"4.71+\",\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"XPMSE 4.71+\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"CBBE 3BA\",\"relation\":\"optional\",\"raw_relation\":\"3BA (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"3BA (Option)\",\"location\":\"listing requirements\"}},{\"target_id\":null,\"label\":\"BodySlide / Outfit Studio\",\"relation\":\"optional\",\"raw_relation\":\"BodySlide / OutfitStudio (Option)\",\"version_constraint\":null,\"condition\":null,\"target_scope\":{\"game_id\":\"skyrim-se\",\"mod_version\":null,\"file_id\":null,\"runtime\":null},\"basis\":\"explicit\",\"evidence\":{\"section\":\"Required\",\"quote\":\"BodySlide / OutfitStudio (Option)\",\"location\":\"listing requirements\"}}]}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch:2026-11-29:mages-daily-outfit-smp-patch:reviewed.exact_file_note",
+      "entity_id": "blogger:skyrim-se:mod:mages-daily-outfit-smp-patch",
+      "source_id": "nexus-skyrimse-mages-daily-outfit-credit",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/155656",
+      "predicate": "reviewed.exact_file_note",
+      "value": "{\"public_file_id\":\"667812\",\"project_id\":\"155656\",\"target_project_id\":\"57339\",\"scope\":\"FSMP is a prerequisite for this optional file, not for the base outfit; minimum 4+ is separately from the author blog.\",\"compatibility\":\"unknown\"}",
+      "observed_unix": 1795930800,
+      "applicable_build": "unverified",
+      "mod_version": "0-1",
+      "completeness": "partial",
+      "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    }
+  ],
+  "source_policy_revisions": {
+    "nasuno04-public-blog": "nasuno04-reviewed-factual-links-2026-11-29",
+    "nasuno04-public-video-channel": "nasuno04-reviewed-factual-links-2026-11-29",
+    "nexus-skyrimse-mages-daily-outfit-credit": "nasuno04-reviewed-factual-links-2026-11-29"
+  }
+}

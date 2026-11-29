@@ -1,4 +1,4 @@
-"""Exercise the native project-creator CLI against the checked-in package."""
+"""Exercise native creator and relationship lookups against the checked-in package."""
 import gzip
 import hashlib
 import json
@@ -58,11 +58,52 @@ def main():
             require(report["project_id"] == identifier, f"Wrong identity: {identifier}")
             require(report["coverage"] == ("partial" if expected else "unknown"), f"Wrong coverage: {identifier}")
             require(sorted(actual) == sorted(expected), f"Creator evidence mismatch: {identifier}")
+        def query(entity, *flags):
+            completed = subprocess.run(
+                [engine, database, entity, *flags], capture_output=True, check=True, timeout=15,
+            )
+            return json.loads(completed.stdout)
+
+        root_id = "blogger:skyrim-se:mod:"
+        expected_projects = {
+            "vanilla-nocturnal-smp": (3, 2, 3),
+            "osare-culort-outfit-smp": (2, 3, 2),
+            "mages-daily-outfit-smp-patch": (3, 2, 1),
+        }
+        creator = query("blogger:creator:nasunosakuragawa")
+        project_ids = [
+            json.loads(row["value"])["project_id"] for row in creator["observations"]
+            if row["predicate"] == "reviewed.project_link"
+        ]
+        require(sorted(project_ids) == sorted(root_id + name for name in expected_projects),
+                "Nasuno project attribution mismatch")
+        for name, (required, optional, variants) in expected_projects.items():
+            entity = root_id + name
+            report = query(entity, "--mod-relations-v2")
+            require(report["count"] == 1, f"Missing scoped Nasuno relations: {name}")
+            columns = {row["role"]: row for row in report["mod_relationships"]["observations"][0]["columns"]}
+            require(len(columns["required"]["evidence"]) == required
+                    and len(columns["optional"]["evidence"]) == optional, f"Nasuno role mismatch: {name}")
+            require(all(columns[role]["coverage"] == "unknown" and not columns[role]["evidence"]
+                        for role in ("compatible", "conflict", "alternative")),
+                    f"Unsupported Nasuno coverage asserted: {name}")
+            observations = query(entity)["observations"]
+            claim, = [json.loads(row["value"])["project"] for row in observations
+                      if row["predicate"] == "reviewed.project_attribution"]
+            require(len(claim["acquisition"]) == variants and claim["bug_count"] is None
+                    and claim["download_count"] is None and claim["runtime_compatibility"] == "unknown",
+                    f"Nasuno variant or unknown state mismatch: {name}")
+            if name == "mages-daily-outfit-smp-patch":
+                require("show_file=667812&tab=files" in claim["acquisition"][0]["url"],
+                        "Optional SMP file identity mismatch")
+        parent = query("nexus:skyrimspecialedition:mod:155656", "--mod-relations-v2")
+        require(parent["count"] == 0 and parent["mod_relationships"]["coverage"] == "unknown",
+                "Patch-only dependencies leaked into the parent outfit")
         require(sha(database.read_bytes()) == sha(raw), "CLI changed the extracted SQLite")
         require(list(Path(workdir).iterdir()) == [database], "CLI left SQLite side files")
     require(sha(archive.read_bytes()) == sha(packed), "CLI changed the packaged archive")
     print(f"Verified {len(projects)} published Modrinth projects, "
-          f"{sum(map(len, memberships.values()))} creator records and one missing project")
+          f"{sum(map(len, memberships.values()))} creator records, one missing project and three scoped Nasuno projects")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Admit two independently pinned creator/relation packs. No external reads."""
+"""Admit independently pinned creator/relation packs. No external reads."""
 import hashlib
 import json
 from urllib.parse import urlsplit
@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 PINS = (
     'skyrim-se-distributors-reviewed.json',
     'sims4-utility-relationships-reviewed.json',
+    'skyrim-se-nasuno04-reviewed.json',
 )
 SCHEMA = 'athena-reviewed-observations-v1'
 
