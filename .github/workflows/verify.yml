@@ -32,6 +32,13 @@ jobs:
       - run: cargo run --locked --example seed_reviewed_bundle -- verified.sqlite
       - run: python tools/validate_snapshot.py verified.sqlite
       - run: cargo run --locked --example query -- verified.sqlite modrinth:project:AANobbMI
+      - name: Verify creator readback from the published SQLite package
+        shell: bash
+        run: |
+          cargo build --locked --example query
+          query=target/debug/examples/query
+          if [ "$RUNNER_OS" = "Windows" ]; then query="$query.exe"; fi
+          python -O tools/verify_creator_readback.py "$query"
       - uses: actions/upload-artifact@v4
         with:
           name: knowledge-${{ matrix.os }}
