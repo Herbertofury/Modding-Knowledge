@@ -1,5 +1,5 @@
 {
-  "scope": "Two explicitly reviewed public factual projections only. No provider connectivity or distribution rights.",
+  "scope": "Explicitly reviewed public factual projections only. No provider connectivity or distribution rights.",
   "packs": {
     "skyrim-se-distributors-reviewed.json": {
       "sha256_lf": "a6257a44746a57e92121fade8399beacb7b435b1db280c6b3c2a030fcb6f8fdf",
@@ -34,6 +34,32 @@
           "policy_url": "https://lumpinoumods.com/",
           "host": "lumpinoumods.com",
           "revision": "sims4-official-factual-links-2026-11-24",
+          "allow_retain": true,
+          "allow_publish": true
+        }
+      }
+    },
+    "skyrim-se-nasuno04-reviewed.json": {
+      "sha256_lf": "c90d37ab85b5ce2d0ed44f934f83c9fc71a8eb4dd5b642b8baa152ce78647d7e",
+      "sources": {
+        "nasuno04-public-blog": {
+          "policy_url": "https://nasunosakuragawa.blogspot.com/",
+          "host": "nasunosakuragawa.blogspot.com",
+          "revision": "nasuno04-reviewed-factual-links-2026-11-29",
+          "allow_retain": true,
+          "allow_publish": true
+        },
+        "nasuno04-public-video-channel": {
+          "policy_url": "https://www.youtube.com/channel/UCkOZ0Z6uqayo-2hN8dDiY1w",
+          "host": "www.youtube.com",
+          "revision": "nasuno04-reviewed-factual-links-2026-11-29",
+          "allow_retain": true,
+          "allow_publish": true
+        },
+        "nexus-skyrimse-mages-daily-outfit-credit": {
+          "policy_url": "https://www.nexusmods.com/skyrimspecialedition/mods/155656",
+          "host": "www.nexusmods.com",
+          "revision": "nasuno04-reviewed-factual-links-2026-11-29",
           "allow_retain": true,
           "allow_publish": true
         }
