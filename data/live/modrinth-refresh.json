@@ -1,9 +1,7 @@
 {
-  "creator_accounts": 11,
-  "dataset_sha256": "18c79e1d6970ca8ceaa6bc1ee79a82fe717650794d7b7421e532739ac3207b4f",
-  "last_attempt_at": "2026-12-02T14:33:38.624496+00:00",
+  "error_type": "URLError",
+  "last_attempt_at": "2026-12-02T16:34:49.253136+00:00",
+  "last_good_retained": true,
   "last_success_at": "2026-12-02T14:33:38.624496+00:00",
-  "outcome": "success",
-  "project_count": 7,
-  "requests": 14
+  "outcome": "failed"
 }
