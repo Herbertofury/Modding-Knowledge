@@ -1,13 +1,16 @@
 # MC Command Center: exact release pairs and author conflict evidence
 
-This optional offline snapshot records [Deaderpool's public release table](https://deaderpool-mccc.com/downloads) as observed November 26, 2026 UTC. It does not install mods, update the default snapshot, or establish compatibility with any later patch.
+This optional offline snapshot preserves the November 26, 2026 UTC evidence and adds a December 7 observation from [Deaderpool's public release table](https://deaderpool-mccc.com/downloads). It does not install mods, update the default snapshot, or establish compatibility with unlisted builds.
 
 | Paired releases | Windows build | macOS build | Lane |
 | --- | --- | --- | --- |
 | 2026.6.0 | 1.129.39.1030 | 1.129.39.1230 | Standard |
+| 2026.6.0 | 1.130.60.1030 | 1.130.60.1230 | Standard (December 1 patch) |
 | 2026.5.0 | 1.128.90.1030 | 1.128.90.1230 | Standard |
 | 2026.4.0 | 1.127.41.1030 | 1.127.41.1230 | Standard |
 | 6.6.0 | 1.56.52.1020 | 1.56.52.1220 | Legacy Edition |
+
+The December build labels match [EA's December 1 patch notes](https://www.ea.com/games/the-sims/the-sims-4/news/update-12-1-2026). The publisher’s table reports testing for the core and gives MC Woohoo the same requirements; this is not a separate test of the companion. The new observation does not replace the earlier October build evidence.
 
 The release dates of the mods weren't observed; the dates in the data refer to game patches. The author tables identify eight distinct Google Drive file IDs, not available verified ZIP bytes. Keep the author links as manual download references. No file was acquired, so hashes, sizes, filenames, redirect accessibility and byte equivalence to alternate hosts are not asserted. Patron early builds are not in this pack.
 
