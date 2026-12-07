@@ -533,6 +533,58 @@
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "mccc-exact-publisher-evidence-2026-11-26"
+    },
+    {
+      "id": "deaderpool:project:mc-command-center:20261207:2026.6.0:windows",
+      "entity_id": "deaderpool:project:mc-command-center",
+      "source_id": "sims4-deaderpool-site",
+      "source_url": "https://deaderpool-mccc.com/downloads",
+      "predicate": "compatibility",
+      "value": "{\"authority\":\"publisher-tested patch declaration\",\"platform\":\"windows\",\"game_build\":\"1.130.60.1030\",\"patch_date\":\"2026-12-01\",\"lane\":\"standard\",\"independently_tested\":false,\"later_builds_verified\":false,\"listed_expansions_required\":false}",
+      "observed_unix": 1796601600,
+      "applicable_build": "1.130.60.1030",
+      "mod_version": "2026.6.0",
+      "completeness": "partial",
+      "policy_revision": "mccc-exact-publisher-evidence-2026-11-26"
+    },
+    {
+      "id": "deaderpool:project:mc-command-center:20261207:2026.6.0:macos",
+      "entity_id": "deaderpool:project:mc-command-center",
+      "source_id": "sims4-deaderpool-site",
+      "source_url": "https://deaderpool-mccc.com/downloads",
+      "predicate": "compatibility",
+      "value": "{\"authority\":\"publisher-tested patch declaration\",\"platform\":\"macos\",\"game_build\":\"1.130.60.1230\",\"patch_date\":\"2026-12-01\",\"lane\":\"standard\",\"independently_tested\":false,\"later_builds_verified\":false,\"listed_expansions_required\":false}",
+      "observed_unix": 1796601600,
+      "applicable_build": "1.130.60.1230",
+      "mod_version": "2026.6.0",
+      "completeness": "partial",
+      "policy_revision": "mccc-exact-publisher-evidence-2026-11-26"
+    },
+    {
+      "id": "deaderpool:project:mc-woohoo:20261207:2026.6.0:windows",
+      "entity_id": "deaderpool:project:mc-woohoo",
+      "source_id": "sims4-deaderpool-site",
+      "source_url": "https://deaderpool-mccc.com/downloads",
+      "predicate": "compatibility",
+      "value": "{\"authority\":\"publisher points to core patch declaration\",\"platform\":\"windows\",\"game_build\":\"1.130.60.1030\",\"patch_date\":\"2026-12-01\",\"lane\":\"standard\",\"independently_tested\":false,\"later_builds_verified\":false,\"listed_expansions_required\":false}",
+      "observed_unix": 1796601600,
+      "applicable_build": "1.130.60.1030",
+      "mod_version": "2026.6.0",
+      "completeness": "partial",
+      "policy_revision": "mccc-exact-publisher-evidence-2026-11-26"
+    },
+    {
+      "id": "deaderpool:project:mc-woohoo:20261207:2026.6.0:macos",
+      "entity_id": "deaderpool:project:mc-woohoo",
+      "source_id": "sims4-deaderpool-site",
+      "source_url": "https://deaderpool-mccc.com/downloads",
+      "predicate": "compatibility",
+      "value": "{\"authority\":\"publisher points to core patch declaration\",\"platform\":\"macos\",\"game_build\":\"1.130.60.1230\",\"patch_date\":\"2026-12-01\",\"lane\":\"standard\",\"independently_tested\":false,\"later_builds_verified\":false,\"listed_expansions_required\":false}",
+      "observed_unix": 1796601600,
+      "applicable_build": "1.130.60.1230",
+      "mod_version": "2026.6.0",
+      "completeness": "partial",
+      "policy_revision": "mccc-exact-publisher-evidence-2026-11-26"
     }
   ]
 }
