@@ -1,16 +1,16 @@
 {
   "sqlite_version": "3.46.1",
-  "snapshot_sha256": "dd741cfed7e09d6ac5dbfc833122f1b4f756b03d9084415fed401a5bcad50949",
-  "source_manifest_sha256": "3dffc4aff80cdcbb7be85ac6e7d3da4a0f9f6b0ce689b9ec17565c059cc7c99e",
-  "entities": 4847,
-  "observations": 5079,
+  "snapshot_sha256": "db88f287a5f39a48d95e88020c824fa3cebfec23da2bdcad2bf9d8a30cb1a319",
+  "source_manifest_sha256": "651548f3ade8ae238d555b32c19a58b9ccb3840abef936e48b89bf06ffd87bf9",
+  "entities": 4844,
+  "observations": 5074,
   "source_scopes": 16,
   "game_namespaces": 9,
   "exact_manifest_equality": true,
   "integrity": "ok",
   "foreign_key_violations": 0,
   "scope": "Snapshot contents matched reviewed manifest; no native game/provider condition evaluation",
-  "compressed_sha256": "7c65ad656e0e472f4e95da14f306836f714bc64288909a6b1330164469a39b44",
+  "compressed_sha256": "b4d00c2523b4e1bd045f5bb10467f946230384a853fd29c8c4b89d948de90f87",
   "artifact": "modding-knowledge-latest.sqlite.gz",
   "source_refresh_state": "../data/live/modrinth-refresh.json"
 }
