@@ -6,6 +6,8 @@ Use Athena’s [Portfolio Pillars](https://github.com/Herbertofury/Athena/blob/m
 
 **Local proof:** Shared data: preserve exact provenance and relationships, deduplication/uncertainty, measurement integrity, explicit update events and consumer interoperability.
 
+**Health queries:** Read the [query contract](docs/mod-health-query.md#consumer). Run `cargo test --locked --test health_cli` and the locked all-target checks before handoff. Compare the actual binary and existing example on the same authored snapshot. Keep scope, provenance and uncertainty intact, with no path or identifier echo on errors. Record the Fast / Rust / Shrink decisions and [publication readback](https://github.com/Herbertofury/Athena/blob/main/guidance/WIKI_CLOSEOUT.md) separately from a source edit. This is a CLI, not a browser or UI acceptance test.
+
 ## Mandatory pre-release optimization gate
 
 Before finalizing every release, follow the owner-mandated [Athena zero-loss pre-release optimization standard](https://github.com/Herbertofury/Athena/blob/main/guidance/PRE_RELEASE_OPTIMIZATION.md). Evaluate the assessments named in that canonical standard where each applies using reviewed pinned tools in isolated worktrees; run applicable passes, compare equivalent complete workloads, keep only independently verified improvements, restore rejected changes, and record per-tool evidence or explicit inapplicability/blockers. Never weaken tests, delete required content, force a Rust rewrite or regress functionality, quality, portability, compatibility, security or protected performance metrics. Data/documentation-only releases and existing native Rust paths require honest applicability decisions, not artificial ports. Existing local and pinned governance requirements remain intact.
