@@ -23,6 +23,24 @@ Reads apply current public policy, even for historical time cutoffs. A receipt o
 
 ## Consumer
 
+Build the native `query_health` command once, then call it directly. The original Cargo example remains available and uses the same implementation.
+
+```console
+cargo build --locked --bin query_health
+cargo run --locked --bin query_health -- --json --help
+cargo run --locked --bin query_health -- --version --json
+cargo run --locked --bin query_health -- --json existing.sqlite ENTITY GAME_BUILD MOD_VERSION RUNTIME_CONTEXT NOW_UNIX MAX_AGE_SECONDS
+```
+
+Supply an existing verified snapshot and exact values in place of the placeholders. Quote paths and runtime contexts that contain spaces. Times are nonnegative signed 64-bit seconds. The command does not create, migrate, refresh or download a catalog.
+
+- On exit 0, read **stdout**. A report is always the same JSON as `Store::health_report`, with timestamps, attribution and uncertainty. An empty result is `unknown`, not a verdict. Discovery works without a database.
+- Put **`--json` first** for machine-readable errors on **stderr**, for example `{"error":{"code":"freshness","message":"Use nonnegative integer seconds"}}`. Exit 2 means fix the arguments (`usage`, `encoding`, `freshness`, `scope`). Exit 1 means check the snapshot or destination (`database`, `query`, `evidence_limit`, `output`). Never consume a failed command's output as a report. Without the flag, errors remain text and exit 1.
+- Keep arguments, paths and database diagnostics out of failure logs. Successful reports intentionally include the requested identity and attributable public sources. The CLI cannot hide arguments from the local process list.
+- Run `cargo test --locked --test health_cli` for real subprocess checks using authored data. The command is read-only. The tests alone do not certify an upstream source, installed game or live Wiki.
+
+Legacy entry point:
+
 ```
 cargo run --locked --example query_health -- existing.sqlite ENTITY GAME_BUILD MOD_VERSION RUNTIME_CONTEXT NOW_UNIX MAX_AGE_SECONDS
 ```

@@ -5,6 +5,27 @@ use serde::de::{Deserializer, MapAccess, Visitor};
 use serde_json::{Map, Value, json};
 use std::collections::BTreeSet;
 
+/// Only these fixed, non-sensitive diagnostics may cross a consumer CLI boundary.
+#[derive(Debug, PartialEq, Eq)]
+pub enum HealthQueryError {
+    ExactScope(&'static str),
+    Freshness,
+    ReleaseLimit,
+    ContextLimit,
+}
+
+impl std::fmt::Display for HealthQueryError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            Self::ExactScope(field) => write!(f, "Exact {field} required; a generic placeholder is not a scope"),
+            Self::Freshness => f.write_str("Nonnegative freshness required"),
+            Self::ReleaseLimit => f.write_str("Evidence scan limit: more than 20000 release observations as of the requested time; no partial report emitted"),
+            Self::ContextLimit => f.write_str("Evidence query exceeds 10000 valid observations for this exact runtime context as of the requested time"),
+        }
+    }
+}
+impl std::error::Error for HealthQueryError {}
+
 // Parse the named members before converting to Value: serde_json's default
 // object map would silently replace an earlier assertion, status, or scope.
 fn claim_object(input: &str) -> Result<Value> {
@@ -112,14 +133,11 @@ impl Store {
                     .iter()
                     .any(|placeholder| value.eq_ignore_ascii_case(placeholder))
             {
-                return Err(format!(
-                    "Exact {field} required; a generic placeholder is not a scope"
-                )
-                .into());
+                return Err(HealthQueryError::ExactScope(field).into());
             }
         }
         if now < 0 || max_age < 0 {
-            return Err("Nonnegative freshness required".into());
+            return Err(HealthQueryError::Freshness.into());
         }
         // Keep exact relational filters before any bound. Runtime context lives
         // in the opaque JSON claim, so use the same parser as validation before
@@ -154,7 +172,7 @@ impl Store {
         let mut invalid = 0;
         for (idx, row) in scoped.enumerate() {
             if idx == MAX_RELEASE_ROWS_SCANNED {
-                return Err("Evidence scan limit: more than 20000 release observations as of the requested time; no partial report emitted".into());
+                return Err(HealthQueryError::ReleaseLimit.into());
             }
             let row = row?;
             let Ok(v) = validate_claim(&row) else {
@@ -165,7 +183,7 @@ impl Store {
                 continue;
             }
             if claims.len() == MAX_CONTEXT_CLAIMS {
-                return Err("Evidence query exceeds 10000 valid observations for this exact runtime context as of the requested time".into());
+                return Err(HealthQueryError::ContextLimit.into());
             }
             let reported = v["reported_unix"].as_i64().unwrap();
             // Validation requires 0 <= reported <= observed; the
