@@ -1,8 +1,11 @@
 """Read-only independent verification of the built public snapshot."""
 import hashlib
 import json
+import os
 import re
 import sqlite3
+import stat
+import tempfile
 import sys
 from contextlib import closing
 from pathlib import Path
@@ -94,15 +97,88 @@ def validate_contents(conn, bundle):
             'source_scopes': len(sources), 'game_namespaces': len(games)}
 
 
+def snapshot_identity(info):
+    return (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns)
+
+
+def require_standalone(path):
+    require(not any(os.path.lexists(str(path) + suffix) for suffix in ('-wal', '-shm', '-journal')),
+            'Snapshot must be a closed standalone SQLite file without sidecars')
+
+
+def open_snapshot(name, flags):
+    return os.open(name, flags | getattr(os, 'O_NONBLOCK', 0))
+
+
+def selected_file_identity(info):
+    return (info.st_dev, info.st_ino)
+
+
+def capture_snapshot(path):
+    require_standalone(path)
+    selected = path.stat()
+    require(stat.S_ISREG(selected.st_mode), 'Snapshot must be a regular file')
+
+    with open(path, 'rb', opener=open_snapshot) as stream:
+        before = os.fstat(stream.fileno())
+        # Windows pathname metadata can lag the opened file's timestamps
+        # after a SQLite write. Match the selected file's stable ID here,
+        # then compare size/timestamps only between opened-handle stats.
+        require(stat.S_ISREG(before.st_mode) and
+                selected_file_identity(selected) == selected_file_identity(before),
+                'Snapshot changed before validation')
+        raw = stream.read()
+        after = os.fstat(stream.fileno())
+        require(snapshot_identity(before) == snapshot_identity(after) and len(raw) == after.st_size,
+                'Snapshot changed while reading')
+    return raw, snapshot_identity(after)
+
+
+def validate_captured(snapshot, bundle):
+    # The normal rollback-journal snapshot can be checked directly in memory.
+    # SQLite deserialize cannot read WAL-mode headers even if fully closed
+    # and checkpointed. Older SQLite builds may also lack deserialize.
+    with closing(sqlite3.connect(':memory:')) as conn:
+        if hasattr(conn, 'deserialize') and snapshot[18:20] != b'\x02\x02':
+            conn.deserialize(snapshot)
+            conn.execute('pragma query_only=on')
+            return validate_contents(conn, bundle)
+    # Preserve support for a valid standalone WAL-mode file or a SQLite
+    # build without deserialize, using one private, automatically removed
+    # byte-identical temporary copy. Immutable open cannot apply sidecars.
+    with tempfile.TemporaryDirectory(prefix='knowledge-verify-') as folder:
+        staged = Path(folder)/'snapshot.sqlite'
+        with staged.open('xb') as stream:
+            stream.write(snapshot)
+        with closing(sqlite3.connect(staged.as_uri() + '?mode=ro&immutable=1', uri=True)) as conn:
+            return validate_contents(conn, bundle)
+
+
 def validate_snapshot(path, bundle_path):
     path = Path(path).resolve()
     bundle_path = Path(bundle_path)
     bundle_bytes = bundle_path.read_bytes()
     bundle = json.loads(bundle_bytes)
-    with closing(sqlite3.connect(path.as_uri() + '?mode=ro', uri=True)) as conn:
-        counts = validate_contents(conn, bundle)
+    # Bind the receipt to one captured byte image. Opening SQLite from the
+    # path and hashing a second read can attest a different replacement,
+    # and reading a live WAL can include rows absent from the packaged file.
+    snapshot, identity = capture_snapshot(path)
+    counts = validate_captured(snapshot, bundle)
+    require_standalone(path)
+    try:
+        selected = path.stat()
+        require(stat.S_ISREG(selected.st_mode), 'Snapshot changed during validation')
+        with open(path, 'rb', opener=open_snapshot) as current_stream:
+            current = os.fstat(current_stream.fileno())
+            require(stat.S_ISREG(current.st_mode) and
+                    selected_file_identity(selected) == selected_file_identity(current) and
+                    snapshot_identity(current) == identity,
+                    'Snapshot changed during validation')
+    except OSError:
+        raise ValueError('Snapshot changed during validation') from None
+    require_standalone(path)
     return {'sqlite_version': sqlite3.sqlite_version,
-            'snapshot_sha256': hashlib.sha256(path.read_bytes()).hexdigest(),
+            'snapshot_sha256': hashlib.sha256(snapshot).hexdigest(),
             'source_manifest_sha256': hashlib.sha256(bundle_bytes).hexdigest(),
             **counts, 'exact_manifest_equality': True, 'integrity': 'ok',
             'foreign_key_violations': 0,
