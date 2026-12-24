@@ -57,6 +57,64 @@ class SnapshotValidation(unittest.TestCase):
             self.assertEqual(path.read_bytes(), original)
             self.assertEqual(set(Path(folder).iterdir()), {path, manifest})
 
+    def test_ambiguous_manifest_cannot_inherit_snapshot_receipt(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            original = path.read_bytes()
+            valid = manifest.read_bytes()
+            cases = [
+                b'{"games":{"wrong":"Other"},' + valid[1:],
+                b'{"g\\u0061mes":{"wrong":"Other"},' + valid[1:],
+                valid.replace(b'"game": "Game"', b'"game": "Other", "game": "Game"', 1),
+                b'{"review_metadata":NaN,' + valid[1:],
+                b'{"review_metadata":Infinity,' + valid[1:],
+                b'{"review_metadata":1e999,' + valid[1:],
+            ]
+            for raw in cases:
+                with self.subTest(raw_prefix=raw[:60]):
+                    self.assertNotEqual(raw, valid)
+                    manifest.write_bytes(raw)
+                    # Refuse before even capturing an otherwise valid snapshot.
+                    with patch.object(validator, 'capture_snapshot',
+                                      side_effect=AssertionError('Snapshot opened for ambiguous manifest')):
+                        with self.assertRaisesRegex(ValueError, 'Duplicate JSON key|Non-finite JSON number'):
+                            validator.validate_snapshot(path, manifest)
+                    self.assertEqual(path.read_bytes(), original)
+                    self.assertEqual(manifest.read_bytes(), raw)
+            manifest.write_bytes(valid)
+            self.assertTrue(validator.validate_snapshot(path, manifest)['exact_manifest_equality'])
+
+    def test_ambiguous_unevaluated_loot_evidence_cannot_pass_exact_equality(self):
+        row = dict(self.bundle['observations'][0], id='loot-fixture',
+                   predicate='conditional_plugin_metadata',
+                   value='{"condition_evaluation":"not_evaluated","plugin_metadata":{"name":"Example.esp"}}')
+        self.bundle['observations'].append(row)
+        self.conn.execute('insert into observations values (?,?,?,?,?,?,?,?,?,?,?)',
+                          [row[key] for key in validator.OBSERVATION_KEYS])
+        valid = row['value']
+        self.assertEqual(validator.validate_contents(self.conn, self.bundle)['observations'], 2)
+        cases = [
+            '{"condition_evaluation":"evaluated","condition_evaluation":"not_evaluated","plugin_metadata":{"name":"Example.esp"}}',
+            '{"condition_evaluation":"not_evaluated","plugin_metadata":{"name":"Wrong.esp","\\u006eame":"Example.esp"}}',
+            '{"condition_evaluation":"not_evaluated","plugin_metadata":{"value":NaN}}',
+            '{"condition_evaluation":"not_evaluated","plugin_metadata":{"value":-Infinity}}',
+            '{"condition_evaluation":"not_evaluated","plugin_metadata":{"value":1e999}}',
+            '[]',
+        ]
+        for raw in cases:
+            with self.subTest(raw=raw):
+                # Both SQLite and the manifest carry identical bytes, but
+                # equality alone cannot certify ambiguous parsed evidence.
+                row['value'] = raw
+                self.conn.execute('update observations set value=? where id=?', (raw, row['id']))
+                with self.assertRaisesRegex(ValueError, 'Duplicate JSON key|Non-finite JSON number|Invalid unevaluated LOOT metadata'):
+                    validator.validate_contents(self.conn, self.bundle)
+                self.assertEqual(self.conn.execute('select value from observations where id=?',
+                                                  (row['id'],)).fetchone(), (raw,))
+        row['value'] = valid
+        self.conn.execute('update observations set value=? where id=?', (valid, row['id']))
+        self.assertEqual(validator.validate_contents(self.conn, self.bundle)['observations'], 2)
+
     def test_replacement_after_content_checks_cannot_inherit_receipt(self):
         with tempfile.TemporaryDirectory() as folder:
             path, manifest = self.write_snapshot_pair(folder)
