@@ -96,7 +96,10 @@ fn concurrent_fixtures_are_unique_on_the_same_clock_tick() {
                 })
             })
             .collect();
-        workers.into_iter().map(|w| w.join().unwrap()).collect::<Vec<_>>()
+        workers
+            .into_iter()
+            .map(|w| w.join().unwrap())
+            .collect::<Vec<_>>()
     });
     let directories: HashSet<_> = fixtures.iter().map(|f| f.0.parent().unwrap()).collect();
     assert_eq!(directories.len(), fixtures.len());
