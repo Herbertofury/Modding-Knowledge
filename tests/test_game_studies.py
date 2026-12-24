@@ -47,3 +47,37 @@ class GameStudiesTests(unittest.TestCase):
             for revision in row['source_revisions'].values():
                 self.assertRegex(revision, r'^[0-9a-f]{40}$')
             self.assertEqual(row['evaluation'], 'not_tested')
+
+    def test_reject_missing_malformed_or_mismatched_source_pins(self):
+        repo = 'jcronenberg/hackweek-survivor'
+        mutations = {
+            'missing map': lambda row: row.pop('source_revisions'),
+            'empty map': lambda row: row.update(source_revisions={}),
+            'non-object map': lambda row: row.update(source_revisions=['garbage']),
+            'moving revision': lambda row: row['source_revisions'].update({repo: 'main'}),
+            'wrong revision': lambda row: row['source_revisions'].update({repo: '0' * 40}),
+            'wrong repository': lambda row: row.update(source_revisions={'other/repo': row['source_revisions'][repo]}),
+            'same repository alias': lambda row: row['source_revisions'].update({repo.upper(): row['source_revisions'][repo]}),
+            'numeric revision': lambda row: row['source_revisions'].update({repo: 123}),
+        }
+        for case, mutate in mutations.items():
+            with self.subTest(case=case):
+                data = copy.deepcopy(self.data)
+                row = next(row for row in data['records'] if row['id'] == 'foundation:hackweek-survivor')
+                mutate(row)
+                with self.assertRaisesRegex(ValueError, 'source revision|source repository|pinned source URL'):
+                    query(data)
+
+    def test_every_foundation_retains_separate_asset_screening(self):
+        for value in (None, '', '  ', 1):
+            with self.subTest(value=value):
+                data = copy.deepcopy(self.data)
+                row = next(row for row in data['records'] if row['id'] == 'foundation:openra')
+                row['asset_rights'] = value
+                with self.assertRaisesRegex(ValueError, 'asset rights'):
+                    query(data)
+        data = copy.deepcopy(self.data)
+        row = next(row for row in data['records'] if row['id'] == 'foundation:0ad')
+        del row['asset_rights']
+        with self.assertRaisesRegex(ValueError, 'asset rights'):
+            query(data)
