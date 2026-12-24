@@ -1,6 +1,7 @@
 """Read-only independent verification of the built public snapshot."""
 import hashlib
 import json
+import math
 import os
 import re
 import sqlite3
@@ -25,6 +26,29 @@ def require(condition, message):
     # Unlike assert, validation must remain active under python -O.
     if not condition:
         raise ValueError(message)
+
+
+def strict_json(raw):
+    # A hash of ambiguous JSON is not an exact reviewed structural manifest.
+    # Match the public consumer boundary: reject duplicate decoded keys and
+    # non-finite values rather than selecting a convenient last occurrence.
+    def object_pairs(pairs):
+        result = {}
+        for key, value in pairs:
+            require(key not in result, 'Duplicate JSON key in snapshot evidence')
+            result[key] = value
+        return result
+
+    def finite_float(value):
+        parsed = float(value)
+        require(math.isfinite(parsed), 'Non-finite JSON number in snapshot evidence')
+        return parsed
+
+    def reject_constant(_):
+        raise ValueError('Non-finite JSON number in snapshot evidence')
+
+    return json.loads(raw, object_pairs_hook=object_pairs,
+                      parse_float=finite_float, parse_constant=reject_constant)
 
 
 def schema_signature(conn):
@@ -88,8 +112,8 @@ def validate_contents(conn, bundle):
     require(rows == sorted(bundle['observations'], key=lambda r: r['id']), 'Observation manifest mismatch')
     for row in rows:
         if row['predicate'] == 'conditional_plugin_metadata':
-            value = json.loads(row['value'])
-            require(value.get('condition_evaluation') == 'not_evaluated'
+            value = strict_json(row['value'])
+            require(isinstance(value, dict) and value.get('condition_evaluation') == 'not_evaluated'
                     and 'plugin_metadata' in value, 'Invalid unevaluated LOOT metadata')
     require(any(row['predicate'] == 'unevaluated_source_context' for row in rows),
             'Missing unevaluated source context')
@@ -158,7 +182,8 @@ def validate_snapshot(path, bundle_path):
     path = Path(path).resolve()
     bundle_path = Path(bundle_path)
     bundle_bytes = bundle_path.read_bytes()
-    bundle = json.loads(bundle_bytes)
+    bundle = strict_json(bundle_bytes)
+    require(isinstance(bundle, dict), 'Invalid reviewed manifest object')
     # Bind the receipt to one captured byte image. Opening SQLite from the
     # path and hashing a second read can attest a different replacement,
     # and reading a live WAL can include rows absent from the packaged file.
