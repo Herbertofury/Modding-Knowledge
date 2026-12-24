@@ -89,6 +89,47 @@ class DistributorPacks(unittest.TestCase):
         self.policy.write_text(json.dumps(policy))
         self.refuse('Invalid distributor observation')
 
+    def test_repin_cannot_qualify_ambiguous_raw_evidence_urls(self):
+        f = self.root/'data'/PINS[1]
+        original = f.read_bytes()
+        original_policy = json.loads(self.policy.read_text())
+        url = json.loads(original)['observations'][0]['source_url']
+        mutations = {
+            'leading whitespace': ' ' + url,
+            'leading null': '\x00' + url,
+            'embedded newline': url.replace('https://', 'https://\n', 1),
+            'trailing tab': url + '\t',
+            'raw carriage return': url + '/raw\rpath',
+            'raw space': url + '/raw path',
+            'raw backslash': url + '/raw\\path',
+            'empty query': url + '?',
+            'empty fragment': url + '#',
+            'invalid percent escape': url + '/%G0',
+            'nontext URL': 123,
+        }
+        for case, value in mutations.items():
+            with self.subTest(case=case):
+                doc = json.loads(original)
+                doc['observations'][0]['source_url'] = value
+                f.write_text(json.dumps(doc), encoding='utf-8')
+                policy = copy.deepcopy(original_policy)
+                policy['packs'][PINS[1]]['sha256_lf'] = hashlib.sha256(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+                self.policy.write_text(json.dumps(policy), encoding='utf-8')
+                self.refuse('Invalid distributor observation')
+
+    def test_reviewed_valid_percent_escapes_preserve_raw_source_identity(self):
+        f = self.root/'data'/PINS[1]
+        doc = json.loads(f.read_bytes())
+        row = doc['observations'][0]
+        row['source_url'] += '/synthetic%20path%3F%23'
+        f.write_text(json.dumps(doc), encoding='utf-8')
+        policy = json.loads(self.policy.read_text())
+        policy['packs'][PINS[1]]['sha256_lf'] = hashlib.sha256(f.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+        self.policy.write_text(json.dumps(policy), encoding='utf-8')
+        admit_distributor_packs(self.base, self.root)
+        self.assertEqual(next(r for r in self.base['observations'] if r['id'] == row['id'])['source_url'],
+                         row['source_url'])
+
     def test_ambiguity_and_one_of_never_become_two_hard_edges(self):
         admit_distributor_packs(self.base,self.root)
         rows={r['id']:json.loads(r['value']) for r in self.base['observations']
