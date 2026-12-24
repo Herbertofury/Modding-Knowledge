@@ -2,15 +2,17 @@
 use athena_mod_knowledge::{Observation, Store};
 use serde_json::{Value, json};
 use std::{
-    fs,
+    fs, io,
     path::PathBuf,
     process::{Command, Output},
+    sync::atomic::{AtomicU64, Ordering},
     time::{SystemTime, UNIX_EPOCH},
 };
 
 const CLI: &str = env!("CARGO_BIN_EXE_query_health");
 const CANARY: &str = "not-for-output";
 const CONTEXT: &str = "loader α; quoted \"scope\"";
+static NEXT_FIXTURE: AtomicU64 = AtomicU64::new(0);
 
 struct Fixture(PathBuf);
 
@@ -20,10 +22,30 @@ impl Fixture {
             .duration_since(UNIX_EPOCH)
             .unwrap()
             .as_nanos();
-        let dir =
-            std::env::temp_dir().join(format!("{CANARY} health {} {nonce}", std::process::id()));
-        fs::create_dir(&dir).unwrap();
-        Self(dir.join("catalog α.sqlite"))
+        Self::new_at(nonce)
+    }
+
+    fn new_at(nonce: u128) -> Self {
+        Self::allocate_at(nonce, || NEXT_FIXTURE.fetch_add(1, Ordering::Relaxed))
+    }
+
+    fn allocate_at(nonce: u128, mut next_sequence: impl FnMut() -> u64) -> Self {
+        // Parallel tests can observe the same coarse Windows clock tick.
+        // Allocate a separate directory atomically; never reuse or remove
+        // another fixture's existing directory.
+        for _ in 0..32 {
+            let sequence = next_sequence();
+            let dir = std::env::temp_dir().join(format!(
+                "{CANARY} health {} {nonce} {sequence}",
+                std::process::id()
+            ));
+            match fs::create_dir(&dir) {
+                Ok(()) => return Self(dir.join("catalog α.sqlite")),
+                Err(error) if error.kind() == io::ErrorKind::AlreadyExists => continue,
+                Err(error) => panic!("failed to create isolated health fixture: {error}"),
+            }
+        }
+        panic!("could not allocate isolated health fixture after 32 attempts")
     }
 
     fn run(&self, structured: bool, scope: &[&str]) -> Output {
@@ -58,6 +80,57 @@ fn refused(out: Output, exit: i32, code: &str) -> Value {
     assert_eq!(body["error"]["code"], code);
     assert!(!body["error"]["message"].as_str().unwrap().is_empty());
     body
+}
+
+#[test]
+fn concurrent_fixtures_are_unique_on_the_same_clock_tick() {
+    use std::{collections::HashSet, sync::Barrier, thread};
+    let barrier = Barrier::new(16);
+    let fixtures = thread::scope(|scope| {
+        let workers: Vec<_> = (0..16)
+            .map(|_| {
+                let barrier = &barrier;
+                scope.spawn(move || {
+                    barrier.wait();
+                    Fixture::new_at(0)
+                })
+            })
+            .collect();
+        workers.into_iter().map(|w| w.join().unwrap()).collect::<Vec<_>>()
+    });
+    let directories: HashSet<_> = fixtures.iter().map(|f| f.0.parent().unwrap()).collect();
+    assert_eq!(directories.len(), fixtures.len());
+    assert!(directories.iter().all(|dir| dir.is_dir()));
+}
+
+#[test]
+fn fixture_collision_retries_without_touching_the_existing_directory() {
+    let existing = Fixture::new_at(1);
+    fs::write(&existing.0, b"existing fixture bytes").unwrap();
+    let sequence: u64 = existing
+        .0
+        .parent()
+        .unwrap()
+        .file_name()
+        .unwrap()
+        .to_str()
+        .unwrap()
+        .split_whitespace()
+        .last()
+        .unwrap()
+        .parse()
+        .unwrap();
+    let mut first_attempt = true;
+    let fresh = Fixture::allocate_at(1, || {
+        if std::mem::take(&mut first_attempt) {
+            sequence
+        } else {
+            NEXT_FIXTURE.fetch_add(1, Ordering::Relaxed)
+        }
+    });
+    assert_ne!(fresh.0.parent(), existing.0.parent());
+    assert_eq!(fs::read(&existing.0).unwrap(), b"existing fixture bytes");
+    assert!(!fresh.0.exists());
 }
 
 #[test]
