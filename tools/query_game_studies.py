@@ -1,9 +1,37 @@
 """Read-only shared design-study query; never downloads or infers reuse permission."""
 import argparse
 import json
+import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 DEFAULT = Path(__file__).resolve().parents[1] / 'data/game-design-studies.json'
+SOURCE_REPOSITORY = re.compile(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
+SOURCE_COMMIT = re.compile(r'[0-9a-f]{40}')
+
+
+def validate_revisions(row):
+    revisions = row.get('source_revisions', {})
+    if not isinstance(revisions, dict) or ('source_revisions' in row and not revisions):
+        raise ValueError('source revisions must be a nonempty repository-to-commit mapping')
+    normalized = {}
+    for repository, revision in revisions.items():
+        if (not isinstance(repository, str) or not SOURCE_REPOSITORY.fullmatch(repository)
+                or not isinstance(revision, str) or not SOURCE_COMMIT.fullmatch(revision)):
+            raise ValueError('source revisions require a repository and full lowercase commit')
+        key = repository.casefold()
+        if key in normalized:
+            raise ValueError('duplicate source repository identity')
+        normalized[key] = revision
+
+    # Bind a reviewed GitHub blob URL to its declared component pin. The
+    # local query does not fetch or verify that commit or its file contents.
+    url = urlsplit(row['source_url'])
+    path = url.path.strip('/').split('/')
+    if (url.hostname == 'github.com' and len(path) >= 5
+            and path[2] == 'blob' and SOURCE_COMMIT.fullmatch(path[3].lower())):
+        if normalized.get('/'.join(path[:2]).casefold()) != path[3].lower():
+            raise ValueError('pinned source URL does not match declared repository revision')
 
 
 def validate(data):
@@ -25,6 +53,10 @@ def validate(data):
                 raise ValueError('missing field: ' + field)
         if not row['source_url'].startswith('https://'):
             raise ValueError('HTTPS source required')
+        if row['kind'] == 'foundation_candidate':
+            if not isinstance(row.get('asset_rights'), str) or not row['asset_rights'].strip():
+                raise ValueError('foundation candidate requires separate asset rights screening')
+        validate_revisions(row)
         if row['kind'] == 'inspiration' and row['catalog_ref'] != row['id']:
             raise ValueError('inspiration must reference its canonical identity')
     return records
