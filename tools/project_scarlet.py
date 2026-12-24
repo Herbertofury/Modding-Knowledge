@@ -1,18 +1,36 @@
 """Pure bounded factual projection. No network, private code, or self-granted permission.
 Publication must be independently approved. Input is a reviewed browser snapshot.
 """
-import hashlib,json,datetime
+import hashlib,json,datetime,re
 from urllib.parse import urlsplit
 REVISION='scarlet-user-reported-permission-factual-sample-v1'
+def observation_unix(value):
+    if not isinstance(value, str):
+        raise ValueError('Invalid observation time')
+    try:
+        observed = datetime.datetime.fromisoformat(value)
+        if observed.tzinfo is None:
+            # The reviewed date-only capture uses midnight UTC as its date
+            # marker, not an observed time of day. Timed captures need a zone.
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+                raise ValueError('Timed observation needs an explicit UTC offset')
+            observed = observed.replace(tzinfo=datetime.timezone.utc)
+        timestamp = observed.timestamp()
+    except (OverflowError, OSError):
+        raise ValueError('Invalid observation time') from None
+    if timestamp < 0:
+        raise ValueError('Invalid observation time')
+    return int(timestamp)
+
 def project(data):
     rows=data['rows']; total=data['displayed_total']
-    if not rows or len(rows)>total or not isinstance(total,int): raise ValueError('Invalid coverage')
+    if not isinstance(rows,list) or not rows or type(total) is not int or len(rows)>total: raise ValueError('Invalid coverage')
     if data['source_url']!='https://scarletsrealm.com/the-mod-list-sfw-only-edition/': raise ValueError('Wrong source')
-    timestamp=int(datetime.datetime.fromisoformat(data['observed_at']).replace(tzinfo=datetime.timezone.utc).timestamp())
+    timestamp=observation_unix(data['observed_at'])
     result={'schema':'athena-reviewed-observations-v1','scope':data['coverage'],'games':{'sims4':'The Sims 4'},'sources':{'scarlet-public-sfw':data['source_url']},'source_policy_revisions':{'scarlet-public-sfw':REVISION},'entities':[],'observations':[]}
     seen=set()
     for row in rows:
-        if len(row)!=6 or any(not isinstance(x,str) for x in row): raise ValueError('Invalid row')
+        if not isinstance(row,list) or len(row)!=6 or any(not isinstance(x,str) for x in row): raise ValueError('Invalid row')
         name,creator,status,updated,changed,url=row
         parsed=urlsplit(url)
         if parsed.scheme!='https' or not parsed.hostname or parsed.username or parsed.password or parsed.query: raise ValueError('Unsafe URL')
