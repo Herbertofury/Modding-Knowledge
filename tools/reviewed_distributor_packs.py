@@ -1,6 +1,7 @@
 """Admit independently pinned creator/relation packs. No external reads."""
 import hashlib
 import json
+import re
 from urllib.parse import urlsplit
 
 PINS = (
@@ -9,6 +10,22 @@ PINS = (
     'skyrim-se-nasuno04-reviewed.json',
 )
 SCHEMA = 'athena-reviewed-observations-v1'
+
+
+def valid_source_url(value, host):
+    # urlsplit deliberately strips some raw whitespace/control characters
+    # and loses empty query/fragment delimiters. Do not qualify the parsed
+    # host while retaining a different or ambiguous raw evidence string.
+    if (not isinstance(value, str) or not value
+            or any(c.isspace() or ord(c) < 32 or 127 <= ord(c) <= 159
+                   or c in '\\?#' for c in value)
+            or re.search(r'%(?![0-9a-fA-F]{2})', value)):
+        return False
+    try:
+        url = urlsplit(value)
+    except ValueError:
+        return False
+    return url.scheme == 'https' and url.netloc == host and not url.query and not url.fragment
 
 
 def admit_distributor_packs(bundle, root):
@@ -59,15 +76,13 @@ def admit_distributor_packs(bundle, root):
             new_entities.append(row)
         for row in pack['observations']:
             key = row['id'].casefold()
-            url = urlsplit(row['source_url'])
             sid = row['source_id']
             entity_id = row['entity_id']
             if (key in observation_ids or entity_id.casefold() not in entities
                     or entities[entity_id.casefold()]['id'] != entity_id
                     or entities[entity_id.casefold()]['game_id'] not in pack['games']
                     or sid not in allowed or row['policy_revision'] != revisions[sid]
-                    or url.scheme != 'https' or url.netloc != allowed[sid]['host']
-                    or url.query or url.fragment):
+                    or not valid_source_url(row.get('source_url'), allowed[sid]['host'])):
                 raise ValueError('Invalid distributor observation: '+row['id'])
             observation_ids.add(key)
             new_observations.append(row)
