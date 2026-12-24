@@ -106,17 +106,26 @@ def require_standalone(path):
             'Snapshot must be a closed standalone SQLite file without sidecars')
 
 
+def open_snapshot(name, flags):
+    return os.open(name, flags | getattr(os, 'O_NONBLOCK', 0))
+
+
+def selected_file_identity(info):
+    return (info.st_dev, info.st_ino)
+
+
 def capture_snapshot(path):
     require_standalone(path)
     selected = path.stat()
     require(stat.S_ISREG(selected.st_mode), 'Snapshot must be a regular file')
 
-    def open_snapshot(name, flags):
-        return os.open(name, flags | getattr(os, 'O_NONBLOCK', 0))
-
     with open(path, 'rb', opener=open_snapshot) as stream:
         before = os.fstat(stream.fileno())
-        require(stat.S_ISREG(before.st_mode) and snapshot_identity(selected) == snapshot_identity(before),
+        # Windows pathname metadata can lag the opened file's timestamps
+        # after a SQLite write. Match the selected file's stable ID here,
+        # then compare size/timestamps only between opened-handle stats.
+        require(stat.S_ISREG(before.st_mode) and
+                selected_file_identity(selected) == selected_file_identity(before),
                 'Snapshot changed before validation')
         raw = stream.read()
         after = os.fstat(stream.fileno())
@@ -157,10 +166,17 @@ def validate_snapshot(path, bundle_path):
     counts = validate_captured(snapshot, bundle)
     require_standalone(path)
     try:
-        current = path.stat()
+        selected = path.stat()
+        require(stat.S_ISREG(selected.st_mode), 'Snapshot changed during validation')
+        with open(path, 'rb', opener=open_snapshot) as current_stream:
+            current = os.fstat(current_stream.fileno())
+            require(stat.S_ISREG(current.st_mode) and
+                    selected_file_identity(selected) == selected_file_identity(current) and
+                    snapshot_identity(current) == identity,
+                    'Snapshot changed during validation')
     except OSError:
         raise ValueError('Snapshot changed during validation') from None
-    require(snapshot_identity(current) == identity, 'Snapshot changed during validation')
+    require_standalone(path)
     return {'sqlite_version': sqlite3.sqlite_version,
             'snapshot_sha256': hashlib.sha256(snapshot).hexdigest(),
             'source_manifest_sha256': hashlib.sha256(bundle_bytes).hexdigest(),

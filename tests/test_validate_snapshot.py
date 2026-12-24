@@ -4,7 +4,6 @@ import hashlib
 from contextlib import closing
 import importlib.util
 import json
-import os
 from pathlib import Path
 import sqlite3
 import tempfile
@@ -58,7 +57,6 @@ class SnapshotValidation(unittest.TestCase):
             self.assertEqual(path.read_bytes(), original)
             self.assertEqual(set(Path(folder).iterdir()), {path, manifest})
 
-    @unittest.skipIf(os.name == 'nt', 'POSIX permits replacing an open SQLite path')
     def test_replacement_after_content_checks_cannot_inherit_receipt(self):
         with tempfile.TemporaryDirectory() as folder:
             path, manifest = self.write_snapshot_pair(folder)
@@ -75,6 +73,29 @@ class SnapshotValidation(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'Snapshot changed during validation'):
                     validator.validate_snapshot(path, manifest)
             self.assertEqual(path.read_bytes(), b'unreviewed replacement bytes')
+
+    def test_path_timestamp_lag_does_not_override_opened_handle_metadata(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            original_stat = Path.stat
+
+            def stale_path_stat(candidate, *args, **kwargs):
+                observed = original_stat(candidate, *args, **kwargs)
+                if candidate != path:
+                    return observed
+                # NTFS can return stale pathname metadata while fstat
+                # retrieves the current file information from its handle.
+                class StaleStat:
+                    st_mtime_ns = observed.st_mtime_ns - 1
+
+                    def __getattr__(self, name):
+                        return getattr(observed, name)
+
+                return StaleStat()
+
+            with patch.object(Path, 'stat', stale_path_stat):
+                receipt = validator.validate_snapshot(path, manifest)
+            self.assertEqual(receipt['snapshot_sha256'], hashlib.sha256(path.read_bytes()).hexdigest())
 
     def test_closed_checkpointed_wal_mode_remains_a_valid_standalone_snapshot(self):
         with tempfile.TemporaryDirectory() as folder:
