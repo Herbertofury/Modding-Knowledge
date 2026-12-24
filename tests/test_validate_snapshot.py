@@ -1,10 +1,15 @@
 """Synthetic validator regressions; these are not native Rust/game acceptance."""
 import copy
+import hashlib
 from contextlib import closing
 import importlib.util
+import json
+import os
 from pathlib import Path
 import sqlite3
+import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('validate_snapshot', ROOT/'tools/validate_snapshot.py')
@@ -32,6 +37,79 @@ class SnapshotValidation(unittest.TestCase):
         self.conn.execute('insert into entities values (?,?,?,?)', ('guide', 'game', 'guide', 'Guide'))
         self.conn.execute('insert into observations values (?,?,?,?,?,?,?,?,?,?,?)',
                           list(self.bundle['observations'][0].values()))
+
+    def write_snapshot_pair(self, folder):
+        path = Path(folder)/'snapshot.sqlite'
+        manifest = Path(folder)/'manifest.json'
+        self.conn.commit()
+        path.write_bytes(self.conn.serialize())
+        manifest.write_text(json.dumps(self.bundle), encoding='utf-8')
+        return path, manifest
+
+    def test_receipt_hashes_exact_standalone_file_and_preserves_it(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            original = path.read_bytes()
+            receipt = validator.validate_snapshot(path, manifest)
+            self.assertEqual(receipt['snapshot_sha256'], hashlib.sha256(original).hexdigest())
+            self.assertEqual(receipt['source_manifest_sha256'], hashlib.sha256(manifest.read_bytes()).hexdigest())
+            self.assertTrue(receipt['exact_manifest_equality'])
+            self.assertEqual(receipt['observations'], 1)
+            self.assertEqual(path.read_bytes(), original)
+            self.assertEqual(set(Path(folder).iterdir()), {path, manifest})
+
+    @unittest.skipIf(os.name == 'nt', 'POSIX permits replacing an open SQLite path')
+    def test_replacement_after_content_checks_cannot_inherit_receipt(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            replacement = Path(folder)/'replacement.sqlite'
+            replacement.write_bytes(b'unreviewed replacement bytes')
+            original_validate = validator.validate_contents
+
+            def replace_after_checks(conn, bundle):
+                counts = original_validate(conn, bundle)
+                replacement.replace(path)
+                return counts
+
+            with patch.object(validator, 'validate_contents', side_effect=replace_after_checks):
+                with self.assertRaisesRegex(ValueError, 'Snapshot changed during validation'):
+                    validator.validate_snapshot(path, manifest)
+            self.assertEqual(path.read_bytes(), b'unreviewed replacement bytes')
+
+    def test_closed_checkpointed_wal_mode_remains_a_valid_standalone_snapshot(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            with closing(sqlite3.connect(path)) as writer:
+                self.assertEqual(writer.execute('pragma journal_mode=wal').fetchone()[0], 'wal')
+            self.assertFalse(Path(str(path)+'-wal').exists())
+            original = path.read_bytes()
+            self.assertEqual(original[18:20], b'\x02\x02')
+            receipt = validator.validate_snapshot(path, manifest)
+            self.assertTrue(receipt['exact_manifest_equality'])
+            self.assertEqual(receipt['snapshot_sha256'], hashlib.sha256(original).hexdigest())
+            self.assertEqual(path.read_bytes(), original)
+            self.assertEqual(set(Path(folder).iterdir()), {path, manifest})
+
+    def test_live_wal_cannot_supply_rows_missing_from_the_hashed_file(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, manifest = self.write_snapshot_pair(folder)
+            with closing(sqlite3.connect(path)) as writer:
+                writer.execute("update games set name='Not the reviewed game'")
+                writer.commit()
+                self.assertEqual(writer.execute('pragma journal_mode=wal').fetchone()[0], 'wal')
+                writer.execute("update games set name='Game'")
+                writer.commit()
+                wal = Path(str(path)+'-wal')
+                self.assertTrue(wal.is_file())
+                # The open database includes the reviewed row, but its main
+                # file alone still contains the older value. Refuse this input
+                # rather than issue a receipt for bytes that need a sidecar.
+                before = path.read_bytes()
+                self.assertEqual(writer.execute('select name from games').fetchone(), ('Game',))
+                with self.assertRaisesRegex(ValueError, 'standalone SQLite file'):
+                    validator.validate_snapshot(path, manifest)
+                self.assertEqual(path.read_bytes(), before)
+                self.assertTrue(wal.is_file())
 
     def test_valid_fixture(self):
         self.assertEqual(validator.validate_contents(self.conn, self.bundle),
