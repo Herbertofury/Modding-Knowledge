@@ -1,8 +1,8 @@
 {
-  "creator_accounts": 11,
-  "dataset_sha256": "586e73ac2d9ffece1f3d74dd47aa442cd324f532af355476f733c61ef21fe901",
-  "last_attempt_at": "2026-12-26T06:32:10.959377+00:00",
-  "last_success_at": "2026-12-26T06:32:10.959377+00:00",
+  "creator_accounts": 10,
+  "dataset_sha256": "cf78203d65d1c14e2137f3c368bb03f9c00413feeb35361816da2a6846ecc515",
+  "last_attempt_at": "2026-12-26T07:25:06.938653+00:00",
+  "last_success_at": "2026-12-26T07:25:06.938653+00:00",
   "outcome": "success",
   "project_count": 7,
   "requests": 14
