@@ -1,0 +1,494 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Reviewed public Cyberpunk 2077 PC mod findings for Dec27–29, 2026; original factual summaries and links, not independent runtime tests or complete coverage; no raw provider descriptions or personal files.",
+  "games": {
+    "cyberpunk2077": "Cyberpunk 2077"
+  },
+  "sources": {
+    "cyberpunk2077-nexus-reviewed": "https://www.nexusmods.com/cyberpunk2077/",
+    "cyberpunk2077-github-reviewed": "https://github.com/"
+  },
+  "source_policy_revisions": {
+    "cyberpunk2077-nexus-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29",
+    "cyberpunk2077-github-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "nexus:cyberpunk2077:mod:42720",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "TrueFlight 2077"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42673",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "No Two Alike - UnifiedPipeline"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42741",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Instant Free Vehicle Summon and Repair"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:38830",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Edgerunner Expanded"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42749",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "HUD Monitor"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42569",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "UnifiedPipeline"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42499",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Cardiac Arrest"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42501",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Build Your Own Crew"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42545",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Epoch Oni Gate"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42505",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Scanner Fixed and Expanded"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41840",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Never Ride Alone"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42057",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "HQ"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42378",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Faster Startup and Loading"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41886",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Cyberhounds"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41965",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Companion Commands"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42463",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Mercedes-AMG ONE"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42395",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Immersive Pedestrian Bridges"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42197",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Rosel"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:35436",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "AI Companions"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-archive-xl",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "ArchiveXL"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-codeware",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Codeware"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-tweak-xl",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "TweakXL"
+    },
+    {
+      "id": "github:repository:wopss/red4ext",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "RED4ext"
+    },
+    {
+      "id": "github:repository:maximegmd/cyberenginetweaks",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Cyber Engine Tweaks"
+    },
+    {
+      "id": "github:repository:jac3km4/redscript",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "redscript"
+    }
+  ],
+  "observations": [
+    {
+      "id": "nexus:cyberpunk2077:mod:42720:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42720",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42720",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"summary\":\"Five-piece wearable equipment grants powered flight and airborne combat; parts are earned in gang encounters.\",\"version\":\"1.0.0\",\"game_patch\":null,\"source_release_date\":\"2026-12-29\",\"dependencies\":[\"Cyber Engine Tweaks\",\"RED4ext\",\"redscript\",\"ArchiveXL\",\"TweakXL\",\"Codeware\"],\"optional_dependencies\":[\"Mod Settings\"],\"caveats\":[\"Other player-flight mods and player_felled.animgraph edits conflict\",\"Use author’s in-game cleanup before uninstalling and save\",\"Exact compatible game patch unspecified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42673:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42673",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42673",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Immersion\",\"summary\":\"Reduces nearby identical-looking pedestrians by selecting among 1,198 existing wardrobe appearances rather than despawning NPCs.\",\"version\":\"1.0.1\",\"game_patch\":null,\"source_release_date\":\"2026-12-29\",\"dependencies\":[\"UnifiedPipeline\"],\"optional_dependencies\":[\"Mod Settings\"],\"caveats\":[\"Avoid running simultaneous look-duplicate replacement mods; exact game patch unverified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42741:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42741",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42741",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Vehicles\",\"summary\":\"Eliminates vehicle repair costs and destroyed summon cooldown; author reports compatibility with patch 2.51.\",\"version\":\"1\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-29\",\"dependencies\":[\"redscript >= 0.5.32\",\"TweakXL >= 1.12\"],\"optional_dependencies\":[\"Mod Settings\"],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:38830:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:38830",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/38830",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"summary\":\"Expanded mercenary simulation with factions, district war activity, heists, recurring contacts and ripperdoc interactions.\",\"version\":\"G-1\",\"game_patch\":\"2.5\",\"source_release_date\":\"2026-12-28\",\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"Author explicitly targets 2.5 rather than 2.51; beta\",\"Read exact framework list and author migration requirements on page before updating\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.5",
+      "mod_version": "G-1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42749:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42749",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42749",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface\",\"summary\":\"HUD utility; author page indicates older game patch 2.31.\",\"version\":null,\"game_patch\":\"2.31\",\"source_release_date\":null,\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"No verified 2.51 compatibility or exact version\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false,\"release_date_unverified\":true}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.31",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42569:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42569",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42569",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Shared frame scheduling framework referenced by No Two Alike.\",\"version\":null,\"game_patch\":null,\"source_release_date\":null,\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"Exact latest upload unconfirmed; Lua fix was reported against CET 1.39.2, not 1.40.0\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false,\"release_date_unverified\":true}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42499:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42499",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42499",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Quest\",\"summary\":\"New voiced side gig with three interiors and three endings; available after Hodan Warsame and Automatic Love.\",\"version\":\"1.0.0\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"RED4ext >= 1.32.0\",\"ArchiveXL >= 1.29.1\",\"TweakXL >= 1.13.0\",\"Codeware >= 1.22.1\",\"redscript 0.5.32\"],\"optional_dependencies\":[],\"caveats\":[\"Author specifies 0.5.32 rather than 1.0; 2.31 untested\",\"Phantom Liberty optional\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42501:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42501",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42501",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions\",\"summary\":\"Crew management; author references Night City Allies backup garage bridge integration.\",\"version\":\"0.2.2\",\"game_patch\":null,\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"NCA Backup Garage Bridge 1.2.1\",\"Codeware\",\"Native Settings UI\"],\"optional_dependencies\":[\"DAV\",\"AudioXL\"],\"caveats\":[\"Exact game build unspecified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "0.2.2",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42545:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42545",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42545",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat\",\"summary\":\"Boss encounter and periodic horde wave additions.\",\"version\":\"0.3.0\",\"game_patch\":null,\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"Cyber Engine Tweaks\",\"Codeware\",\"RED4ext\",\"redscript\"],\"optional_dependencies\":[],\"caveats\":[\"Exact game patch unverified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42505:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42505",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42505",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface\",\"summary\":\"Expands scanner information about weapons, loot and threat.\",\"version\":\"1.0.0\",\"game_patch\":null,\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"redscript\"],\"optional_dependencies\":[],\"caveats\":[\"Exact game build unverified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41840:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:41840",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/41840",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions\",\"summary\":\"Custom passenger companion support, including invisible-passenger fix in beta.\",\"version\":\"1.9.8 beta\",\"game_patch\":\"2.5 / 2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"Night City Allies >= 1.6.11\",\"Cyber Engine Tweaks\",\"redscript\",\"Codeware\",\"ArchiveXL\",\"TweakXL\",\"Audioware >= 1.8\"],\"optional_dependencies\":[],\"caveats\":[\"Custom bike and custom body fit issues possible\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.5 / 2.51",
+      "mod_version": "1.9.8 beta",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42057:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42057",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42057",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Immersion\",\"summary\":\"Player headquarters with eight staff, 33 interactable features and roughly 600 voiced lines.\",\"version\":\"1.01\",\"game_patch\":\"2.5 / 2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"Phantom Liberty\",\"Codeware\",\"redscript\",\"RED4ext\"],\"optional_dependencies\":[\"ArchiveXL\",\"TweakXL\"],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.5 / 2.51",
+      "mod_version": "1.01",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42378:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42378",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42378",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance\",\"summary\":\"Author reports 1.5–3× faster startup and save loading and 188 successful loading checks; provides separate implementation source.\",\"version\":\"0.1.0\",\"game_patch\":\"2.5 / 2.51\",\"source_release_date\":\"2026-12-26\",\"dependencies\":[\"RED4ext\"],\"optional_dependencies\":[],\"caveats\":[\"Not independently benchmarked; hardware and comparative timing details not verified\",\"No FPS claim\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false,\"performance_claim\":{\"metric\":\"startup/save load\",\"reported_speedup_range\":[1.5,3],\"authority\":\"author_report\",\"independent_benchmark\":false}}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.5 / 2.51",
+      "mod_version": "0.1.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41886:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:41886",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/41886",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions\",\"summary\":\"Five chassis designs, more than 20 variants and encounters with over 10 factions.\",\"version\":\"1\",\"game_patch\":\"2.5\",\"source_release_date\":\"2026-12-26\",\"dependencies\":[\"Cyber Engine Tweaks\",\"RED4ext\",\"redscript\",\"ArchiveXL\",\"TweakXL\",\"Codeware\",\"Companion Commands\"],\"optional_dependencies\":[],\"caveats\":[\"Patch 2.51 not tested by author; expansion optional except Barghest look\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.5",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:41965:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:41965",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/41965",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Companion-control dependency for Cyberhounds.\",\"version\":\"1.7.1\",\"game_patch\":null,\"source_release_date\":\"2026-12-27\",\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"File version 1.7.1 conflicts with older description version 1.1.0\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1.7.1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42463:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42463",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42463",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Vehicles\",\"summary\":\"Adds a Mercedes-AMG ONE vehicle; author reports testing on 2.51.\",\"version\":\"1.0.0\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[],\"optional_dependencies\":[\"Virtual Car Dealer\",\"EVS\",\"SHIFT\"],\"caveats\":[\"Exact dependency requirements should be checked on source\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42395:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42395",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42395",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Immersion\",\"summary\":\"Three pedestrian crossings added to Night City.\",\"version\":\"1\",\"game_patch\":null,\"source_release_date\":\"2026-12-26\",\"dependencies\":[\"ArchiveXL\",\"Codeware\",\"RED4ext\",\"redscript\"],\"optional_dependencies\":[],\"caveats\":[\"Exact patch unspecified\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42197:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:42197",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42197",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Animation\",\"summary\":\"Adds 48 firearm poses for female V and some combat animation.\",\"version\":\"1.1\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"RED4ext\",\"redscript\",\"TweakXL\"],\"optional_dependencies\":[\"Cyber Engine Tweaks\",\"Codeware\"],\"caveats\":[\"Author only tested vanilla body with Phantom Liberty\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:35436:20261229:collection_summary",
+      "entity_id": "nexus:cyberpunk2077:mod:35436",
+      "source_id": "cyberpunk2077-nexus-reviewed",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/35436",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions\",\"summary\":\"Companion conversation system with local inference option; author reports fixed history isolation between playthroughs.\",\"version\":\"0.94\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-27\",\"dependencies\":[\"Codeware 1.23.0\",\"ArchiveXL 1.29.4\",\"Cyber Engine Tweaks 1.39.2\",\"RED4ext 1.32.3\",\"RadioExt >= 2.93\"],\"optional_dependencies\":[],\"caveats\":[\"Use separate older versions for 2.5; cloud option may add external processing and latency\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"author_public_page\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "0.94",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-archive-xl:20261229:collection_summary",
+      "entity_id": "github:repository:psiberx/cp2077-archive-xl",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/psiberx/cp2077-archive-xl/releases/tag/v1.29.6",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release fixes incorrectly displayed localized text in some situations.\",\"version\":\"1.29.6\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-29\",\"dependencies\":[\"RED4ext >= 1.32.0\"],\"optional_dependencies\":[],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.29.6",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-codeware:20261229:collection_summary",
+      "entity_id": "github:repository:psiberx/cp2077-codeware",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/psiberx/cp2077-codeware/releases/tag/v1.23.1",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release repairs compiled appearance-resource data access and improves compatibility with mod.io.\",\"version\":\"1.23.1\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-26\",\"dependencies\":[\"RED4ext\"],\"optional_dependencies\":[],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.23.1",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-tweak-xl:20261229:collection_summary",
+      "entity_id": "github:repository:psiberx/cp2077-tweak-xl",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.13.2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release updates shared internal services.\",\"version\":\"1.13.2\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-24\",\"dependencies\":[\"RED4ext >= 1.32.0\",\"redscript >= 0.5.32\"],\"optional_dependencies\":[],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.13.2",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:wopss/red4ext:20261229:collection_summary",
+      "entity_id": "github:repository:wopss/red4ext",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/wopss/RED4ext/releases/tag/v1.32.3",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release fixes incorrect empty script-blob path when redscript is absent.\",\"version\":\"1.32.3\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-20\",\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.32.3",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:maximegmd/cyberenginetweaks:20261229:collection_summary",
+      "entity_id": "github:repository:maximegmd/cyberenginetweaks",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/maximegmd/CyberEngineTweaks/releases/tag/v1.40.0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release adds language and font control, docking options and mod.io compatibility improvements.\",\"version\":\"1.40.0\",\"game_patch\":\"2.51\",\"source_release_date\":\"2026-12-28\",\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"Nexus mirror scan was pending on Dec28; check independently before download\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "2.51",
+      "mod_version": "1.40.0",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:jac3km4/redscript:20261229:collection_summary",
+      "entity_id": "github:repository:jac3km4/redscript",
+      "source_id": "cyberpunk2077-github-reviewed",
+      "source_url": "https://github.com/jac3km4/redscript/releases/tag/v1.0.6",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Framework\",\"summary\":\"Maintainer release addresses overload selection and return-type compatibility in the 1.x compiler.\",\"version\":\"1.0.6\",\"game_patch\":null,\"source_release_date\":\"2026-12-25\",\"dependencies\":[],\"optional_dependencies\":[],\"caveats\":[\"Not a universal replacement for 0.5.32; Cardiac Arrest author specifically requires 0.5.32\"],\"ratings\":null,\"github_stars\":null,\"downloads\":null,\"endorsements\":null,\"authority\":\"official_release\",\"independently_reproduced\":false}",
+      "observed_unix": 1798560960,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.6",
+      "completeness": "partial",
+      "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

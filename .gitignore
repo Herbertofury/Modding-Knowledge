@@ -2,3 +2,5 @@
 *.sqlite
 *.pending-*
 __pycache__/
+/site-dist/
+node_modules/

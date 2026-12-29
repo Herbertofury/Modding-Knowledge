@@ -85,3 +85,9 @@ LOOT's included metadata retains [CC0 license text](data/loot-CC0-LICENSE). Othe
 ## Cross-project game design research
 
 [Shared RTS/roguelite study layer](docs/game-design-studies.md) references the existing Games catalog by stable identity, with separate foundation-license screening and explicit untested status.
+
+## Unified game collections
+
+The reviewed native bundle remains the single canonical database. Each game namespace has a derived, offline-capable, full-result explorer at **[Modding Knowledge Pages](https://herbertofury.github.io/Modding-Knowledge/)**, plus exact JSON and a per-game SQLite search projection. The shared native SQLite file is generated and validated from the same bundle; projections do not replace the Rust consumer API.
+
+New migration and daily radar observations live in pinned packs under `data/collections/`. The schema, source review, identity and replay rules are documented in [collection maintenance](docs/game-collections.md). Old private originals, member-only content, installed profiles and non-public source references are not published or deleted.

@@ -1,0 +1,839 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Reviewed Sims 3 guide factual public references; not a game-tested setup or complete corpus.",
+  "games": {
+    "sims3": "The Sims 3"
+  },
+  "sources": {
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-www-nraas-net": "https://www.nraas.net/",
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
+    "manual-facts-modthesims-info": "https://modthesims.info/",
+    "manual-facts-www-patreon-com": "https://www.patreon.com/",
+    "manual-facts-thesimscatalog-com": "https://thesimscatalog.com/",
+    "manual-facts-aroundthesims3-com": "https://aroundthesims3.com/",
+    "manual-facts-ifcasims-tumblr-com": "https://ifcasims.tumblr.com/",
+    "manual-facts-sketchbookpixels-tumblr-com": "https://sketchbookpixels.tumblr.com/",
+    "manual-facts-www-simlogical-com": "https://www.simlogical.com/",
+    "manual-facts-www-thesimsresource-com": "https://www.thesimsresource.com/",
+    "manual-facts-ellacharmed-wordpress-com": "https://ellacharmed.wordpress.com/",
+    "manual-facts-potato-ballad-sims-tumblr-com": "https://potato-ballad-sims.tumblr.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-nraas-net": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-modthesims-info": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-thesimscatalog-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-aroundthesims3-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-ifcasims-tumblr-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-sketchbookpixels-tumblr-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-simlogical-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-thesimsresource-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-ellacharmed-wordpress-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-potato-ballad-sims-tumblr-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "github:repo:just-harry/tiny-ui-fix-for-ts3",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Tiny UI Fix"
+    },
+    {
+      "id": "github:repo:lazyduchess/monopatcher",
+      "game_id": "sims3",
+      "kind": "tool",
+      "name": "Mono Patcher"
+    },
+    {
+      "id": "github:repo:loinyx/sims3-apexradiance",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Apex Radiance"
+    },
+    {
+      "id": "github:repo:loinyx/tiny-ui-fix-2",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Tiny UI Fix 2"
+    },
+    {
+      "id": "github:repo:onebeld/regulsavecleaner",
+      "game_id": "sims3",
+      "kind": "tool",
+      "name": "Regul Save Cleaner"
+    },
+    {
+      "id": "github:repo:rodneypantonial/sims3-modernization",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Sims 3 Modernization"
+    },
+    {
+      "id": "github:repo:sims3fiend/sims3settingssetter",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Sims 3 Settings Setter"
+    },
+    {
+      "id": "github:repo:thirteenag/ultimate-asi-loader",
+      "game_id": "sims3",
+      "kind": "tool",
+      "name": "Ultimate ASI Loader"
+    },
+    {
+      "id": "modthesims:project:387006",
+      "game_id": "sims3",
+      "kind": "tool",
+      "name": "Delphy’s Sims 3 Dashboard"
+    },
+    {
+      "id": "modthesims:project:546986",
+      "game_id": "sims3",
+      "kind": "tool",
+      "name": "Custom Content Loader (CCLoader)"
+    },
+    {
+      "id": "modthesims:project:677428",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Social Clubs + Banking"
+    },
+    {
+      "id": "modthesims:project:691427",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "More Romantic Interactions"
+    },
+    {
+      "id": "modthesims:project:691792",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Expanded Active Households / Homes+"
+    },
+    {
+      "id": "modthesims:project:701195",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Sickness & Health"
+    },
+    {
+      "id": "nexus:thesims3:mod:242",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Catalogue Lag and Memory Leak Fix"
+    },
+    {
+      "id": "nexus:thesims3:mod:246",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "The Sims 3 - Mod Organizer 2 Game Support Plugin"
+    },
+    {
+      "id": "nexus:thesims3:mod:263",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Seasons Expanded"
+    },
+    {
+      "id": "nraas:project:errortrap",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas ErrorTrap"
+    },
+    {
+      "id": "nraas:project:hybrid",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Hybrid"
+    },
+    {
+      "id": "nraas:project:mastercontroller",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas MasterController"
+    },
+    {
+      "id": "nraas:project:mastercontrollercheats",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas MasterController Cheats"
+    },
+    {
+      "id": "nraas:project:overwatch",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Overwatch"
+    },
+    {
+      "id": "nraas:project:register",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Register"
+    },
+    {
+      "id": "nraas:project:relativity",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Relativity"
+    },
+    {
+      "id": "nraas:project:saver",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Saver"
+    },
+    {
+      "id": "nraas:project:storyprogression",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas StoryProgression"
+    },
+    {
+      "id": "nraas:project:tempest",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Tempest"
+    },
+    {
+      "id": "nraas:project:traffic",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Traffic"
+    },
+    {
+      "id": "nraas:project:traveler",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "NRaas Traveler"
+    },
+    {
+      "id": "patreon:post:163933776",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Framework Collection Lamps"
+    },
+    {
+      "id": "patreon:post:165258108",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Framework Collection Kitchens"
+    },
+    {
+      "id": "patreon:post:172642573",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Ethereal Glow"
+    },
+    {
+      "id": "patreon:post:84554366",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Lot Population Mod"
+    },
+    {
+      "id": "public-directory:sims3:aroundthesims3",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "Around the Sims 3"
+    },
+    {
+      "id": "public-directory:sims3:boringbonestv",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "Boring Bones"
+    },
+    {
+      "id": "public-directory:sims3:ellacharmed",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "ellacharmed"
+    },
+    {
+      "id": "public-directory:sims3:ifcasims",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "IfcaSims"
+    },
+    {
+      "id": "public-directory:sims3:potato-ballad-sims",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "Potato Ballad Sims"
+    },
+    {
+      "id": "public-directory:sims3:simlogical-defaults",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "Simlogical Sims 3 Defaults"
+    },
+    {
+      "id": "public-directory:sims3:sketchbookpixels",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "Sketchbook Pixels"
+    },
+    {
+      "id": "public-directory:sims3:tsr-sims3",
+      "game_id": "sims3",
+      "kind": "guide",
+      "name": "The Sims Resource — Sims 3"
+    },
+    {
+      "id": "thesimscatalog:world:alpine-county",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Alpine County"
+    }
+  ],
+  "observations": [
+    {
+      "id": "github:repo:just-harry/tiny-ui-fix-for-ts3:collection:ebfc91d01c96fb5205f6",
+      "entity_id": "github:repo:just-harry/tiny-ui-fix-for-ts3",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/just-harry/tiny-ui-fix-for-ts3",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/just-harry/tiny-ui-fix-for-ts3/releases/latest\"],\"game_patch\":null,\"github_stars\":73,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/just-harry/tiny-ui-fix-for-ts3\",\"language\":\"PowerShell\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"UI scaling and interface fixes; alternative to Tiny UI Fix 2.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.5.3\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:lazyduchess/monopatcher:collection:413d3f82af23623da3b1",
+      "entity_id": "github:repo:lazyduchess/monopatcher",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/LazyDuchess/MonoPatcher",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Dependencies\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/LazyDuchess/MonoPatcher/releases/latest\"],\"game_patch\":null,\"github_stars\":41,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/LazyDuchess/MonoPatcher\",\"language\":\"C#\",\"observed_date\":\"2026-12-29\",\"original_kind\":\"dependency\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Provides a method-replacement mechanism for Sims 3 C# code.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"0.3.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:loinyx/sims3-apexradiance:collection:ff826a0952508ed2242e",
+      "entity_id": "github:repo:loinyx/sims3-apexradiance",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/loinyx/Sims3-ApexRadiance",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Graphics & Performance\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/loinyx/Sims3-ApexRadiance/releases/latest\",\"https://www.nexusmods.com/thesims3/mods/247\"],\"game_patch\":null,\"github_stars\":33,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/loinyx/Sims3-ApexRadiance\",\"language\":\"C++\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Renderer and lighting improvements, image effects, and targeted stutter reduction. No evidence of a 64-bit simulation conversion.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"4.3.18\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "4.3.18",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:loinyx/tiny-ui-fix-2:collection:01538c572b2f8f8c1407",
+      "entity_id": "github:repo:loinyx/tiny-ui-fix-2",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/loinyx/tiny-ui-fix-2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/loinyx/tiny-ui-fix-2/releases/latest\"],\"game_patch\":null,\"github_stars\":0,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/loinyx/tiny-ui-fix-2\",\"language\":\"PowerShell\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Alternative fork of Tiny UI Fix with guided UI-size configuration; do not stack both variants.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"2.0.4\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:onebeld/regulsavecleaner:collection:35953ff38a06a10a1f54",
+      "entity_id": "github:repo:onebeld/regulsavecleaner",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Onebeld/RegulSaveCleaner",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Maintenance\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Onebeld/RegulSaveCleaner/releases/latest\"],\"game_patch\":null,\"github_stars\":22,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/Onebeld/RegulSaveCleaner\",\"language\":\"C#\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Standalone save cleanup; test on a backup before modifying the only copy.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"4.0.2\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "4.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:rodneypantonial/sims3-modernization:collection:00884bda6339f2c8164c",
+      "entity_id": "github:repo:rodneypantonial/sims3-modernization",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/rodneypantonial/sims3-modernization",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/rodneypantonial/sims3-modernization/releases/latest\",\"https://github.com/rodneypantonial/sims3-modernization/blob/main/docs/COMPATIBILITY.md\",\"https://github.com/rodneypantonial/sims3-modernization/blob/main/docs/PLAYERS.md\"],\"game_patch\":null,\"github_stars\":37,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/rodneypantonial/sims3-modernization\",\"language\":\"C#\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Native and script engine fixes targeting stutter, memory-related crashes and simulation errors. v0.3.7 addresses repeated age-up and outfit-state issues.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"0.3.7\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:sims3fiend/sims3settingssetter:collection:8bc696c6b3043aecb308",
+      "entity_id": "github:repo:sims3fiend/sims3settingssetter",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/sims3fiend/Sims3SettingsSetter",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Engine Tools\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/sims3fiend/Sims3SettingsSetter/releases/latest\"],\"game_patch\":null,\"github_stars\":269,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/sims3fiend/Sims3SettingsSetter\",\"language\":\"C++\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Game settings adjustment tool.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.6.3\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.6.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:thirteenag/ultimate-asi-loader:collection:0bf09a35f2f20b02f37a",
+      "entity_id": "github:repo:thirteenag/ultimate-asi-loader",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Dependencies\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/latest\"],\"game_patch\":null,\"github_stars\":2610,\"github_stars_observed_date\":\"2026-12-29\",\"github_url\":\"https://github.com/ThirteenAG/Ultimate-ASI-Loader\",\"language\":\"C++\",\"observed_date\":\"2026-12-29\",\"original_kind\":\"dependency\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"release-listed\",\"summary\":\"Generic native plugin loader; use only the architecture and filename explicitly required by the relevant game mod.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"10.1.4\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "10.1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:387006:collection:26560b6410ffdc8832f6",
+      "entity_id": "modthesims:project:387006",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/387006",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Maintenance\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/d/387006\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2022-07-01\",\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Scans .package content for corruption and duplicate resources; not a complete mod manager.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:546986:collection:7e48e1e6d099fef3529c",
+      "entity_id": "modthesims:project:546986",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/546986",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Dependencies\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/showthread.php?t=546986\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_evidence_page\":\"https://modthesims.info/showthread.php?t=546986\",\"original_kind\":\"dependency\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Loads third-party custom tunings; player and developer tools are distinct.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:677428:collection:eee37e306cb3ac4d1326",
+      "entity_id": "modthesims:project:677428",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/677428",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/d/677428\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Custom clubs with membership, activities, and bank-account systems.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:691427:collection:f77da78f538d33c554d3",
+      "entity_id": "modthesims:project:691427",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/691427",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/d/691427\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Script-based romantic interactions; creator provides an optional NRaas Woohooer compatibility file.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"2\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:691792:collection:d54d667b4972cad7490c",
+      "entity_id": "modthesims:project:691792",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/691792",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TheSweetSimmer\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/d/691792\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2026-10-15\",\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Enables household members to live on different lots.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.5\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modthesims:project:701195:collection:ff0ce42d775976cbb087",
+      "entity_id": "modthesims:project:701195",
+      "source_id": "manual-facts-modthesims-info",
+      "source_url": "https://modthesims.info/d/701195",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"Seasons\",\"Supernatural\",\"CCLoader\"],\"downloads\":null,\"evidence_urls\":[\"https://modthesims.info/d/701195\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2026-12-15\",\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"New illness and healthcare systems; creator update includes hospital visiting and illness cooldown choices.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:thesims3:mod:242:collection:b5b5866836c7feae22fb",
+      "entity_id": "nexus:thesims3:mod:242",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/thesims3/mods/242",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.nexusmods.com/thesims3/mods/242\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Addresses excessive invisible UI windows in CAS, Create-a-Style and Build/Buy catalogues. No independent benchmarks recorded.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:thesims3:mod:246:collection:eee56cedfbe9071c3ee5",
+      "entity_id": "nexus:thesims3:mod:246",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/thesims3/mods/246",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod Management\",\"creator\":null,\"dependencies\":[\"Mod Organizer 2 (2.5.2)\"],\"downloads\":null,\"evidence_urls\":[\"https://www.nexusmods.com/thesims3/mods/246\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"MO2 game integration and package conflict detection. EA app launcher may bypass MO2 virtual filesystem.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:thesims3:mod:263:collection:e5307952b20f482efb9d",
+      "entity_id": "nexus:thesims3:mod:263",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/thesims3/mods/263",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Weather & Gameplay\",\"creator\":null,\"dependencies\":[\"Seasons\",\"Mono Patcher\"],\"downloads\":null,\"evidence_urls\":[\"https://www.nexusmods.com/thesims3/mods/263?tab=description\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Seasonal activities and calendar changes. Earlier Better Trick or Treating overlaps the author’s implementation.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"9.2\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "9.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:errortrap:collection:be2dd7b7e2cf2cf0cce6",
+      "entity_id": "nraas:project:errortrap",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/ErrorTrap",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Stability\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/ErrorTrap\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":\"Core mod for detecting and correcting game errors. Steam 1.67 and EA 1.69 package variants must not be confused.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:hybrid:collection:13c4b90194cfae1cfad7",
+      "entity_id": "nraas:project:hybrid",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Hybrid",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Hybrid\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:mastercontroller:collection:9798f5e6aa339fe5490e",
+      "entity_id": "nraas:project:mastercontroller",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/MasterController",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay Tools\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/MasterController\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":\"Player-directed Sim and world management commands.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:mastercontrollercheats:collection:d32cdb59932e1786f717",
+      "entity_id": "nraas:project:mastercontrollercheats",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/MasterController",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay Tools\",\"creator\":\"NRaas\",\"dependencies\":[\"NRaas MasterController\"],\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/MasterController\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":\"Optional extended command module.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:overwatch:collection:2bb4a9290f442e09394e",
+      "entity_id": "nraas:project:overwatch",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Overwatch",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Stability\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Overwatch\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":\"Periodic world cleanup and error-recovery routines.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:register:collection:4b7d0d74756da0fff984",
+      "entity_id": "nraas:project:register",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Register",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Population\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Register\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:relativity:collection:60cb56dfaa9e2ae13acc",
+      "entity_id": "nraas:project:relativity",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Relativity",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Simulation\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Relativity\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:saver:collection:c74bf8e95d51793b847e",
+      "entity_id": "nraas:project:saver",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Saver",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Maintenance\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Saver\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:storyprogression:collection:b8cf9a4469d179f74115",
+      "entity_id": "nraas:project:storyprogression",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/StoryProgression",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Simulation\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/StoryProgression\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:tempest:collection:525577bf02a41e9a4f91",
+      "entity_id": "nraas:project:tempest",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Tempest",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Weather\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Tempest\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:traffic:collection:bb2131bdc04f726c3457",
+      "entity_id": "nraas:project:traffic",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Traffic",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Population\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Traffic\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nraas:project:traveler:collection:b935681a7c7e3ae22938",
+      "entity_id": "nraas:project:traveler",
+      "source_id": "manual-facts-www-nraas-net",
+      "source_url": "https://www.nraas.net/community/Traveler",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Travel\",\"creator\":\"NRaas\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://github.com/Chain-Reaction/NRaas\",\"https://www.nraas.net/community/Traveler\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed-release-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:163933776:collection:25c47e27174407ca2508",
+      "entity_id": "patreon:post:163933776",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/posts/framework-lamps-163933776",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & Buy\",\"creator\":\"Boring Bones\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/boringbonestv/posts/framework-lamps-163933776\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed-access-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:165258108:collection:02ef9f5ccff848cdc435",
+      "entity_id": "patreon:post:165258108",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/posts/framework-02-09-165258108",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & Buy\",\"creator\":\"Boring Bones\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/boringbonestv/posts/framework-02-09-165258108\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed-access-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:172642573:collection:892e106df6abb1cf3649",
+      "entity_id": "patreon:post:172642573",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/posts/ethereal-glow-172642573",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Graphics\",\"creator\":\"Boring Bones\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/boringbonestv/posts/ethereal-glow-172642573\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed-access-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:84554366:collection:bfe46bb448242245a63a",
+      "entity_id": "patreon:post:84554366",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/lazyduchess/posts/ts3-lot-mod-84554366",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Population\",\"creator\":\"Lazy Duchess\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/lazyduchess/posts/ts3-lot-mod-84554366\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:aroundthesims3:collection:77e32c31303a0aeb0404",
+      "entity_id": "public-directory:sims3:aroundthesims3",
+      "source_id": "manual-facts-aroundthesims3-com",
+      "source_url": "https://aroundthesims3.com/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://aroundthesims3.com/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Creator repository for custom content.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:boringbonestv:collection:e30f305f499b95b7a422",
+      "entity_id": "public-directory:sims3:boringbonestv",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/sitemap",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/boringbonestv/sitemap\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Creator archive; individual paid or inaccessible releases are not treated as verified downloads.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:ellacharmed:collection:e8607ac003a4ec20f5a5",
+      "entity_id": "public-directory:sims3:ellacharmed",
+      "source_id": "manual-facts-ellacharmed-wordpress-com",
+      "source_url": "https://ellacharmed.wordpress.com/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://ellacharmed.wordpress.com/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"World-routing fix research and creator archive; use the matching world-specific release.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:ifcasims:collection:eee95da47ad10b16d1f4",
+      "entity_id": "public-directory:sims3:ifcasims",
+      "source_id": "manual-facts-ifcasims-tumblr-com",
+      "source_url": "https://ifcasims.tumblr.com/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://ifcasims.tumblr.com/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Creator archive.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:potato-ballad-sims:collection:ef47ba43b048e69ec6da",
+      "entity_id": "public-directory:sims3:potato-ballad-sims",
+      "source_id": "manual-facts-potato-ballad-sims-tumblr-com",
+      "source_url": "https://potato-ballad-sims.tumblr.com/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://potato-ballad-sims.tumblr.com/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Creator archive; exact Boroughsburg release not verified.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:simlogical-defaults:collection:e68e2b86f0b1bd2a76de",
+      "entity_id": "public-directory:sims3:simlogical-defaults",
+      "source_id": "manual-facts-www-simlogical-com",
+      "source_url": "https://www.simlogical.com/defaults-for-the-sims-3/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.simlogical.com/defaults-for-the-sims-3/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Curated default replacement references.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:sketchbookpixels:collection:65d15afae0c598d418ea",
+      "entity_id": "public-directory:sims3:sketchbookpixels",
+      "source_id": "manual-facts-sketchbookpixels-tumblr-com",
+      "source_url": "https://sketchbookpixels.tumblr.com/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://sketchbookpixels.tumblr.com/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Creator archive.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "public-directory:sims3:tsr-sims3:collection:8d310bb7a401d72ee4eb",
+      "entity_id": "public-directory:sims3:tsr-sims3",
+      "source_id": "manual-facts-www-thesimsresource-com",
+      "source_url": "https://www.thesimsresource.com/downloads/browse/category/sims3/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Source Directory\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.thesimsresource.com/downloads/browse/category/sims3/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"directory\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"directory-confirmed\",\"summary\":\"Browse Sims 3 custom content.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "thesimscatalog:world:alpine-county:collection:61621aa453ee550f884b",
+      "entity_id": "thesimscatalog:world:alpine-county",
+      "source_id": "manual-facts-thesimscatalog-com",
+      "source_url": "https://thesimscatalog.com/sims3/downloads/worlds/large/alpine-county/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Worlds\",\"creator\":\"Western077\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://thesimscatalog.com/sims3/downloads/worlds/large/alpine-county/\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"original_kind\":\"world\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"source-confirmed\",\"summary\":\"Large mixed city and countryside world. Listing states no custom or Store content or Stuff Packs required; expansion requirements must be checked.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

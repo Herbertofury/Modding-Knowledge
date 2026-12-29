@@ -1,0 +1,71 @@
+name: Publish reviewed game collections
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'config/**'
+      - 'site/**'
+      - 'tools/**'
+      - 'tests/test_collection_packs.py'
+      - '.github/workflows/pages.yml'
+      - 'src/**'
+      - 'Cargo.lock'
+  workflow_dispatch:
+  schedule:
+    - cron: '47 16 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: modding-knowledge-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.99.1'
+      - run: python -m pip install PyYAML==6.0.3
+      - run: python -m unittest discover -s tests -v
+      - run: cargo test --locked --all-targets
+      - name: Exact canonical bundle, native import and replay
+        run: |
+          python tools/build_reviewed_bundle.py
+          git diff --exit-code -- data/reviewed-bundle.json
+          cargo run --locked --example seed_reviewed_bundle -- public-native.sqlite
+          python tools/validate_snapshot.py public-native.sqlite
+      - name: Build all game views and verify exact data parity
+        run: |
+          python tools/build_game_collections.py site-dist
+          node tools/test_collection_site.cjs site-dist
+          python -c "import gzip; from pathlib import Path; Path('site-dist/modding-knowledge.sqlite.gz').write_bytes(gzip.compress(Path('public-native.sqlite').read_bytes(),mtime=0))"
+          python -c "import hashlib,json; from pathlib import Path; p=Path('site-dist/manifest.json'); d=json.loads(p.read_text()); d['native_database_sha256']=hashlib.sha256(Path('public-native.sqlite').read_bytes()).hexdigest(); d['native_gzip_sha256']=hashlib.sha256(Path('site-dist/modding-knowledge.sqlite.gz').read_bytes()).hexdigest(); p.write_text(json.dumps(d,indent=2)+'\n')"
+      - name: Verify real Chromium interactions and narrow layouts
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.62.1
+          npx playwright install --with-deps chromium
+          node tools/test_collection_browser.mjs site-dist
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - uses: actions/deploy-pages@v4
+        id: deployment

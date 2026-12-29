@@ -1,0 +1,371 @@
+{
+  "packs": {
+    "cyberpunk2077-reviewed.json": {
+      "games": [
+        "cyberpunk2077"
+      ],
+      "sha256_lf": "bca9ac9f70f9fb76c9595482a8ea4d9c1f82af0a286180996bff3bc1ad320d45",
+      "sources": {
+        "cyberpunk2077-github-reviewed": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://github.com/",
+          "revision": "cyberpunk2077-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "cyberpunk2077-nexus-reviewed": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/cyberpunk2077/",
+          "revision": "cyberpunk2077-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "fallout4-reviewed.json": {
+      "games": [
+        "fallout4"
+      ],
+      "sha256_lf": "eb0581e7b75c4aaba1212193c291bab2fd924442d0a3b441244a9cccb9a14c98",
+      "sources": {
+        "manual-facts-f4se-silverlock-org": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "f4se.silverlock.org"
+          ],
+          "policy_url": "https://f4se.silverlock.org/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-loot-readthedocs-io": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "loot.readthedocs.io"
+          ],
+          "policy_url": "https://loot.readthedocs.io/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-mods-bethesda-net": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "mods.bethesda.net"
+          ],
+          "policy_url": "https://mods.bethesda.net/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-themidnightride-moddinglinked-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "themidnightride.moddinglinked.com"
+          ],
+          "policy_url": "https://themidnightride.moddinglinked.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-nexusmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "minecraft-historical-reviewed.json": {
+      "games": [
+        "minecraft-bedrock",
+        "minecraft-family",
+        "minecraft-java"
+      ],
+      "sha256_lf": "0dae909d9d0ea16525a4633179f5585add4c8e014b96dd68551db90e3171736f",
+      "sources": {
+        "owner-public-minecraft-historical-catalogs": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://github.com/Herbertofury/Mod-Workshop",
+          "revision": "owner-public-historical-projection-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "minecraft-java-radar.json": {
+      "games": [
+        "minecraft-java"
+      ],
+      "sha256_lf": "4cdba439ee9b5ebc1f8a80d98e894d6f74d323aec2f10726f377fa5970c116e6",
+      "sources": {
+        "manual-facts-api-modrinth-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "api.modrinth.com"
+          ],
+          "policy_url": "https://api.modrinth.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "minecraft-runtime-reviewed.json": {
+      "games": [
+        "minecraft-java"
+      ],
+      "sha256_lf": "49a0d298481229de5cfadfeb45dc8e856caf796d9d3ace1e708de75f8e6d5a90",
+      "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "sims3-reviewed.json": {
+      "games": [
+        "sims3"
+      ],
+      "sha256_lf": "9248c84894df67b76c8a9e6ea27fb186e8efe7ecc4ff9f93e8b47b44562b04d6",
+      "sources": {
+        "manual-facts-aroundthesims3-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "aroundthesims3.com"
+          ],
+          "policy_url": "https://aroundthesims3.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-ellacharmed-wordpress-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "ellacharmed.wordpress.com"
+          ],
+          "policy_url": "https://ellacharmed.wordpress.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-ifcasims-tumblr-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "ifcasims.tumblr.com"
+          ],
+          "policy_url": "https://ifcasims.tumblr.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-modthesims-info": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "modthesims.info"
+          ],
+          "policy_url": "https://modthesims.info/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-potato-ballad-sims-tumblr-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "potato-ballad-sims.tumblr.com"
+          ],
+          "policy_url": "https://potato-ballad-sims.tumblr.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-sketchbookpixels-tumblr-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "sketchbookpixels.tumblr.com"
+          ],
+          "policy_url": "https://sketchbookpixels.tumblr.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-thesimscatalog-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "thesimscatalog.com"
+          ],
+          "policy_url": "https://thesimscatalog.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-nexusmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-nraas-net": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nraas.net"
+          ],
+          "policy_url": "https://www.nraas.net/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-patreon-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.patreon.com"
+          ],
+          "policy_url": "https://www.patreon.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-simlogical-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.simlogical.com"
+          ],
+          "policy_url": "https://www.simlogical.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-thesimsresource-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.thesimsresource.com"
+          ],
+          "policy_url": "https://www.thesimsresource.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "sims4-reviewed.json": {
+      "games": [
+        "sims4"
+      ],
+      "sha256_lf": "e6a663a2d7e174fc07cc572d816ae012f1c5cf7f63b74a85528ec8b83cb6a745",
+      "sources": {
+        "manual-facts-www-curseforge-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.curseforge.com"
+          ],
+          "policy_url": "https://www.curseforge.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-twistedmexi-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.twistedmexi.com"
+          ],
+          "policy_url": "https://www.twistedmexi.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "skyrim-se-reviewed.json": {
+      "games": [
+        "skyrim-se"
+      ],
+      "sha256_lf": "f40f215a18ec151b4b0166caa58da7054512dc6a5a529881edd2182145350477",
+      "sources": {
+        "skyrim-animation-tools-reviewed-2026-08": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "bowlroll.net",
+            "cascadeur.com",
+            "extensions.blender.org",
+            "github.com",
+            "sites.google.com",
+            "store.steampowered.com",
+            "www.blender.org",
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/skyrimspecialedition",
+          "revision": "skyrim-collection-manual-fact-projection-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "skyrim-radar-reviewed-2026-12": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com",
+            "modholdmods.com",
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/skyrimspecialedition",
+          "revision": "skyrim-collection-manual-fact-projection-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "skyrim-repair-tools-reviewed-2026-11": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com",
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/skyrimspecialedition",
+          "revision": "skyrim-collection-manual-fact-projection-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,730 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Curated historical research and December radar; source-scoped, not independently tested.",
+  "games": {
+    "fallout4": "Fallout 4"
+  },
+  "sources": {
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-themidnightride-moddinglinked-com": "https://themidnightride.moddinglinked.com/",
+    "manual-facts-mods-bethesda-net": "https://mods.bethesda.net/",
+    "manual-facts-f4se-silverlock-org": "https://f4se.silverlock.org/",
+    "manual-facts-loot-readthedocs-io": "https://loot.readthedocs.io/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-themidnightride-moddinglinked-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-mods-bethesda-net": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-f4se-silverlock-org": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-loot-readthedocs-io": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "bethesda:fallout4:mod:1733674",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Vivid Hair Colors"
+    },
+    {
+      "id": "github:AI-Underdog/FallrimTools-Re-Saver",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "FallrimTools ReSaver Java fork"
+    },
+    {
+      "id": "github:Gistix/CreationEngineRaytracing",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Creation Engine Raytracing"
+    },
+    {
+      "id": "github:Jolley71717/F4Multiplayer",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "F4Multiplayer"
+    },
+    {
+      "id": "github:Mutagen-Modding/Mutagen",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "Mutagen"
+    },
+    {
+      "id": "github:Mutagen-Modding/Synthesis",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "Synthesis"
+    },
+    {
+      "id": "github:Nexus-Mods/node-gamebryo-savegames",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "node-gamebryo-savegames"
+    },
+    {
+      "id": "github:ianpatt/f4se",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "F4SE"
+    },
+    {
+      "id": "github:loot/loot:fallout4",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "LOOT"
+    },
+    {
+      "id": "github:nopse0/f4ee-patched",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "f4ee-patched"
+    },
+    {
+      "id": "github:pub-struct/fo4-save-cleaner",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "fo4-save-cleaner"
+    },
+    {
+      "id": "guide:moddinglinked:fallout4:esl",
+      "game_id": "fallout4",
+      "kind": "guide",
+      "name": "The Midnight Ride — Light Plugins"
+    },
+    {
+      "id": "nexus:fallout4:mod:110975",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "ReSaver Plus Plus"
+    },
+    {
+      "id": "nexus:fallout4:mod:111469",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Tacticool - Procedural Weapon Handling"
+    },
+    {
+      "id": "nexus:fallout4:mod:113030",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Roadside Motel"
+    },
+    {
+      "id": "nexus:fallout4:mod:113102",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Hotkey Mayhem Annihilator - Every Mod Action In One Window"
+    },
+    {
+      "id": "nexus:fallout4:mod:113148",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Chinese Tulou - Settlement Kit"
+    },
+    {
+      "id": "nexus:fallout4:mod:113270",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "American Roads - Settlement Kit"
+    },
+    {
+      "id": "nexus:fallout4:mod:113313",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "New Worlds Imports"
+    },
+    {
+      "id": "nexus:fallout4:mod:113334",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Commonwealth Relit"
+    },
+    {
+      "id": "nexus:fallout4:mod:113396",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Dynamic Mechanist Lair Settlement Overhaul"
+    },
+    {
+      "id": "nexus:fallout4:mod:12631",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "LooksMenu"
+    },
+    {
+      "id": "nexus:fallout4:mod:19314",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Commonwealth Cuts"
+    },
+    {
+      "id": "nexus:fallout4:mod:21365",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "512 Standalone Hair Colors"
+    },
+    {
+      "id": "nexus:fallout4:mod:22633",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "FallrimTools / ReSaver"
+    },
+    {
+      "id": "nexus:fallout4:mod:24830",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Looks Menu Customization Compendium"
+    },
+    {
+      "id": "nexus:fallout4:mod:2737",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "FO4Edit / xEdit"
+    },
+    {
+      "id": "nexus:fallout4:mod:35382",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Faster Workshop"
+    },
+    {
+      "id": "nexus:fallout4:mod:44798",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "High FPS Physics Fix"
+    },
+    {
+      "id": "nexus:fallout4:mod:48078",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Weapon Debris Crash Fix"
+    },
+    {
+      "id": "nexus:fallout4:mod:48460",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "Ruddy88 ESLify"
+    },
+    {
+      "id": "nexus:fallout4:mod:49300",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "FallUI - Workbench"
+    },
+    {
+      "id": "nexus:fallout4:mod:56465",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Looks Menu Customization Compendium Fix"
+    },
+    {
+      "id": "nexus:fallout4:mod:66051",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Munitions - Ammo Expansion Project"
+    },
+    {
+      "id": "nexus:fallout4:mod:66052",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Munitions - Official Patch Repository"
+    },
+    {
+      "id": "nexus:fallout4:mod:84214",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Addictol"
+    },
+    {
+      "id": "nexus:fallout4:mod:96728",
+      "game_id": "fallout4",
+      "kind": "tool",
+      "name": "RJ's FO4 ESL Checker"
+    }
+  ],
+  "observations": [
+    {
+      "id": "bethesda:fallout4:mod:1733674:collection:badba10d9c7feb5594af",
+      "entity_id": "bethesda:fallout4:mod:1733674",
+      "source_id": "manual-facts-mods-bethesda-net",
+      "source_url": "https://mods.bethesda.net/en/fallout4/mod-detail/1733674",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Author workaround: choose color using a vanilla hair style before switching to modded hair.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:AI-Underdog/FallrimTools-Re-Saver:collection:d286eec943b76021590c",
+      "entity_id": "github:AI-Underdog/FallrimTools-Re-Saver",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/AI-Underdog/FallrimTools-Re-Saver",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Save maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":\"7.28-SNAPSHOT\",\"observed_at\":\"2026-06-18\",\"summary\":\"Fork targets Java 24 compatibility; exact Fallout build and packaged release unverified.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "7.28-SNAPSHOT",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Gistix/CreationEngineRaytracing:collection:28421688175168cdb8a1",
+      "entity_id": "github:Gistix/CreationEngineRaytracing",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Gistix/CreationEngineRaytracing/releases",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Graphics\",\"completeness\":\"partial\",\"dependencies\":[\"F4SE\",\"Address Library\",\"DXR 1.1 and D3D12 FL12_1 GPU\"],\"dependency_claims\":{\"optional\":[\"Dear Modding UI\"],\"recommended\":[\"Addictol crash logger\"],\"required\":[\"F4SE\",\"Address Library\",\"DXR 1.1 and D3D12 FL12_1 GPU\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author release report; not independently tested\",\"github_stars\":null,\"mod_version\":\"0.1.3-3bf4a81\",\"observed_at\":\"2026-12-29\",\"related_source_urls\":[\"https://www.nexusmods.com/fallout4/mods/113211\"],\"release_history\":[{\"asset_bytes\":60372816,\"asset_sha256\":\"c699051c81a7f8bee9f80cd76ac4b7ae97ead004332286dc371c008384369c92\",\"date\":\"2026-12-28\",\"summary\":\"Removed DXVK detection to improve standalone ReShade/ENB interoperability; avoids an empty settings overwrite.\",\"version\":\"0.1.1-da22e50\"}],\"summary\":\"Hardware raytracing and physically based lighting; next release fixes old-gen composite target and instancing. Independent performance and complete runtime compatibility remain unverified.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.3-3bf4a81",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Jolley71717/F4Multiplayer:collection:627a4b833c6a313d4d33",
+      "entity_id": "github:Jolley71717/F4Multiplayer",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Jolley71717/F4Multiplayer/releases",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":[\"1.11.240\"],\"category\":\"Multiplayer\",\"completeness\":\"partial\",\"dependencies\":[\"F4SE 0.7.9\",\"Matching Address Library\"],\"dependency_claims\":{\"required\":[\"F4SE 0.7.9\",\"Matching Address Library\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"0.42.1\",\"observed_at\":\"2026-12-28\",\"related_source_urls\":[\"https://www.nexusmods.com/fallout4/mods/109812\"],\"summary\":\"Experimental co-op; author tested Steam 1.11.240. Releases 0.42.0 and 0.42.1 interoperate but all clients and server need .1 for complete fixes; 0.41 incompatible.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "[\"1.11.240\"]",
+      "mod_version": "0.42.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Mutagen-Modding/Mutagen:collection:8898f1d79778dff81f88",
+      "entity_id": "github:Mutagen-Modding/Mutagen",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mutagen-Modding/Mutagen",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Bethesda plugin data library; not a save cleaner. Exact Fallout 4 release/runtime support must be checked.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Mutagen-Modding/Synthesis:collection:756f8d4b26fdd578c8ba",
+      "entity_id": "github:Mutagen-Modding/Synthesis",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mutagen-Modding/Synthesis",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Load-order-aware patcher framework; not a save cleaner.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Nexus-Mods/node-gamebryo-savegames:collection:6411cefbda6266afd275",
+      "entity_id": "github:Nexus-Mods/node-gamebryo-savegames",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Nexus-Mods/node-gamebryo-savegames",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Save maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Developer library for parsing Gamebryo/Creation save games including Fallout 4.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:ianpatt/f4se:collection:82e6e84e4ab15998d8e3",
+      "entity_id": "github:ianpatt/f4se",
+      "source_id": "manual-facts-f4se-silverlock-org",
+      "source_url": "https://f4se.silverlock.org/",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Framework\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"runtime_version_pairs\":[{\"runtime\":\"1.11.221\",\"version\":\"0.7.8\"},{\"runtime\":\"1.10.984\",\"version\":\"0.7.2\"},{\"runtime\":\"1.10.163\",\"version\":\"0.6.23\"}],\"summary\":\"Script extender with runtime-specific builds. Historical mappings reviewed: 1.11.221→0.7.8; 1.10.984→0.7.2; 1.10.163→0.6.23. Existing repo ID preserved; consult provider for newer versions.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:loot/loot:fallout4:collection:41a7032d0f9264259751",
+      "entity_id": "github:loot/loot:fallout4",
+      "source_id": "manual-facts-loot-readthedocs-io",
+      "source_url": "https://loot.readthedocs.io/en/0.29.1/app/usage/main.html",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Load order\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"repository reviewed source\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-11-14\",\"summary\":\"Load order tool; existing exact repository identity preserved. Conditional metadata is not an evaluated compatibility guarantee.\",\"user_rating\":null}",
+      "observed_unix": 1794614400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:nopse0/f4ee-patched:collection:af164f3568d872a3a052",
+      "entity_id": "github:nopse0/f4ee-patched",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/nopse0/f4ee-patched",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"LooksMenu-related patch project; exact applicability unknown.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:pub-struct/fo4-save-cleaner:collection:8297f78c8638073b8958",
+      "entity_id": "github:pub-struct/fo4-save-cleaner",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/pub-struct/fo4-save-cleaner",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Save maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Experimental CLI analyzes Fallout 4 FOS saves and can write a separate cleaned copy; test copies only.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "guide:moddinglinked:fallout4:esl:collection:e21f864d9f28a5c95e7c",
+      "entity_id": "guide:moddinglinked:fallout4:esl",
+      "source_id": "manual-facts-themidnightride-moddinglinked-com",
+      "source_url": "https://themidnightride.moddinglinked.com/esl.html",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":[\"FO4Edit/xEdit\"],\"dependency_claims\":{\"required\":[\"FO4Edit/xEdit\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Documents xEdit light flagging through PseudoESL and SetESL for eligible plugins; compaction is distinct and changes IDs.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:110975:collection:914740f26917e1685714",
+      "entity_id": "nexus:fallout4:mod:110975",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/110975",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Save maintenance\",\"completeness\":\"partial\",\"dependencies\":[],\"dependency_claims\":{\"optional\":[\"ReSaverHelper 15 for 1.10.163/1.10.984/1.11.x; requires matching F4SE and Address Library\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"131\",\"observed_at\":\"2026-12-28\",\"summary\":\"Save inspection/editing; version 131 adjusts font size; earlier versions improve startup and loose script scanning; no measured speedup recorded.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "131",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:111469:collection:188b5c94df674a196cbc",
+      "entity_id": "nexus:fallout4:mod:111469",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/111469",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Gameplay\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"0.25.61\",\"observed_at\":\"2026-12-28\",\"summary\":\"Procedural weapon handling in-game; version 0.25.61 fixes RegisterD3DTexture crash; exact build combination not verified.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "0.25.61",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113030:collection:bf81f9cd8195322bb6de",
+      "entity_id": "nexus:fallout4:mod:113030",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113030",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Settlements\",\"completeness\":\"partial\",\"dependencies\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-12-29\",\"summary\":\"Modular motel workshop structures, rooms and parking; menu may conflict with another WorkshopMenu01Build editor.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113102:collection:7fe083a9c9126cff4edb",
+      "entity_id": "nexus:fallout4:mod:113102",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113102",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":[\"1.10.163\",\"1.10.984\",\"1.11.221\",\"1.11.240\"],\"category\":\"Interface\",\"completeness\":\"partial\",\"dependencies\":[\"Mod Configuration Menu\",\"Runtime Database for exact game version\"],\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-12-29\",\"summary\":\"Groups MCM mod actions in one searchable interface. Creator lists one build supporting four runtime versions.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "[\"1.10.163\", \"1.10.984\", \"1.11.221\", \"1.11.240\"]",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113148:collection:56d26cbf1a0b0f099cde",
+      "entity_id": "nexus:fallout4:mod:113148",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113148",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Settlements\",\"completeness\":\"partial\",\"dependencies\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-12-29\",\"summary\":\"Settlement structures inspired by Fujian tulou; creator discloses AI-assisted texturing, modeling and scripting.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113270:collection:0da9e02c5c7cfb1b0c93",
+      "entity_id": "nexus:fallout4:mod:113270",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113270",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Settlements\",\"completeness\":\"partial\",\"dependencies\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-12-29\",\"summary\":\"Road, sidewalk and driveway pieces in new and weathered styles; connects to Roadside Motel 1.0.3 parking edge.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113313:collection:a011dd7ed63b5ddc723f",
+      "entity_id": "nexus:fallout4:mod:113313",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113313",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Settlements\",\"completeness\":\"partial\",\"dependencies\":[\"F4SE\",\"MCM\",\"B.A.C.U.P.\",\"At least one converted world\"],\"dependency_claims\":{\"conditional\":[\"World-specific master plugins\"],\"required\":[\"F4SE\",\"MCM\",\"B.A.C.U.P.\",\"At least one converted world\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"1.0\",\"observed_at\":\"2026-12-28\",\"summary\":\"Exposes approximately 4,000 assets from separate converted worlds; original converted assets are not bundled.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113334:collection:95a2f58fddaeabba67fb",
+      "entity_id": "nexus:fallout4:mod:113334",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113334",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":[\"1.10.163\"],\"category\":\"Graphics\",\"completeness\":\"partial\",\"dependencies\":[\"3DMigoto\"],\"dependency_claims\":{\"not_required\":[\"F4SE\"],\"required\":[\"3DMigoto\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"1 beta\",\"observed_at\":\"2026-12-28\",\"summary\":\"Beta 3DMigoto-based relighting; no ESP; early evidence excludes ENB/CS/water/parallax overlays.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "[\"1.10.163\"]",
+      "mod_version": "1 beta",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113396:collection:eb34ad46833ff3faef39",
+      "entity_id": "nexus:fallout4:mod:113396",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113396",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Settlements\",\"completeness\":\"partial\",\"dependencies\":[\"Automatron DLC\"],\"dependency_claims\":{\"optional\":[\"F4SE\",\"Workshop Framework\"],\"required\":[\"Automatron DLC\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; dated radar observation, not latest or independently tested\",\"github_stars\":null,\"mod_version\":\"1.0\",\"observed_at\":\"2026-12-28\",\"summary\":\"Expands the Mechanist Lair workshop and robot-building options; experimental firefight mode; high robot counts may lag.\",\"user_rating\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:12631:collection:20863460d2b025cfd29e",
+      "entity_id": "nexus:fallout4:mod:12631",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12631",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":[\"1.11.221\"],\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":[\"Matching F4SE\"],\"dependency_claims\":{\"required\":[\"Matching F4SE\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":\"1.7.0.3\",\"observed_at\":\"2026-06-18\",\"summary\":\"Runtime-specific F4SE plugin for character customization. Version 1.7.0.3 lists runtime 1.11.221; match exact game build, not newest blindly.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "[\"1.11.221\"]",
+      "mod_version": "1.7.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:19314:collection:5b957ad7294c14c14234",
+      "entity_id": "nexus:fallout4:mod:19314",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/19314",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":[],\"dependency_claims\":{\"one_of\":[\"Nuka-World DLC\",\"Zella's Hair Dye Collection\",\"Looks Menu Customization Compendium\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Extra top colors need one of the cited palette/DLC options.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:21365:collection:520acdabec5694b48134",
+      "entity_id": "nexus:fallout4:mod:21365",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/21365",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Additional hair color choices; exact runtime and dependencies require refresh.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:22633:collection:b18cf5fb1961d444506c",
+      "entity_id": "nexus:fallout4:mod:22633",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/22633",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Save maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"related_source_urls\":[\"https://github.com/mdfairch/FallrimTools\"],\"summary\":\"Save inspection and editing. Unattached script instances can be normal in Fallout 4; do not blindly remove them. June 2026 file and page version differed.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:24830:collection:e2ff314a70e3e866b490",
+      "entity_id": "nexus:fallout4:mod:24830",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/24830",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":[\"LooksMenu\"],\"dependency_claims\":{\"required\":[\"LooksMenu\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Extends customization palette; later fix available. Review conflict winners.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:2737:collection:0940759c175ad2d171a5",
+      "entity_id": "nexus:fallout4:mod:2737",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/2737",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":\"4.1.5f\",\"observed_at\":\"2026-06-18\",\"related_source_urls\":[\"https://tes5edit.github.io/docs/8-managing-mod-files.html\",\"https://tes5edit.github.io/whatsnew.html\"],\"summary\":\"Plugin conflict detection, ESL flagging and FormID compaction. Compaction can break saves, patches, FaceGen, voice files and hardcoded IDs.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.5f",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:35382:collection:7fce077767945b13360d",
+      "entity_id": "nexus:fallout4:mod:35382",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/35382",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Performance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"related_source_urls\":[\"https://github.com/reg2k/fo4-faster-workshop\"],\"summary\":\"Optimizes settlement construction-menu loading. Does not establish weapon workbench preview improvement. Avoid duplicate functionality with Addictol without checking configuration.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:44798:collection:8365b9d3c16e46b931c7",
+      "entity_id": "nexus:fallout4:mod:44798",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/44798",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Performance\",\"completeness\":\"partial\",\"dependencies\":[\"F4SE\",\"Address Library for F4SE Plugins\"],\"dependency_claims\":{\"required\":[\"F4SE\",\"Address Library for F4SE Plugins\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Engine timing, object rotation, frame pacing fixes; select version matching game executable.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:48078:collection:d85704551481ef1d1250",
+      "entity_id": "nexus:fallout4:mod:48078",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48078",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Performance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Addresses crashes associated with Nvidia Weapon Debris setting; exact version applicability not verified.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:48460:collection:32e5f60926170570815c",
+      "entity_id": "nexus:fallout4:mod:48460",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/48460",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":[\"FO4Edit/xEdit\"],\"dependency_claims\":{\"required\":[\"FO4Edit/xEdit\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":\"1.0\",\"observed_at\":\"2026-06-18\",\"summary\":\"Older xEdit convenience script for ESL-eligible plugins.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:49300:collection:97f954ad1ee5f246ee06",
+      "entity_id": "nexus:fallout4:mod:49300",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/49300",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Interface\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Workbench interface replacement; historical lead for browsing/navigation stutter, not evidence of measured FPS improvement.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:56465:collection:cc14b80438d78b4d6d9e",
+      "entity_id": "nexus:fallout4:mod:56465",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/56465",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Character customization\",\"completeness\":\"partial\",\"dependencies\":[\"LooksMenu\",\"Looks Menu Customization Compendium\"],\"dependency_claims\":{\"required\":[\"LooksMenu\",\"Looks Menu Customization Compendium\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Corrective patch for LMCC; load after the original and verify exact runtime compatibility.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:66051:collection:dba65235dac47b9dd3f6",
+      "entity_id": "nexus:fallout4:mod:66051",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/66051",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Framework\",\"completeness\":\"partial\",\"dependencies\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":\"1.3.4\",\"observed_at\":\"2026-12-29\",\"summary\":\"Modular in-game ammo expansion/framework with selectable additions; official patch repository is separately available.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:66052:collection:003f307e4edbe1c20058",
+      "entity_id": "nexus:fallout4:mod:66052",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/66052",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Compatibility\",\"completeness\":\"partial\",\"dependencies\":[\"Munitions - Ammo Expansion Project\"],\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"author-declared; no independent gameplay verification\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-12-29\",\"summary\":\"Separate official collection of patches for the Munitions framework.\",\"user_rating\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:84214:collection:0872e1a60364e3b7cc72",
+      "entity_id": "nexus:fallout4:mod:84214",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/84214",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Performance\",\"completeness\":\"partial\",\"dependencies\":null,\"dependency_claims\":null,\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":null,\"observed_at\":\"2026-06-18\",\"summary\":\"Engine-fix suite with workshop, workbench and FaceGen options. Overlapping Buffout variants, X-Cell, Mentats and Faster Workshop functionality requires careful version/configuration review.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:96728:collection:0cda4360856119e03a9a",
+      "entity_id": "nexus:fallout4:mod:96728",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/96728",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":null,\"category\":\"Plugin maintenance\",\"completeness\":\"partial\",\"dependencies\":[\"FO4Edit/xEdit\"],\"dependency_claims\":{\"required\":[\"FO4Edit/xEdit\"]},\"downloads\":null,\"endorsements\":null,\"evidence_status\":\"historical review\",\"github_stars\":null,\"mod_version\":\"1.0\",\"observed_at\":\"2026-06-18\",\"summary\":\"xEdit script for screening ESL conversion risks; not a complete converter.\",\"user_rating\":null}",
+      "observed_unix": 1781740800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

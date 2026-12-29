@@ -1,6 +1,7 @@
 """Deterministically combine only checked-in reviewed public projections. No network."""
 import json
 from reviewed_distributor_packs import admit_distributor_packs
+from admit_collection_packs import admit_collection_packs
 from refresh_modrinth import ID, ORIGIN, check_policy
 from pathlib import Path
 def verified_creator_memberships(projects, memberships, approved_project_ids):
@@ -92,6 +93,7 @@ health=json.loads((data/'github-health-reviewed.json').read_text(encoding='utf-8
 bundle['sources']['github-reviewed-public-facts']='https://docs.github.com/en/site-policy/github-terms/github-terms-of-service'
 bundle['source_policy_revisions']['github-reviewed-public-facts']=health['source_policy_revision']
 bundle['observations'].extend(health['observations'])
+admit_collection_packs(bundle,root)
 for section in ('entities','observations'):
     rows=bundle[section]
     assert len({r['id'] for r in rows})==len(rows), 'Duplicate identities'

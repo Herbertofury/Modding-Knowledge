@@ -1,0 +1,1501 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Curated historical creator index and Dec29 radar; source-scoped, not independently tested.",
+  "games": {
+    "sims4": "The Sims 4"
+  },
+  "sources": {
+    "manual-facts-www-twistedmexi-com": "https://www.twistedmexi.com/",
+    "manual-facts-www-curseforge-com": "https://www.curseforge.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-twistedmexi-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "curseforge:sims4:project:build-with-me-v1-0-0",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Build With Me"
+    },
+    {
+      "id": "curseforge:sims4:project:dmr-npc-university",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "DMR NPC University"
+    },
+    {
+      "id": "curseforge:sims4:project:event-search",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Event Search"
+    },
+    {
+      "id": "curseforge:sims4:project:functional-university-classes",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Functional University Classes"
+    },
+    {
+      "id": "curseforge:sims4:project:handson",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "HandsOn"
+    },
+    {
+      "id": "curseforge:sims4:project:height-sync",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Height Sync"
+    },
+    {
+      "id": "curseforge:sims4:project:meal-schedule",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Meal Schedule"
+    },
+    {
+      "id": "curseforge:sims4:project:more-than-8-sims-full-household-cas",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "More Than 8 Sims — Full Household CAS"
+    },
+    {
+      "id": "curseforge:sims4:project:needs-always-visible",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Needs Always Visible"
+    },
+    {
+      "id": "curseforge:sims4:project:persona-100-traits-309-social-interactions",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Persona"
+    },
+    {
+      "id": "curseforge:sims4:project:pocket-photo-studio",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Pocket Photo Studio"
+    },
+    {
+      "id": "curseforge:sims4:project:reverence-dance-studio",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Reverence Dance Studio"
+    },
+    {
+      "id": "curseforge:sims4:project:sizeswap",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "SizeSwap"
+    },
+    {
+      "id": "curseforge:sims4:project:sizeswap-recolor",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "SizeSwap Recolor"
+    },
+    {
+      "id": "curseforge:sims4:project:subtle-faces",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Subtle Faces"
+    },
+    {
+      "id": "curseforge:sims4:project:vampire-bat-familiar",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Vampire Bat Familiar"
+    },
+    {
+      "id": "curseforge:sims4:project:vampire-population-manager-vpm",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Vampire Population Manager"
+    },
+    {
+      "id": "twistedmexi:project:alien-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Alien Toggle"
+    },
+    {
+      "id": "twistedmexi:project:all-cheats",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "All Cheats"
+    },
+    {
+      "id": "twistedmexi:project:all-scenarios",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "All Scenarios"
+    },
+    {
+      "id": "twistedmexi:project:always-freebuild",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Always FreeBuild"
+    },
+    {
+      "id": "twistedmexi:project:always-fulleditmode",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Always FullEditMode"
+    },
+    {
+      "id": "twistedmexi:project:always-moveobjects-on",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Always MoveObjects On"
+    },
+    {
+      "id": "twistedmexi:project:always-testingcheats",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Always Testing"
+    },
+    {
+      "id": "twistedmexi:project:better-buildbuy-organized-debug",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Better BuildBuy: Organized Debug"
+    },
+    {
+      "id": "twistedmexi:project:better-cheat-console",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Better Cheat Console"
+    },
+    {
+      "id": "twistedmexi:project:better-exceptions",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Better Exceptions"
+    },
+    {
+      "id": "twistedmexi:project:better-family-tree-search-expand",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Better Family Tree: Search & Expand"
+    },
+    {
+      "id": "twistedmexi:project:better-inventory",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Better Inventory"
+    },
+    {
+      "id": "twistedmexi:project:buildbuy-deletion-bugfix",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "BuildBuy Deletion BugFix"
+    },
+    {
+      "id": "twistedmexi:project:buildmode-freecam",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "BuildMode FreeCam"
+    },
+    {
+      "id": "twistedmexi:project:burnout-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Burnout Toggle"
+    },
+    {
+      "id": "twistedmexi:project:celebrity-quirk-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Celebrity Quirk Toggle"
+    },
+    {
+      "id": "twistedmexi:project:cheat-console-fix",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Cheat Console Fix"
+    },
+    {
+      "id": "twistedmexi:project:clean-ui",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Clean UI"
+    },
+    {
+      "id": "twistedmexi:project:club-credit",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Club Credit"
+    },
+    {
+      "id": "twistedmexi:project:coastal-basements-pools",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Coastal Basements & Pools"
+    },
+    {
+      "id": "twistedmexi:project:day-walkers",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Day Walkers"
+    },
+    {
+      "id": "twistedmexi:project:daybreak",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "DayBreak"
+    },
+    {
+      "id": "twistedmexi:project:decorative-vehicles-cheat",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Decorative Vehicles Cheat"
+    },
+    {
+      "id": "twistedmexi:project:destroy-object-cheat-fix",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Destroy Object Cheat Fix"
+    },
+    {
+      "id": "twistedmexi:project:dimmed-inactive-rentals",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Dimmed Inactive Rentals"
+    },
+    {
+      "id": "twistedmexi:project:dual-wedding-systems",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Dual Wedding Systems"
+    },
+    {
+      "id": "twistedmexi:project:ea-personalized-experience",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "EA Personalized Experience"
+    },
+    {
+      "id": "twistedmexi:project:error-code-zero-save-fix",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Error Code Zero Save Fix"
+    },
+    {
+      "id": "twistedmexi:project:expandable-buildbuy-catalog",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Expandable BuildBuy Catalog"
+    },
+    {
+      "id": "twistedmexi:project:full-house",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Full House"
+    },
+    {
+      "id": "twistedmexi:project:infants-are-objects",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Infants Are Objects"
+    },
+    {
+      "id": "twistedmexi:project:labeled-rental-units",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Labeled Rental Units"
+    },
+    {
+      "id": "twistedmexi:project:lifetime-skills",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Lifetime Skills"
+    },
+    {
+      "id": "twistedmexi:project:live-drag",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Live Drag"
+    },
+    {
+      "id": "twistedmexi:project:mermaid-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Mermaid Toggle"
+    },
+    {
+      "id": "twistedmexi:project:milestones-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Milestones Toggle"
+    },
+    {
+      "id": "twistedmexi:project:modguard-mod-malware-protection",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "ModGuard: Mod Malware Protection"
+    },
+    {
+      "id": "twistedmexi:project:more-rentals",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "More Rentals"
+    },
+    {
+      "id": "twistedmexi:project:neighborhood-stories-viewer",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Neighborhood Stories Viewer"
+    },
+    {
+      "id": "twistedmexi:project:no-walking-and-texting",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "No Walking and Texting"
+    },
+    {
+      "id": "twistedmexi:project:no-weather-buildbuy",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "No Weather BuildBuy"
+    },
+    {
+      "id": "twistedmexi:project:phone-search",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Phone Search"
+    },
+    {
+      "id": "twistedmexi:project:really-clean-ui",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "REALLY Clean UI"
+    },
+    {
+      "id": "twistedmexi:project:searchable-household-management",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Household Management"
+    },
+    {
+      "id": "twistedmexi:project:searchable-pose-player",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Pose Player"
+    },
+    {
+      "id": "twistedmexi:project:searchable-recipes",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Recipes"
+    },
+    {
+      "id": "twistedmexi:project:searchable-restaurant-menu",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Restaurant Menu"
+    },
+    {
+      "id": "twistedmexi:project:searchable-sims-picker",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Sims Picker"
+    },
+    {
+      "id": "twistedmexi:project:searchable-visit-menu",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Searchable Visit Menu"
+    },
+    {
+      "id": "twistedmexi:project:secret-lab-build-buy",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Secret Lab Build Buy"
+    },
+    {
+      "id": "twistedmexi:project:sell-inventory",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Sell Inventory"
+    },
+    {
+      "id": "twistedmexi:project:set-age-cheat",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Set Age Cheat"
+    },
+    {
+      "id": "twistedmexi:project:smarter-pie-menu-searchable-interactions",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Smarter Pie Menu: Searchable Interactions"
+    },
+    {
+      "id": "twistedmexi:project:smarter-save-menu-searchable-saves",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Smarter Save Menu: Searchable Saves"
+    },
+    {
+      "id": "twistedmexi:project:social-compatibility-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Social Compatibility Toggle"
+    },
+    {
+      "id": "twistedmexi:project:strangerville-story-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Strangerville Story Toggle"
+    },
+    {
+      "id": "twistedmexi:project:t-o-o-l-takes-objects-off-lot",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "T.O.O.L. (Takes Objects Off Lot)"
+    },
+    {
+      "id": "twistedmexi:project:underworlds",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Underworlds"
+    },
+    {
+      "id": "twistedmexi:project:values-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Values Toggle"
+    },
+    {
+      "id": "twistedmexi:project:vampire-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Vampire Toggle"
+    },
+    {
+      "id": "twistedmexi:project:werewolf-toggle",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Werewolf Toggle"
+    }
+  ],
+  "observations": [
+    {
+      "id": "curseforge:sims4:project:build-with-me-v1-0-0:collection:37ce96b9b61a52259bfe",
+      "entity_id": "curseforge:sims4:project:build-with-me-v1-0-0",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/build-with-me-v1-0-0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10679921\",\"file_url\":\"https://www.curseforge.com/sims4/mods/build-with-me-v1-0-0/files/10679921\",\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Cross-save furniture favorites, CC support, live shopping and placement using household funds.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.0.0\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:dmr-npc-university:collection:3331a8260d5c4519233e",
+      "entity_id": "curseforge:sims4:project:dmr-npc-university",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/dmr-npc-university",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"XML Injector\",\"Discover University\"],\"downloads\":null,\"file_id\":\"10680190\",\"file_url\":\"https://www.curseforge.com/sims4/mods/dmr-npc-university/files/10680190\",\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"NPC application, coursework, degrees and employment. NPC Work & School optional.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"0.7.4\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "0.7.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:event-search:collection:8b4565dc7280353b8210",
+      "entity_id": "curseforge:sims4:project:event-search",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/event-search",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10689423\",\"file_url\":\"https://www.curseforge.com/sims4/mods/event-search/files/10689423\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"beta\",\"summary\":\"Search, tags and favorites for events; incompatible with other event-window replacements.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:functional-university-classes:collection:1eec3cd1bbdf84ad3178",
+      "entity_id": "curseforge:sims4:project:functional-university-classes",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/functional-university-classes",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"Discover University\"],\"downloads\":null,\"file_id\":\"10701075\",\"file_url\":\"https://www.curseforge.com/sims4/mods/functional-university-classes/files/10701075\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Optional High School Years equipment.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.1\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:handson:collection:0aafe542fbd64ea4a08d",
+      "entity_id": "curseforge:sims4:project:handson",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/handson",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10705811\",\"file_url\":\"https://www.curseforge.com/sims4/mods/handson/files/10705811\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Corrects furnishings lost when Manage Worlds has no active household; time and collection fixes.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"3.1\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:height-sync:collection:f8109b6bef0a79d0ef8b",
+      "entity_id": "curseforge:sims4:project:height-sync",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/height-sync",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Animation\",\"creator\":null,\"dependencies\":[\"Supported height slider\"],\"downloads\":null,\"file_id\":\"10659660\",\"file_url\":\"https://www.curseforge.com/sims4/mods/height-sync/files/10659660\",\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-27\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Temporarily restores normal height for animation; preserves exact slider values with recovery on interrupted sessions.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.0.2\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:meal-schedule:collection:2b38143bbb3cac8ca87f",
+      "entity_id": "curseforge:sims4:project:meal-schedule",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/meal-schedule",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"XML Injector\",\"Lot 51 Core\"],\"downloads\":null,\"file_id\":\"10702898\",\"file_url\":\"https://www.curseforge.com/sims4/mods/meal-schedule/files/10702898\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Adds meal scheduling.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:more-than-8-sims-full-household-cas:collection:708ff2fc49791e9f6d1a",
+      "entity_id": "curseforge:sims4:project:more-than-8-sims-full-household-cas",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/more-than-8-sims-full-household-cas",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"CAS\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10679280\",\"file_url\":\"https://www.curseforge.com/sims4/mods/more-than-8-sims-full-household-cas/files/10679280\",\"game_patch\":\"1.130.87.1020\",\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Windows only for stated patch. Up to 64; use MCCC Modify Household in CAS or arkhejinn.cas.household. Other CAS entry can remove extras. Gallery merge/replace protection; optional Gallery package conflicts with Off-Lot Build/Buy 1.3.4.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"1.1.0\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:needs-always-visible:collection:ab8cbb4397f836c7be93",
+      "entity_id": "curseforge:sims4:project:needs-always-visible",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/needs-always-visible",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10677138\",\"file_url\":\"https://www.curseforge.com/sims4/mods/needs-always-visible/files/10677138\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Needs display over clock; conflicts with InteractionQueueMain override. Occult-specific needs untested.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "1.130.87",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:persona-100-traits-309-social-interactions:collection:6abb3d75fadfc8120b0a",
+      "entity_id": "curseforge:sims4:project:persona-100-traits-309-social-interactions",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/persona-100-traits-309-social-interactions",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"XML Injector\",\"Lot 51 Core\"],\"downloads\":null,\"file_id\":\"10709122\",\"file_url\":\"https://www.curseforge.com/sims4/mods/persona-100-traits-309-social-interactions/files/10709122\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2026-12-29\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Personality growth, memories and gossip. Older version cannot read new history; separate save advised.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"5.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:pocket-photo-studio:collection:e28e507437aa6a91539a",
+      "entity_id": "curseforge:sims4:project:pocket-photo-studio",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/pocket-photo-studio",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[],\"downloads\":null,\"file_id\":\"10660191\",\"file_url\":\"https://www.curseforge.com/sims4/mods/pocket-photo-studio/files/10660191\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-27\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Photo creation, per-Sim age review, and repeated age prompt correction.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"2.0.4\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "1.130.87",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:reverence-dance-studio:collection:4dd2dd97d922a477a556",
+      "entity_id": "curseforge:sims4:project:reverence-dance-studio",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/reverence-dance-studio",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":null,\"dependencies\":[\"Seasons\",\"Get Together\",\"XML Injector\"],\"downloads\":null,\"file_id\":\"10694729\",\"file_url\":\"https://www.curseforge.com/sims4/mods/reverence-dance-studio/files/10694729\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"beta\",\"summary\":\"Creator and host dependency metadata differ on Get to Work; confirm before install. Possible dance club conflict.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:sizeswap-recolor:collection:8acee095e59c5a6e5aec",
+      "entity_id": "curseforge:sims4:project:sizeswap-recolor",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/sizeswap-recolor",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":null,\"dependencies\":[\"SizeSwap 2.8\"],\"downloads\":null,\"file_id\":\"10686070\",\"file_url\":\"https://www.curseforge.com/sims4/mods/sizeswap-recolor/files/10686070\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Optional recolor add-on (456.2 MB). Not compatible with SizeSwap 2.7.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"2.8\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "2.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:sizeswap:collection:3e90f5429594f762c208",
+      "entity_id": "curseforge:sims4:project:sizeswap",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/sizeswap",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10685916\",\"file_url\":\"https://www.curseforge.com/sims4/mods/sizeswap/files/10685916\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Furniture resizing and placement; additional seating and saved-color fixes. Matching version needed for Gallery results.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"2.8\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87",
+      "mod_version": "2.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:subtle-faces:collection:d8b87cca23215d7611a2",
+      "entity_id": "curseforge:sims4:project:subtle-faces",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/subtle-faces",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"CAS\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":\"10700872\",\"file_url\":\"https://www.curseforge.com/sims4/mods/subtle-faces/files/10700872\",\"game_patch\":\"1.130.87.1020\",\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"beta\",\"summary\":\"Creator-tested Windows build. Generates about 290 MB of data, twice that during changes; restart needed, OneDrive untested.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"0.2.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:vampire-bat-familiar:collection:4b4022355a68cb621d11",
+      "entity_id": "curseforge:sims4:project:vampire-bat-familiar",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/vampire-bat-familiar",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":null,\"dependencies\":null,\"downloads\":null,\"file_id\":null,\"file_url\":null,\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"unknown\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1798416000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:vampire-population-manager-vpm:collection:1ed5832ab0d49c724ffc",
+      "entity_id": "curseforge:sims4:project:vampire-population-manager-vpm",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/vampire-population-manager-vpm",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":null,\"dependencies\":[\"Vampires\",\"Demolition Konat UI Core 1.1.1 (Standard OR TOOL edition)\"],\"downloads\":null,\"file_id\":\"10680359\",\"file_url\":\"https://www.curseforge.com/sims4/mods/vampire-population-manager-vpm/files/10680359\",\"game_patch\":\"1.130.87\",\"github_stars\":null,\"observed_date\":\"2026-12-28\",\"performance_benchmark\":null,\"release_date\":\"2026-12-28\",\"source\":\"manual public project/file research, no catalog API replication\",\"status\":\"release\",\"summary\":\"Vampire ranks, powers, weaknesses and presets. Only one UI Core edition.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"0.1.2\"}",
+      "observed_unix": 1798416000,
+      "applicable_build": "1.130.87",
+      "mod_version": "0.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:alien-toggle:collection:cdaa173c1199205b858b",
+      "entity_id": "twistedmexi:project:alien-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/70239254\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:all-cheats:collection:0b013385b8a084414877",
+      "entity_id": "twistedmexi:project:all-cheats",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22697405\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:all-scenarios:collection:4d00deb9c0d996cebef2",
+      "entity_id": "twistedmexi:project:all-scenarios",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Broken on patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127164163\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-broken\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v3.9\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v3.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:always-freebuild:collection:b79fee07da4c94987095",
+      "entity_id": "twistedmexi:project:always-freebuild",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:always-fulleditmode:collection:b79fee07da4c94987095",
+      "entity_id": "twistedmexi:project:always-fulleditmode",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:always-moveobjects-on:collection:9b2a48132d384c4b6706",
+      "entity_id": "twistedmexi:project:always-moveobjects-on",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:always-testingcheats:collection:b79fee07da4c94987095",
+      "entity_id": "twistedmexi:project:always-testingcheats",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:better-buildbuy-organized-debug:collection:be235e37a2d9959c71e7",
+      "entity_id": "twistedmexi:project:better-buildbuy-organized-debug",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/135871452\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v4.5\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v4.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:better-cheat-console:collection:7be92b11ed64db40e792",
+      "entity_id": "twistedmexi:project:better-cheat-console",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/79790386\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:better-exceptions:collection:71d6b02b9aa006d893f3",
+      "entity_id": "twistedmexi:project:better-exceptions",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Core & Safety\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/130049745\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"creator-index-release-candidate\",\"summary\":\"Author index lists a release candidate; exact current availability and patch compatibility not verified.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v3.17\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "v3.17",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:better-family-tree-search-expand:collection:caf1e49d2502d980f473",
+      "entity_id": "twistedmexi:project:better-family-tree-search-expand",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/152466973\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:better-inventory:collection:19d339dfe6d6464eca66",
+      "entity_id": "twistedmexi:project:better-inventory",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/105081198\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:buildbuy-deletion-bugfix:collection:0c270948e030d74ca913",
+      "entity_id": "twistedmexi:project:buildbuy-deletion-bugfix",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Do not install\",\"historical_release_reference\":\"https://www.patreon.com/posts/40318781\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-removed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:buildmode-freecam:collection:7f983a1e8cf1305cfdcd",
+      "entity_id": "twistedmexi:project:buildmode-freecam",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/73212570\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:burnout-toggle:collection:d1269650cf121d235a26",
+      "entity_id": "twistedmexi:project:burnout-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/80779821\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:celebrity-quirk-toggle:collection:ebf8b1a87ca042fcdfde",
+      "entity_id": "twistedmexi:project:celebrity-quirk-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/51590281\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:cheat-console-fix:collection:cf86cb96771b568ed7db",
+      "entity_id": "twistedmexi:project:cheat-console-fix",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Do not install\",\"historical_release_reference\":\"https://www.patreon.com/posts/29283302\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-obsolete\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:clean-ui:collection:1e69e37ad09839f239af",
+      "entity_id": "twistedmexi:project:clean-ui",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/63963197\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v2.7.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:club-credit:collection:b883a409be6ab4d7de5f",
+      "entity_id": "twistedmexi:project:club-credit",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22717905\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:coastal-basements-pools:collection:88519e4e0fad35ab0c1a",
+      "entity_id": "twistedmexi:project:coastal-basements-pools",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/28019098\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:day-walkers:collection:5278530694d722ae1f79",
+      "entity_id": "twistedmexi:project:day-walkers",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/139634946\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:daybreak:collection:eab2174049982ef81ef8",
+      "entity_id": "twistedmexi:project:daybreak",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127157473\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:decorative-vehicles-cheat:collection:b79fee07da4c94987095",
+      "entity_id": "twistedmexi:project:decorative-vehicles-cheat",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:destroy-object-cheat-fix:collection:757553e38a395c8a7ccf",
+      "entity_id": "twistedmexi:project:destroy-object-cheat-fix",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":[\"All Cheats\"],\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/26404031\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:dimmed-inactive-rentals:collection:8a5ffce99bc376b6bbbb",
+      "entity_id": "twistedmexi:project:dimmed-inactive-rentals",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/94547415\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:dual-wedding-systems:collection:780dbd370f2475311083",
+      "entity_id": "twistedmexi:project:dual-wedding-systems",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/63098728\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:ea-personalized-experience:collection:ca26aa3fd5666793007f",
+      "entity_id": "twistedmexi:project:ea-personalized-experience",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Legacy & Novelty\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Do not install\",\"historical_release_reference\":\"https://www.patreon.com/posts/101491513\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-joke\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:error-code-zero-save-fix:collection:7962f8afed3278700f3c",
+      "entity_id": "twistedmexi:project:error-code-zero-save-fix",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Legacy & Novelty\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/64331493\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:expandable-buildbuy-catalog:collection:16658b4625492f64b2e1",
+      "entity_id": "twistedmexi:project:expandable-buildbuy-catalog",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127388790\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.4\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:full-house:collection:2a473377b3325f2c19df",
+      "entity_id": "twistedmexi:project:full-house",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:infants-are-objects:collection:9438f27412ac28f345b2",
+      "entity_id": "twistedmexi:project:infants-are-objects",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Legacy & Novelty\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Do not install\",\"historical_release_reference\":\"https://www.patreon.com/posts/80892860\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-joke\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:labeled-rental-units:collection:04ab5df99562d1a034af",
+      "entity_id": "twistedmexi:project:labeled-rental-units",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/95734008\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:lifetime-skills:collection:f21c7753317f59121860",
+      "entity_id": "twistedmexi:project:lifetime-skills",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22752255\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:live-drag:collection:2a473377b3325f2c19df",
+      "entity_id": "twistedmexi:project:live-drag",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:mermaid-toggle:collection:6df6feef75fa286198bc",
+      "entity_id": "twistedmexi:project:mermaid-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/27869561\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:milestones-toggle:collection:0ecc0e54736512db6592",
+      "entity_id": "twistedmexi:project:milestones-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/80289798\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:modguard-mod-malware-protection:collection:80821970e986d187513b",
+      "entity_id": "twistedmexi:project:modguard-mod-malware-protection",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Core & Safety\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/98126153\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.5\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:more-rentals:collection:34c6a89bcdaffc587f34",
+      "entity_id": "twistedmexi:project:more-rentals",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127156472\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.5\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:neighborhood-stories-viewer:collection:3b2ae644e02200ab529d",
+      "entity_id": "twistedmexi:project:neighborhood-stories-viewer",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/64531720\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.2\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:no-walking-and-texting:collection:6cb2fe166eaa393e2c42",
+      "entity_id": "twistedmexi:project:no-walking-and-texting",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/69655727\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:no-weather-buildbuy:collection:9b2a48132d384c4b6706",
+      "entity_id": "twistedmexi:project:no-weather-buildbuy",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:phone-search:collection:c7290c8573453e777ee7",
+      "entity_id": "twistedmexi:project:phone-search",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/141383038\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:really-clean-ui:collection:09c68d734832530e4a89",
+      "entity_id": "twistedmexi:project:really-clean-ui",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Legacy & Novelty\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Do not install\",\"historical_release_reference\":\"https://www.patreon.com/posts/64578606\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-joke\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-household-management:collection:6a422d4898d2a2b225d8",
+      "entity_id": "twistedmexi:project:searchable-household-management",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127313477\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.2\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-pose-player:collection:932c68bd3a3fb33ddb4a",
+      "entity_id": "twistedmexi:project:searchable-pose-player",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/134150335\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.4\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-recipes:collection:d1803074aa31a53c64e4",
+      "entity_id": "twistedmexi:project:searchable-recipes",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/161784778\",\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"creator-index-release-candidate\",\"summary\":\"Author index lists a release candidate; exact current availability and patch compatibility not verified.\",\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-restaurant-menu:collection:0a500bc7ff05947274a1",
+      "entity_id": "twistedmexi:project:searchable-restaurant-menu",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/105097118\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-sims-picker:collection:12601cd65196860b87e3",
+      "entity_id": "twistedmexi:project:searchable-sims-picker",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/132272208\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.3\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:searchable-visit-menu:collection:703cc29fff53cff8ecca",
+      "entity_id": "twistedmexi:project:searchable-visit-menu",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/105080501\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:secret-lab-build-buy:collection:e034bbb8cc6190ae2146",
+      "entity_id": "twistedmexi:project:secret-lab-build-buy",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/25321160\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:sell-inventory:collection:b79fee07da4c94987095",
+      "entity_id": "twistedmexi:project:sell-inventory",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:set-age-cheat:collection:7756addee18dc4dbae16",
+      "entity_id": "twistedmexi:project:set-age-cheat",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Cheats\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22808381\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:smarter-pie-menu-searchable-interactions:collection:0895143dbcc74678f248",
+      "entity_id": "twistedmexi:project:smarter-pie-menu-searchable-interactions",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/83099506\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v2.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:smarter-save-menu-searchable-saves:collection:5cc185673a80c59589b1",
+      "entity_id": "twistedmexi:project:smarter-save-menu-searchable-saves",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & Search\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/103062139\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.0\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:social-compatibility-toggle:collection:9cb6f354d3c629d65d36",
+      "entity_id": "twistedmexi:project:social-compatibility-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/80982953\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:strangerville-story-toggle:collection:0a059f0e521ed4f18dc1",
+      "entity_id": "twistedmexi:project:strangerville-story-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/25231713\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:t-o-o-l-takes-objects-off-lot:collection:613f81320715297412cf",
+      "entity_id": "twistedmexi:project:t-o-o-l-takes-objects-off-lot",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/144306626\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v3.2\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:underworlds:collection:eab2174049982ef81ef8",
+      "entity_id": "twistedmexi:project:underworlds",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Build & World\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/127157473\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:values-toggle:collection:2a473377b3325f2c19df",
+      "entity_id": "twistedmexi:project:values-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Gameplay\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/22711619\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:vampire-toggle:collection:2973a17c00a9397e7dc7",
+      "entity_id": "twistedmexi:project:vampire-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/86906994\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":\"v1.1\"}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "v1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "twistedmexi:project:werewolf-toggle:collection:e951b7e8a122d168b3df",
+      "entity_id": "twistedmexi:project:werewolf-toggle",
+      "source_id": "manual-facts-www-twistedmexi-com",
+      "source_url": "https://www.twistedmexi.com/Mods/",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Occults\",\"creator\":\"TwistedMexi\",\"dependencies\":null,\"downloads\":null,\"game_patch\":null,\"github_stars\":null,\"historical_patch_evidence\":\"Not confirmed for patch 1.129\",\"historical_release_reference\":\"https://www.patreon.com/posts/69389458\",\"observed_date\":\"2026-11-13\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"creator public index / historical Nov 13 catalog; version and state historical, current compatibility unknown\",\"status\":\"historical-legacy\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
+      "observed_unix": 1794528000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public daily release facts.",
+  "games": {
+    "minecraft-java": "Minecraft Java Edition"
+  },
+  "sources": {
+    "manual-facts-api-modrinth-com": "https://api.modrinth.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "modrinth:project:59ZceYlU",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Pixelmon"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Knot"
+    },
+    {
+      "id": "modrinth:project:kuvkkZCQ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Immersive Seasons"
+    },
+    {
+      "id": "modrinth:project:o0kOtaIS",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Afterburner"
+    },
+    {
+      "id": "modrinth:project:oX6SohLj",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Marium's Soulslike Weaponry"
+    },
+    {
+      "id": "modrinth:project:r08h81s4",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Landsýn"
+    },
+    {
+      "id": "modrinth:project:uZWcuZ4t",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Pyrellium"
+    }
+  ],
+  "observations": [
+    {
+      "id": "modrinth:project:59ZceYlU:collection:379d7e2628072e0b4f44",
+      "entity_id": "modrinth:project:59ZceYlU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TVNJdvb1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Gameplay\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"9.4.6\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T14:18:30.268927Z\",\"release_id\":\"TVNJdvb1\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Beta with new battle HUD and reduced assets.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "9.4.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:a0a9813c91e99ca5547b",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1NMPIBlZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Framework\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"23.4.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T13:09:15.146341Z\",\"release_id\":\"1NMPIBlZ\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Cross-loader library updated for game 26.4.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4",
+      "mod_version": "23.4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kuvkkZCQ:collection:0706e0400ddd047ee404",
+      "entity_id": "modrinth:project:kuvkkZCQ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/p96yk5x1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.1.2+1.21.1-neoforge\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T14:00:07.263046Z\",\"release_id\":\"p96yk5x1\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Fixes multidimension and crash behavior.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.1.2+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:o0kOtaIS:collection:6185b3d23ad5e713dbbe",
+      "entity_id": "modrinth:project:o0kOtaIS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eAua68Cg",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.2, 26.3, 26.4\",\"category\":\"Optimization\",\"completeness\":\"partial\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\"],\"mod_version\":\"0.5.7+26.1-26.4-universal\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T10:47:10.172330Z\",\"release_id\":\"eAua68Cg\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Universal jar; exact updated Fabric 26.4 module, other loaders have separate module versions.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.1.2, 26.2, 26.3, 26.4",
+      "mod_version": "0.5.7+26.1-26.4-universal",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oX6SohLj:collection:6d6ec6ffb35484e5b4fe",
+      "entity_id": "modrinth:project:oX6SohLj",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ttKYDloG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat / adventure\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.4.11-1.21.1-fabric\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T15:06:48.849847Z\",\"release_id\":\"ttKYDloG\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Security fix in current release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.4.11-1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:b98c51fd06bebeb2cba4",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/w1JxM4Rn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Map / exploration\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.0+1.21.1-fabric\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T12:20:14.034286Z\",\"release_id\":\"w1JxM4Rn\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Painted map with rail, colonies and waystone integration.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:uZWcuZ4t:collection:c261c6f15a0d4f732d91",
+      "entity_id": "modrinth:project:uZWcuZ4t",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TYRNYfGJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World generation\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.2-1.21.1-neo\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T15:03:44.883891Z\",\"release_id\":\"TYRNYfGJ\",\"source_scope\":\"Manually selected official version factual evidence; no bulk provider republishing or independent game test.\",\"summary\":\"Worldgen backup improvement.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "0.5.2-1.21.1-neo",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

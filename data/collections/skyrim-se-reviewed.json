@@ -1,0 +1,1674 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually selected public project links and paraphrased source-attributed facts; unknowns not inferred. Historical tools are labeled as such. Does not publish private installed-mod snapshots, file paths, ratings, configuration data or raw third-party content.",
+  "games": {
+    "skyrim-se": "Skyrim Special Edition"
+  },
+  "sources": {
+    "skyrim-radar-reviewed-2026-12": "https://www.nexusmods.com/skyrimspecialedition",
+    "skyrim-animation-tools-reviewed-2026-08": "https://www.nexusmods.com/skyrimspecialedition",
+    "skyrim-repair-tools-reviewed-2026-11": "https://www.nexusmods.com/skyrimspecialedition"
+  },
+  "source_policy_revisions": {
+    "skyrim-radar-reviewed-2026-12": "skyrim-collection-manual-fact-projection-2026-12-29",
+    "skyrim-animation-tools-reviewed-2026-08": "skyrim-collection-manual-fact-projection-2026-12-29",
+    "skyrim-repair-tools-reviewed-2026-11": "skyrim-collection-manual-fact-projection-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "github:aerisarn/ck-cmd",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "ck-cmd"
+    },
+    {
+      "id": "github:BadDogSkyrim/PyNifly",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "PyNifly"
+    },
+    {
+      "id": "github:beefclot/blender-hkx",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "blender-hkx (Beefclot/Coach fork)"
+    },
+    {
+      "id": "github:butaixianran/Blender-Vmd-Retargeting",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Blender VMD Retargeting"
+    },
+    {
+      "id": "github:community-shaders/skyrim-community-shaders",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Community Shaders"
+    },
+    {
+      "id": "github:figment/hkxcmd",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "hkxcmd"
+    },
+    {
+      "id": "github:fo76utils/nifskope",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NifSkope"
+    },
+    {
+      "id": "github:hatoghx/PV2FC",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "PV2FC (PMX/VMD to FBX Converter)"
+    },
+    {
+      "id": "github:jgernandt/blender-hkx",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "blender-hkx (jgernandt upstream)"
+    },
+    {
+      "id": "github:KBSBAUDRICE/Retarget",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Retarget (KBSBAUDRICE)"
+    },
+    {
+      "id": "github:microsoft/DirectXTex",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Microsoft texconv / texdiag"
+    },
+    {
+      "id": "github:miu200521358/vmd_sizing",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "VMD Sizing"
+    },
+    {
+      "id": "github:MMD-Blender/blender_mmd_tools_append",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MMD Tools Append"
+    },
+    {
+      "id": "github:niftools/nifskope",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NifSkope"
+    },
+    {
+      "id": "github:ousnius/SSE-NIF-Optimizer",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "SSE NIF Optimizer"
+    },
+    {
+      "id": "github:pennennennennennenem/MikuMikuDayo",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MikuMikuDayo"
+    },
+    {
+      "id": "github:rintrint/mmdbridge",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MMDBridge (rintrint fork)"
+    },
+    {
+      "id": "github:SARDONYX-sard/serde-hkx",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "serde-hkx / hkxc"
+    },
+    {
+      "id": "github:skypia0147-dev/blender-skyrim-annotation",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Skyrim Annotation Blender Add-on (Smooth)"
+    },
+    {
+      "id": "github:skypia0147-dev/OAR-External-Tool",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "OAR External Tool"
+    },
+    {
+      "id": "github:TackYs/armaToHKX",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "armaToHKX"
+    },
+    {
+      "id": "github:theosw/SkyrimNanite",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Skyrim Nanite"
+    },
+    {
+      "id": "github:Tzeentchnet/NifBlend",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NifBlend"
+    },
+    {
+      "id": "github:XiaoFFGe/MikuMikuRig",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MikuMikuRig (XiaoFFGe rewrite)"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Modhold Core"
+    },
+    {
+      "id": "nexus:skyrim:mod:17109",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "ConvertUI"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:110408",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Offset Movement Animation - Modders Resource"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:117052",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "BFCO - Attack Behavior Framework"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:118525",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NickNak Blender Animation Rigs"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:120946",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "PGPatcher"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:121536",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Cascadeur Animation Rigs for Skyrim"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:123445",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Asset Doctor"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:133232",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Pandora Behaviour Engine Plus"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:145100",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Animation Motion Fix"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:148736",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Coach's Enhanced Blender Animation Rigs"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:154237",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Composite HKX Conversion GUI"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:158262",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Dynamic Animation Framework (DAF)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:160793",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "HKANNO64 GUI"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:166435",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "HKXC Anno GUI"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:167256",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Trigger Combat Behaviour - TCB"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:168903",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "A-Pose Bug Fix - Universal Behavior Runtime"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:169590",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NIF Performance Analyzer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:171917",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Effect Animation Framework"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174030",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Performance Capture"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174046",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "FreeCamera Framework (FCFW)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:1756",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "BSA Browser"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175903",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Blender Dragon Rig"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:177216",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "convertSAM - ScreenArcherMenu YAML to HKX Pose Converter"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:180970",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "RigifyRig by Bogdan"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:181584",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Apply Impulse"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182890",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Reskeletor"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:185648",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NIFDiff"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:185777",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Universal Kinematics"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:188764",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Fast and High Quality Nif Explorer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196495",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Tessalith Texture Tools"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:1988",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "XP32 Maximum Skeleton Special Extended (XPMSSE)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:198900",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "SKSE-Bridge"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:202109",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "SkyGolf"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204915",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Crash Bundle"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:205949",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Live Texture Switcher"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:205970",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NPC Studio"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206017",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Realmforge"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206135",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "ColorForge"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206170",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Realistic Facial Expressions"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206172",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Court of Whispers"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206182",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Beastblood"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206186",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Forefront"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:23316",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Cathedral Assets Optimizer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:3038",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "FNIS SE"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:33746",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Dynamic Animation Replacer (DAR)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:50258",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Animation Motion Revolution (AMR)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:54244",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "hkanno64"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:60033",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Nemesis Unlimited Behavior Engine"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:65089",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Payload Interpreter"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:72347",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Precision"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:82395",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Animation Queue Fix"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:92109",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Open Animation Replacer (OAR)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:974",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Bethesda Archive Extractor (BAE)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:98308",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "OAR - IED Conditions"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:99621",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Paired Animation Improvements"
+    },
+    {
+      "id": "steam:tool:1946180",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Creation Kit"
+    },
+    {
+      "id": "web:skyrim-se:tool:bowlroll.net%2Ffile%2F233713",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MMD MotionSupporter"
+    },
+    {
+      "id": "web:skyrim-se:tool:cascadeur.com%2Fdownload",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Cascadeur"
+    },
+    {
+      "id": "web:skyrim-se:tool:extensions.blender.org%2Fadd-ons%2Fmmd-tools%2F",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MMD Tools"
+    },
+    {
+      "id": "web:skyrim-se:tool:sites.google.com%2Fsite%2Fmikumikumovingeng%2F",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MikuMikuMoving"
+    },
+    {
+      "id": "web:skyrim-se:tool:sites.google.com%2Fview%2Fnexgima%2FHome",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "NexGiMa"
+    },
+    {
+      "id": "web:skyrim-se:tool:www.blender.org%2Fdownload%2Freleases%2F5-2%2F",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Blender 5.2 LTS"
+    }
+  ],
+  "observations": [
+    {
+      "id": "github:aerisarn/ck-cmd:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:aerisarn/ck-cmd",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/aerisarn/ck-cmd",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Bethesda CLI\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone CLI\",\"reported_game_edition\":\"TES / Bethesda\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:BadDogSkyrim/PyNifly:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:BadDogSkyrim/PyNifly",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/BadDogSkyrim/PyNifly",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim HKX / NIF\",\"version\":\"28.0.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5.2 supported\",\"reported_game_edition\":\"LE; SE/AE; FO4\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "28.0.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:beefclot/blender-hkx:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:beefclot/blender-hkx",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/beefclot/blender-hkx",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim HKX\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 4/5 builds via rig packages\",\"reported_game_edition\":\"LE import; LE/SE export\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:butaixianran/Blender-Vmd-Retargeting:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:butaixianran/Blender-Vmd-Retargeting",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/butaixianran/Blender-Vmd-Retargeting",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / Retarget\",\"version\":\"1.25.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 3+; Blender 5 work\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.25.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:community-shaders/skyrim-community-shaders:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "github:community-shaders/skyrim-community-shaders",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://github.com/community-shaders/skyrim-community-shaders/releases/tag/v2.2.1",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Graphics\",\"version\":\"2.2.1\",\"release_date\":\"2026-12-29T12:15:55Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Terrain glints, grass, shadows and river parallax updates.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "2.2.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:figment/hkxcmd:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:figment/hkxcmd",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/figment/hkxcmd",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy HKX CLI\",\"version\":\"1.4\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim LE / Havok 2010.2\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.4",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:fo76utils/nifskope:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "github:fo76utils/nifskope",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://github.com/fo76utils/nifskope/releases",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Manual NIF editor\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:hatoghx/PV2FC:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:hatoghx/PV2FC",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/hatoghx/PV2FC",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD Interchange / FBX\",\"version\":\"1.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Documented: Blender 4.5.x LTS + MMD Tools 4.5.1\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:jgernandt/blender-hkx:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:jgernandt/blender-hkx",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/jgernandt/blender-hkx",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim HKX\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender addon + external converter\",\"reported_game_edition\":\"LE import; LE/SE export\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:KBSBAUDRICE/Retarget:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:KBSBAUDRICE/Retarget",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/KBSBAUDRICE/Retarget",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Retarget / Blender\",\"version\":\"5.1.5\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5+\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "5.1.5",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:microsoft/DirectXTex:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "github:microsoft/DirectXTex",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://github.com/microsoft/DirectXTex/releases",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Batch DDS validation & conversion\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:miu200521358/vmd_sizing:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:miu200521358/vmd_sizing",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/miu200521358/vmd_sizing",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / Retarget\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone / Python\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:MMD-Blender/blender_mmd_tools_append:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:MMD-Blender/blender_mmd_tools_append",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/MMD-Blender/blender_mmd_tools_append",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / Rigging\",\"version\":\"4.5.9\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 4.2-5.2\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "4.5.9",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:niftools/nifskope:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:niftools/nifskope",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/niftools/nifskope",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"NIF Inspector\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim LE/SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:ousnius/SSE-NIF-Optimizer:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "github:ousnius/SSE-NIF-Optimizer",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://github.com/ousnius/SSE-NIF-Optimizer",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Mesh conversion / repairs\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:pennennennennennenem/MikuMikuDayo:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:pennennennennennenem/MikuMikuDayo",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/pennennennennennenem/MikuMikuDayo",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD Alternative\",\"version\":\"1.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:rintrint/mmdbridge:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:rintrint/mmdbridge",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/rintrint/mmdbridge",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / Fidelity\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"External MMD bridge; Blender workflow\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:SARDONYX-sard/serde-hkx:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:SARDONYX-sard/serde-hkx",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/SARDONYX-sard/serde-hkx",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"HKX Backend / CLI\",\"version\":\"2.0.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone CLI / Rust\",\"reported_game_edition\":\"LE; SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:skypia0147-dev/blender-skyrim-annotation:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:skypia0147-dev/blender-skyrim-annotation",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/skypia0147-dev/blender-skyrim-annotation",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Annotation Tool\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5.1\",\"reported_game_edition\":\"Skyrim\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:skypia0147-dev/OAR-External-Tool:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:skypia0147-dev/OAR-External-Tool",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/skypia0147-dev/OAR-External-Tool",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Authoring\",\"version\":\"1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Windows 10/11; .NET 9\",\"reported_game_edition\":\"SE/AE via OAR\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:TackYs/armaToHKX:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:TackYs/armaToHKX",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/TackYs/armaToHKX",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Blender Workflow\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Older Blender/NifTools\",\"reported_game_edition\":\"Skyrim\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:theosw/SkyrimNanite:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "github:theosw/SkyrimNanite",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://github.com/theosw/SkyrimNanite/releases/tag/v0.3.0",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Graphics / performance\",\"version\":\"0.3.0\",\"release_date\":\"2026-12-29T06:34:28Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Experimental options default off; earlier caches can remain when unchanged; virtual terrain rebuild when enabled.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:Tzeentchnet/NifBlend:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:Tzeentchnet/NifBlend",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/Tzeentchnet/NifBlend",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"NIF/KF Blender Extension\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5.0+\",\"reported_game_edition\":\"Skyrim LE/SE + more\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "github:XiaoFFGe/MikuMikuRig:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "github:XiaoFFGe/MikuMikuRig",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://github.com/XiaoFFGe/MikuMikuRig",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / Rigging\",\"version\":\"3.85 LTS / 5.1.1 branch\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"4.1-4.5 branch; 5.1+ branch\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "3.85 LTS / 5.1.1 branch",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "modhold:skyrim-se:mod:1341",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1341/modhold-core",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Framework\",\"version\":\"1.0.258\",\"release_date\":\"2026-12-29\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Changelog lists ENB and head-cut crash fixes.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\",\"original_evidence_page\":\"https://modholdmods.com/g/skyrim-se/mods/1341/modhold-core?tab=changelog\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.258",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrim:mod:17109:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrim:mod:17109",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrim/mods/17109",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy HKX/KF Converter\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Oldrim LE assumptions\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:110408:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:110408",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/110408",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Behavior Resource\",\"version\":\"1.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:117052:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:117052",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/117052",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Combat Animation Framework\",\"version\":\"3.100.5\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE; VR NPC\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "3.100.5",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:118525:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:118525",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/118525",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim Rig\",\"version\":\"5\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5 only for current branch\",\"reported_game_edition\":\"LE import; LE/SE export workflow\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "5",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:120946:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:120946",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/120946",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"2026 PBR / parallax / shader patcher\",\"version\":\"2.4.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "2.4.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:121536:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:121536",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/121536",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim Rig / Cascadeur\",\"version\":\"2025.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Cascadeur 2025.1+\",\"reported_game_edition\":\"Skyrim\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2025.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:123445:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:123445",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/123445",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"In-game detection\",\"version\":\"2.0.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:133232:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:133232",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/133232",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Behavior Engine\",\"version\":\"4.4.0-beta\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "4.4.0-beta",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:145100:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:145100",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/145100",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Root Motion\",\"version\":\"1.1.9\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.9",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:148736:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:148736",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/148736",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim Rig\",\"version\":\"4.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 4.x + 5.0\",\"reported_game_edition\":\"LE/SE workflow\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "4.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:154237:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:154237",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/154237",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"HKX Converter\",\"version\":\"3\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"LE; SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "3",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:158262:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:158262",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/158262",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Framework\",\"version\":\"0.2.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE 1.5.97; AE 1.6.1170\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "0.2.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:160793:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:160793",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/160793",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Annotation GUI\",\"version\":\"3\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "3",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:166435:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:166435",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/166435",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Annotation Tool\",\"version\":\"2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"LE; SSE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:167256:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:167256",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/167256",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime / Combat Events\",\"version\":\"1.1.1a\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE/AE ecosystem\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.1a",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:168903:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:168903",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/168903",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Compatibility\",\"version\":\"1.1.0-a\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0-a",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:169590:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:169590",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/169590",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MO2 dependency detective\",\"version\":\"3.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "3.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:171917:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:171917",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/171917",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Framework\",\"version\":\"1.0.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE via SKSE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174030:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:174030",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/174030",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Facial Mocap / Cinematic\",\"version\":\"2026 release\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender plugin\",\"reported_game_edition\":\"Skyrim SE/AE ecosystem; verify current SKSE/MFEE runtime requirements\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2026 release",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174046:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:174046",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/174046",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Cinematic / Camera Framework\",\"version\":\"1.0.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SKSE ecosystem; verify runtime DLL requirements\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:1756:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:1756",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/1756",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Archive Utility\",\"version\":\"1.17.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE/AE; Bethesda archives\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.17.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175903:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:175903",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/175903",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim Creature Rig\",\"version\":\"1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Current Rigify/Blender workflow; exact Blender version not stated\",\"reported_game_edition\":\"Skyrim SE/AE workflow; uses LE dragon skeleton.hkx as export reference\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:177216:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:177216",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/177216",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Pose / HKX Conversion\",\"version\":\"1.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"No Blender required\",\"reported_game_edition\":\"SE / AE; LE possible by skipping final conversion\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:180970:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:180970",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/180970",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skyrim Rig\",\"version\":\"5.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Blender 5.1; LTS back-convert possible\",\"reported_game_edition\":\"SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "5.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:181584:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:181584",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/181584",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime / Annotation Utility\",\"version\":\"1.1.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE/AE ecosystem; verify exact SKSE runtime\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182890:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:182890",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/182890",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"HKX Repair / Skeleton\",\"version\":\"v1 page header / v2 file listing\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone Python\",\"reported_game_edition\":\"SE to LE; vanilla target\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "v1 page header / v2 file listing",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:185648:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:185648",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/185648",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"2026 visual comparison\",\"version\":\"1.4\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "1.4",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:185777:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:185777",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/185777",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Procedural Animation\",\"version\":\"2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:188764:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:188764",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/188764",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"2026 archive-aware viewer\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196495:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:196495",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/196495",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"New in Oct 2026 · texture authoring\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:1988:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:1988",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/1988",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Skeleton Resource\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:198900:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:198900",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/198900",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Framework\",\"version\":\"0.9.4\",\"release_date\":\"2026-12-29T08:17:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Experimental; save data migration warrants backup.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "0.9.4",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:202109:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:202109",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202109",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Gameplay\",\"version\":\"0.1.25\",\"release_date\":\"2026-12-28T22:40:00Z\",\"runtime\":null,\"dependencies\":[\"SMF\",\"Address Library\"],\"notes\":\"PlayerHub/SkyBridge optional for online.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.25",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204915:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:204915",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204915",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Stability\",\"version\":\"2.13.0\",\"release_date\":\"2026-12-29T01:36:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Author reports 130 fixes; detailed latest changelog remains stale at 2.10. Not replacement for Engine Fixes; some files unscanned.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "2.13.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:205949:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:205949",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/205949",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Tool / asset workflow\",\"version\":\"1\",\"release_date\":\"2026-12-28T16:59:00Z\",\"runtime\":\"1.6.1170\",\"dependencies\":[\"Temp File Framework >=1.2\",\"SMF\",\"Address Library\"],\"notes\":\"Loose textures only; MO2 workflow verified by source, BSA and Vortex unverified.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:205970:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:205970",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/205970",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Tool / asset workflow\",\"version\":\"1\",\"release_date\":\"2026-12-28T03:02:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Rust egui external face editor, MO2, generates ESL and FaceGen; Vortex untested; pre-cutoff lead.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206017:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206017",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206017",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Gameplay\",\"version\":\"0.1.0\",\"release_date\":\"2026-12-28T10:30:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"New game/no original mod required; pre-cutoff lead.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206135:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206135",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206135",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Asset workflow\",\"version\":\"0.2-beta\",\"release_date\":\"2026-12-28T18:56:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"GLB/recolor/SMP/BodySlide/SAM dye tool lead; Nexus flags suspicious files, do not run; source repository unverified.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "0.2-beta",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206170:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206170",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206170",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Animation\",\"version\":\"1\",\"release_date\":\"2026-12-28T22:55:00Z\",\"runtime\":\"1.6.1170\",\"dependencies\":null,\"notes\":\"41 dynamic expression shapes; overlap with Conditional Expressions; BFA >=7.0.1 recommended.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206172:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206172",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206172",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Quest\",\"version\":\"1\",\"release_date\":\"2026-12-28T21:09:00Z\",\"runtime\":null,\"dependencies\":null,\"notes\":\"Court intrigue quest; palace-overhaul compatibility unconfirmed.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206182:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206182",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206182",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Gameplay\",\"version\":\"1\",\"release_date\":\"2026-12-29T07:27:00Z\",\"runtime\":\"AE 1.6+\",\"dependencies\":[\"SKSE\",\"Address Library\",\"SkyUI\",\"MCM Helper\",\"powerofthree's Papyrus Extender\"],\"notes\":\"Transformation toggle and equipment restore, 13-perk tree; PROWL needed for sneaking.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "AE 1.6+",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206186:20261229:skyrim-radar-reviewed-2026-12",
+      "entity_id": "nexus:skyrimspecialedition:mod:206186",
+      "source_id": "skyrim-radar-reviewed-2026-12",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206186",
+      "predicate": "reviewed.release_reference",
+      "value": "{\"category\":\"Combat\",\"version\":\"0.1.1\",\"release_date\":\"2026-12-29T00:49:00Z\",\"runtime\":\"1.7.104\",\"dependencies\":[\"Precision >=2.0.6\"],\"notes\":\"First-person combat; do not combine with other attack, dodge or parry replacements. FreeFlow derivative. Only author-tested runtime stated.\",\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"evidence_scope\":\"public author/release reference reviewed in daily radar; not local game tested\"}",
+      "observed_unix": 1798556880,
+      "applicable_build": "1.7.104",
+      "mod_version": "0.1.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:23316:20261119:skyrim-repair-tools-reviewed-2026-11",
+      "entity_id": "nexus:skyrimspecialedition:mod:23316",
+      "source_id": "skyrim-repair-tools-reviewed-2026-11",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/23316",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Universal converter\",\"version\":\"5.3.15\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"evidence_scope\":\"historical Tool Bench direct source link; no local test or current version claim\",\"original_evidence_page\":\"https://www.nexusmods.com/skyrimspecialedition/mods/23316?tab=files\"}",
+      "observed_unix": 1795046400,
+      "applicable_build": "unverified",
+      "mod_version": "5.3.15",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:3038:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:3038",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/3038",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Behavior Engine\",\"version\":\"7.6\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "7.6",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:33746:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:33746",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/33746",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Replacer\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"Skyrim SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:50258:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:50258",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/50258",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Root Motion\",\"version\":\"1.5.3\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE 1.5.97-1.6.640; VR\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.3",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:54244:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:54244",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/54244",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Annotation CLI\",\"version\":\"0.0.1-up1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "0.0.1-up1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:60033:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:60033",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/60033",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Legacy Behavior Engine\",\"version\":\"0.84-beta\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "0.84-beta",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:65089:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:65089",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/65089",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Events\",\"version\":\"1.1 feature line\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE / AE / VR support line; 2026 user reports on 1.6.1170 are mixed — verify exact DLL/file/runtime before depending on it\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.1 feature line",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:72347:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:72347",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/72347",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Collision\",\"version\":\"2.0.4\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:82395:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:82395",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/82395",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Performance\",\"version\":\"1.0.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:92109:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:92109",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/92109",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime / Replacer\",\"version\":\"3.2.0\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE; AE; VR\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "3.2.0",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:974:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:974",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/974",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Archive Utility\",\"version\":\"0.1\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE + Bethesda\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "0.1",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:98308:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:98308",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/98308",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Extension\",\"version\":\"1.0.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE/VR via OAR\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:99621:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "nexus:skyrimspecialedition:mod:99621",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/99621",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Runtime Paired\",\"version\":\"1.0.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":null,\"reported_game_edition\":\"SE/AE/VR\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "steam:tool:1946180:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "steam:tool:1946180",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://store.steampowered.com/app/1946180/Skyrim_Special_Edition_Creation_Kit/",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Bethesda Tool\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Skyrim SE/AE\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:bowlroll.net%2Ffile%2F233713:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:bowlroll.net%2Ffile%2F233713",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://bowlroll.net/file/233713",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"VMD Processing\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:cascadeur.com%2Fdownload:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:cascadeur.com%2Fdownload",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://cascadeur.com/download",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"Physics / AI Animation\",\"version\":\"2026.2\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":\"Any via FBX bridge\",\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2026.2",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:extensions.blender.org%2Fadd-ons%2Fmmd-tools%2F:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:extensions.blender.org%2Fadd-ons%2Fmmd-tools%2F",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://extensions.blender.org/add-ons/mmd-tools/",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD / VMD\",\"version\":\"4.5.13\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Official README: Blender 4.2–5.1 (MMD Tools v4.x latest); Blender 5.2 is not explicitly listed yet\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "4.5.13",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:sites.google.com%2Fsite%2Fmikumikumovingeng%2F:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:sites.google.com%2Fsite%2Fmikumikumovingeng%2F",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://sites.google.com/site/mikumikumovingeng/",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD Utility\",\"version\":null,\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:sites.google.com%2Fview%2Fnexgima%2FHome:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:sites.google.com%2Fview%2Fnexgima%2FHome",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://sites.google.com/view/nexgima/Home",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"MMD Alternative\",\"version\":\"2022-12-18-373\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"Standalone\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "2022-12-18-373",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "web:skyrim-se:tool:www.blender.org%2Fdownload%2Freleases%2F5-2%2F:20260820:skyrim-animation-tools-reviewed-2026-08",
+      "entity_id": "web:skyrim-se:tool:www.blender.org%2Fdownload%2Freleases%2F5-2%2F",
+      "source_id": "skyrim-animation-tools-reviewed-2026-08",
+      "source_url": "https://www.blender.org/download/releases/5-2/",
+      "predicate": "reviewed.tool_reference",
+      "value": "{\"category\":\"DCC / Authoring\",\"version\":\"5.2 LTS\",\"release_date\":null,\"runtime\":null,\"dependencies\":null,\"notes\":null,\"benchmark\":null,\"github_stars\":null,\"user_rating\":null,\"historical_only\":true,\"reported_blender_compatibility\":\"5.2\",\"reported_game_edition\":null,\"evidence_scope\":\"historical August research verified source register; freshness and runtime compatibility require recheck\"}",
+      "observed_unix": 1787184000,
+      "applicable_build": "unverified",
+      "mod_version": "5.2 LTS",
+      "completeness": "partial",
+      "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    }
+  ]
+}
