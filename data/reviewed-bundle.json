@@ -35,14 +35,15 @@
     "github-reviewed-public-facts": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
     "cyberpunk2077-github-reviewed": "https://github.com/",
     "cyberpunk2077-nexus-reviewed": "https://www.nexusmods.com/cyberpunk2077/",
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
     "manual-facts-f4se-silverlock-org": "https://f4se.silverlock.org/",
     "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
     "manual-facts-loot-readthedocs-io": "https://loot.readthedocs.io/",
     "manual-facts-mods-bethesda-net": "https://mods.bethesda.net/",
     "manual-facts-themidnightride-moddinglinked-com": "https://themidnightride.moddinglinked.com/",
-    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
     "owner-public-minecraft-historical-catalogs": "https://github.com/Herbertofury/Mod-Workshop",
     "manual-facts-api-modrinth-com": "https://api.modrinth.com/",
+    "manual-facts-www-patreon-com": "https://www.patreon.com/",
     "manual-facts-aroundthesims3-com": "https://aroundthesims3.com/",
     "manual-facts-ellacharmed-wordpress-com": "https://ellacharmed.wordpress.com/",
     "manual-facts-ifcasims-tumblr-com": "https://ifcasims.tumblr.com/",
@@ -51,7 +52,6 @@
     "manual-facts-sketchbookpixels-tumblr-com": "https://sketchbookpixels.tumblr.com/",
     "manual-facts-thesimscatalog-com": "https://thesimscatalog.com/",
     "manual-facts-www-nraas-net": "https://www.nraas.net/",
-    "manual-facts-www-patreon-com": "https://www.patreon.com/",
     "manual-facts-www-simlogical-com": "https://www.simlogical.com/",
     "manual-facts-www-thesimsresource-com": "https://www.thesimsresource.com/",
     "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
@@ -38294,10 +38294,34 @@
       "name": "Sodium"
     },
     {
+      "id": "modrinth:project:AtOSAunf",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Optimized Block Entities [OBE]"
+    },
+    {
+      "id": "modrinth:project:G1hIVOrD",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Resourceful Lib"
+    },
+    {
       "id": "modrinth:project:NNAgCjsB",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Entity Culling"
+    },
+    {
+      "id": "modrinth:project:NQ7Q28qp",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Hands-On Let's Do"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Resourcify"
     },
     {
       "id": "modrinth:project:V9WxBDCZ",
@@ -38310,6 +38334,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Iris Shaders"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "BadOptimizations"
     },
     {
       "id": "modrinth:project:gvQqBUqZ",
@@ -38348,6 +38378,12 @@
       "name": "Landsýn"
     },
     {
+      "id": "modrinth:project:twkfQtEc",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Moonlight Lib"
+    },
+    {
       "id": "modrinth:project:uXXizFIs",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -38358,6 +38394,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Pyrellium"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Toni's Immersive Lanterns"
     },
     {
       "id": "modthesims:project:387006",
@@ -38570,6 +38612,12 @@
       "name": "LooksMenu"
     },
     {
+      "id": "nexus:fallout4:mod:12665",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Automatic Outfit Swapping via Weapon Draw-Sheath and Dialog"
+    },
+    {
       "id": "nexus:fallout4:mod:19314",
       "game_id": "fallout4",
       "kind": "mod",
@@ -38714,6 +38762,12 @@
       "name": "Animation Motion Fix"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:148123",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Terrain Variation - Community Shaders"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:148736",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -38787,6 +38841,12 @@
       "name": "FreeCamera Framework (FCFW)"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:175062",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Disabled Reference Integrity Fix (SKSE)"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1756",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -38815,6 +38875,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Apply Impulse"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182536",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Racemenu Enhancer"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:182890",
@@ -38847,6 +38913,12 @@
       "name": "Tessalith Texture Tools"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:197945",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Animation Injector"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1988",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -38869,6 +38941,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Crash Bundle"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Skyrim Nanite - Mesh Rendering and LODs"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:205949",
@@ -39103,6 +39181,18 @@
       "game_id": "sims3",
       "kind": "mod",
       "name": "Ethereal Glow"
+    },
+    {
+      "id": "patreon:post:174782864",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "CAS UI Expansion"
+    },
+    {
+      "id": "patreon:post:179725930",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Social Pie Menu Overhaul"
     },
     {
       "id": "patreon:post:84554366",
@@ -124811,6 +124901,149 @@
       "policy_revision": "modrinth-public-project-team-metadata-2026-11-15"
     },
     {
+      "id": "modrinth:project:AtOSAunf:collection:0296b1afc24362dd3892",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iqEvQZ9c",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.4\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.4\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/iqEvQZ9c\",\"release_date\":\"2026-12-28T20:16:24.520938Z\",\"release_id\":\"iqEvQZ9c\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.4",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:0fc1bc9165f03fb34e39",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TxSBn2bM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7, 1.21.8\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/TxSBn2bM\",\"release_date\":\"2026-12-28T20:08:22.184491Z\",\"release_id\":\"TxSBn2bM\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:47043d2538b697d8ba0b",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xJCUF0TM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/xJCUF0TM\",\"release_date\":\"2026-12-28T21:07:28.248857Z\",\"release_id\":\"xJCUF0TM\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:4a3bac444e5b090635b8",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/AH5wdDRD",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/AH5wdDRD\",\"release_date\":\"2026-12-28T19:59:32.434649Z\",\"release_id\":\"AH5wdDRD\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.11",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:5a313e00fb5520346969",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nEeHdu38",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.2, 1.21.3\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.2\",\"1.21.3\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/nEeHdu38\",\"release_date\":\"2026-12-28T20:18:59.022713Z\",\"release_id\":\"nEeHdu38\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.2, 1.21.3",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:6712658ee9347e5969b0",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TdHyLLLg",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/TdHyLLLg\",\"release_date\":\"2026-12-28T20:24:07.765966Z\",\"release_id\":\"TdHyLLLg\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:76da6ac0b79000c30f19",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/yrdav93E",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.9, 1.21.10\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.9\",\"1.21.10\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/yrdav93E\",\"release_date\":\"2026-12-28T20:04:40.607578Z\",\"release_id\":\"yrdav93E\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.9, 1.21.10",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:7985961e1db38ebb6428",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6wyAL7sZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/6wyAL7sZ\",\"release_date\":\"2026-12-28T20:11:52.511773Z\",\"release_id\":\"6wyAL7sZ\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.5",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AtOSAunf:collection:d5cb046fadc049f7de24",
+      "entity_id": "modrinth:project:AtOSAunf",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/FAFecAPv",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"2.0.0-beta.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/obe/version/FAFecAPv\",\"release_date\":\"2026-12-29T00:28:09.292091Z\",\"release_id\":\"FAFecAPv\",\"release_type\":\"beta\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.0 beta.9 belongs to revamped block-entity baking implementation focused on mod compatibility, not a claimed performance gain over earlier OBE. Prerelease; test exact loader and build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "2.0.0-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:G1hIVOrD:collection:7fea2d2fa8162bd3a965",
+      "entity_id": "modrinth:project:G1hIVOrD",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XFtkCp2d",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"7.1.1\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourceful-lib/version/XFtkCp2d\",\"release_date\":\"2026-12-28T20:24:10.704392Z\",\"release_id\":\"XFtkCp2d\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"7.1.1 package for 26.4.1; exact version and loader confirmed, no version-specific changelog content, compatibility claim limited to declared game build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4.1",
+      "mod_version": "7.1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:G1hIVOrD:collection:a0c4715b84c6fb285830",
+      "entity_id": "modrinth:project:G1hIVOrD",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/3iN7f0Rj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"7.1.1\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourceful-lib/version/3iN7f0Rj\",\"release_date\":\"2026-12-28T20:24:15.571414Z\",\"release_id\":\"3iN7f0Rj\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"7.1.1 package for 26.4.1; exact version and loader confirmed, no version-specific changelog content, compatibility claim limited to declared game build.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4.1",
+      "mod_version": "7.1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:NNAgCjsB:1798565140:client_side",
       "entity_id": "modrinth:project:NNAgCjsB",
       "source_id": "modrinth-public-metadata",
@@ -124980,6 +125213,357 @@
       "policy_revision": "modrinth-public-project-team-metadata-2026-11-15"
     },
     {
+      "id": "modrinth:project:NQ7Q28qp:collection:37aa31462d88f474720f",
+      "entity_id": "modrinth:project:NQ7Q28qp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8WCBhUGO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Gameplay\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.4.1+1.21.1-neoforge\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/handson-letsdo/version/8WCBhUGO\",\"release_date\":\"2026-12-28T23:47:53.712897Z\",\"release_id\":\"8WCBhUGO\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"1.4.1 restores cooking-pot and roaster interactions and stove appearance with Farm & Charm 1.1.32. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.4.1+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NQ7Q28qp:collection:e4729956775c3d11c2ee",
+      "entity_id": "modrinth:project:NQ7Q28qp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OMvXokQA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Gameplay\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.4.1+1.21.1-fabric\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/handson-letsdo/version/OMvXokQA\",\"release_date\":\"2026-12-28T23:47:57.586928Z\",\"release_id\":\"OMvXokQA\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"1.4.1 restores cooking-pot and roaster interactions and stove appearance with Farm & Charm 1.1.32. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.4.1+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:05eff956a4e699db6e8f",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/SvkiHEuo",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.4\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/SvkiHEuo\",\"release_date\":\"2026-12-29T15:51:39.761269Z\",\"release_id\":\"SvkiHEuo\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.4",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:11ca8cbbf4fdd0adf450",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/yDADSC28",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7, 1.21.8\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/yDADSC28\",\"release_date\":\"2026-12-29T15:51:49.447928Z\",\"release_id\":\"yDADSC28\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:14ca7fdc5b3b82b2e7b3",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/e3EjAG3V",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/e3EjAG3V\",\"release_date\":\"2026-12-29T15:51:52.107620Z\",\"release_id\":\"e3EjAG3V\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:2b109e8ee21dd7fcd3ac",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6Rxm9xiy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/6Rxm9xiy\",\"release_date\":\"2026-12-29T15:51:57.387736Z\",\"release_id\":\"6Rxm9xiy\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:42bbb58e032d72f04f4c",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rZ8tUPbb",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/rZ8tUPbb\",\"release_date\":\"2026-12-29T15:51:53.688035Z\",\"release_id\":\"rZ8tUPbb\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:4fc666e1ad1569fab310",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2B0ODCRI",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/2B0ODCRI\",\"release_date\":\"2026-12-29T15:51:34.605004Z\",\"release_id\":\"2B0ODCRI\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:562789f1dd1dd0059525",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pHYgs1I9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/pHYgs1I9\",\"release_date\":\"2026-12-29T15:51:42.602815Z\",\"release_id\":\"pHYgs1I9\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:612802dd9bf773d07238",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fK79HK2x",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/fK79HK2x\",\"release_date\":\"2026-12-29T15:52:04.732883Z\",\"release_id\":\"fK79HK2x\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:7654a8c3e51a4f65a059",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pRGkKbki",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.2, 1.21.3, 1.21.4\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.2\",\"1.21.3\",\"1.21.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/pRGkKbki\",\"release_date\":\"2026-12-29T15:51:37.966521Z\",\"release_id\":\"pRGkKbki\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:874d090265b8725b0119",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ExpDdevO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/ExpDdevO\",\"release_date\":\"2026-12-29T15:52:03.336843Z\",\"release_id\":\"ExpDdevO\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.3",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:9bb9df0414150123c9d2",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1AcnQTTv",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/1AcnQTTv\",\"release_date\":\"2026-12-29T15:51:33.134743Z\",\"release_id\":\"1AcnQTTv\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:a5df1ff8f40badb28b6b",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xgxdPfws",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/xgxdPfws\",\"release_date\":\"2026-12-29T15:51:32.263321Z\",\"release_id\":\"xgxdPfws\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:a7e2d65919b9a8d44ca9",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2eu5LtXh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.9, 1.21.10\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.9\",\"1.21.10\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/2eu5LtXh\",\"release_date\":\"2026-12-29T15:51:50.801629Z\",\"release_id\":\"2eu5LtXh\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.9, 1.21.10",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:ae6c785f8cf3837cb3a4",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gCbkBQN2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/gCbkBQN2\",\"release_date\":\"2026-12-29T15:51:55.547610Z\",\"release_id\":\"gCbkBQN2\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:be7306a35a771069b195",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8fhsUHfg",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/8fhsUHfg\",\"release_date\":\"2026-12-29T15:52:05.894510Z\",\"release_id\":\"8fhsUHfg\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:c5b24c8a2bef7543f561",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/B0XYVfGM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/B0XYVfGM\",\"release_date\":\"2026-12-29T15:51:30.419204Z\",\"release_id\":\"B0XYVfGM\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:cabdfbba8293d663c253",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/REBrymru",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/REBrymru\",\"release_date\":\"2026-12-29T15:52:00.481827Z\",\"release_id\":\"REBrymru\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.2",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:cc376d0dc9d4f43c3764",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pHaSdspF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/pHaSdspF\",\"release_date\":\"2026-12-29T15:52:01.936002Z\",\"release_id\":\"pHaSdspF\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.3",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:cfc432271b6d4778e78a",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kURfLwCP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.2, 1.21.3, 1.21.4\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.2\",\"1.21.3\",\"1.21.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/kURfLwCP\",\"release_date\":\"2026-12-29T15:51:41.234531Z\",\"release_id\":\"kURfLwCP\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:dbe4aef525f783310882",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Eh6g9f4q",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/Eh6g9f4q\",\"release_date\":\"2026-12-29T15:51:36.195446Z\",\"release_id\":\"Eh6g9f4q\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:f2edb32655cd8bc5fa8f",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ikhRvioG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/ikhRvioG\",\"release_date\":\"2026-12-29T15:51:58.341493Z\",\"release_id\":\"ikhRvioG\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.2",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:fc4d1473c4a22a5a62c3",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Pubzufih",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7, 1.21.8\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/Pubzufih\",\"release_date\":\"2026-12-29T15:51:47.337377Z\",\"release_id\":\"Pubzufih\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:fcea3c277cc2ae0abaac",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/WS5QLFAJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/WS5QLFAJ\",\"release_date\":\"2026-12-29T15:51:46.023742Z\",\"release_id\":\"WS5QLFAJ\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:fe700bd812855dbaa65c",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IRH1wd6V",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack and shader utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.9\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/resourcify/version/IRH1wd6V\",\"release_date\":\"2026-12-29T15:51:44.897500Z\",\"release_id\":\"IRH1wd6V\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"In-game pack/shader browser and updater v1.8.9 fixes a menu screen-title class mismatch crash (including Dreams Menu) and resolves misplaced text underlines via Elementa. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:41f1f8a21359b8d5e65d",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/wFWtJXAS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"23.5.0\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/wFWtJXAS\",\"release_date\":\"2026-12-29T17:30:54.029369Z\",\"release_id\":\"wFWtJXAS\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"Cross-loader toolkit update adds per-player server datapack-sync event on join/reload and corrects release jar publication. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4",
+      "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:a0a9813c91e99ca5547b",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -124989,6 +125573,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "26.4",
       "mod_version": "23.4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:aadecb55244b6d7f99bc",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/a0mKET7M",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"23.5.0\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/a0mKET7M\",\"release_date\":\"2026-12-29T17:30:54.103564Z\",\"release_id\":\"a0mKET7M\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"Cross-loader toolkit update adds per-player server datapack-sync event on join/reload and corrects release jar publication. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.4",
+      "mod_version": "23.5.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -125160,6 +125757,71 @@
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "modrinth-public-project-team-metadata-2026-11-15"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:0c3d1f0d28d9bad4a96c",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1Lk71gxV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\",\"26.4\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.0.3\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/1Lk71gxV\",\"release_date\":\"2026-12-29T00:54:52.843168Z\",\"release_id\":\"1Lk71gxV\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"3.0.3 fixes compatibility with Puzzles Lib, reorganizes packages; newer 26.1–26.4 builds also change Flatpak configuration launch behavior. No measured FPS improvement claimed.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4",
+      "mod_version": "3.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:390339abdc40deb0586e",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/4Cyn48YU",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.2, 1.20.3, 1.20.4\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.2\",\"1.20.3\",\"1.20.4\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.0.3\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/4Cyn48YU\",\"release_date\":\"2026-12-29T00:30:43.432859Z\",\"release_id\":\"4Cyn48YU\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"3.0.3 fixes compatibility with Puzzles Lib, reorganizes packages; newer 26.1–26.4 builds also change Flatpak configuration launch behavior. No measured FPS improvement claimed.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20.2, 1.20.3, 1.20.4",
+      "mod_version": "3.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:ec00dde18b462bf4fa80",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TzhBjUI6",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.10, 1.21.11\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.10\",\"1.21.11\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.0.3\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/TzhBjUI6\",\"release_date\":\"2026-12-29T00:38:48.557996Z\",\"release_id\":\"TzhBjUI6\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"3.0.3 fixes compatibility with Puzzles Lib, reorganizes packages; newer 26.1–26.4 builds also change Flatpak configuration launch behavior. No measured FPS improvement claimed.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.21.10, 1.21.11",
+      "mod_version": "3.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:ee2bd7e2ab1facd46c23",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/KqFhqAZ1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\"],\"mod_version\":\"3.0.3\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/KqFhqAZ1\",\"release_date\":\"2026-12-29T00:27:33.974464Z\",\"release_id\":\"KqFhqAZ1\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"3.0.3 fixes compatibility with Puzzles Lib, reorganizes packages; newer 26.1–26.4 builds also change Flatpak configuration launch behavior. No measured FPS improvement claimed.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:fc1bc4fac95fc71590a8",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/W4WjnUi6",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8\",\"category\":\"Performance\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.0.3\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/W4WjnUi6\",\"release_date\":\"2026-12-29T00:35:04.608929Z\",\"release_id\":\"W4WjnUi6\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"3.0.3 fixes compatibility with Puzzles Lib, reorganizes packages; newer 26.1–26.4 builds also change Flatpak configuration launch behavior. No measured FPS improvement claimed.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "3.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "modrinth:project:gvQqBUqZ:1798565140:client_side",
@@ -125578,6 +126240,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:twkfQtEc:collection:0ad5256e751262238d26",
+      "entity_id": "modrinth:project:twkfQtEc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qnuEbFgH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-LGPL-with-additional-dependency-clause\",\"loaders\":[\"fabric\"],\"mod_version\":\"26.1.2-4.4.11\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/moonlight/version/qnuEbFgH\",\"release_date\":\"2026-12-29T08:34:22.384445Z\",\"release_id\":\"qnuEbFgH\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"4.4.11 ports recent 1.21.1 changes to 26.1.2 and adds a datamap helper. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.1.2",
+      "mod_version": "26.1.2-4.4.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:twkfQtEc:collection:b434c3e8cfa229b49056",
+      "entity_id": "modrinth:project:twkfQtEc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/QXqB8y4H",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mod development libraries\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-LGPL-with-additional-dependency-clause\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.1.2-4.4.11\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/moonlight/version/QXqB8y4H\",\"release_date\":\"2026-12-29T08:34:20.699984Z\",\"release_id\":\"QXqB8y4H\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"4.4.11 ports recent 1.21.1 changes to 26.1.2 and adds a datamap helper. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "26.1.2",
+      "mod_version": "26.1.2-4.4.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:uXXizFIs:1798565140:client_side",
       "entity_id": "modrinth:project:uXXizFIs",
       "source_id": "modrinth-public-metadata",
@@ -125756,6 +126444,84 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "0.5.2-1.21.1-neo",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:0a0003c7743da30d8c80",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/4Znz26zQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.3+1.19.2-forge\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/4Znz26zQ\",\"release_date\":\"2026-12-29T12:46:13.934281Z\",\"release_id\":\"4Znz26zQ\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.19.2",
+      "mod_version": "2.0.3+1.19.2-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:107504dbbeb367f9951a",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/K5ND8Tga",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16.5\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.16.5\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.3+1.16.5-forge\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/K5ND8Tga\",\"release_date\":\"2026-12-29T12:46:11.819971Z\",\"release_id\":\"K5ND8Tga\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.16.5",
+      "mod_version": "2.0.3+1.16.5-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:4da0a5bc8e9c71403e38",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pEGgFUAn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.2\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.3+1.18.2-fabric\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/pEGgFUAn\",\"release_date\":\"2026-12-29T12:46:12.246562Z\",\"release_id\":\"pEGgFUAn\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.18.2",
+      "mod_version": "2.0.3+1.18.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:7eadfb022292f08fb9c4",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eRerjYlN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.2\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.3+1.18.2-forge\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/eRerjYlN\",\"release_date\":\"2026-12-29T12:46:12.979066Z\",\"release_id\":\"eRerjYlN\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.18.2",
+      "mod_version": "2.0.3+1.18.2-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:c94c954b61b23d5f3b89",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JooSSmLK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.3+1.19.2-fabric\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/JooSSmLK\",\"release_date\":\"2026-12-29T12:46:13.735061Z\",\"release_id\":\"JooSSmLK\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.19.2",
+      "mod_version": "2.0.3+1.19.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vskzdsyT:collection:ca6ae3e2980972e43b33",
+      "entity_id": "modrinth:project:vskzdsyT",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tS72b1gs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16.5\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.16.5\"],\"license\":\"LicenseRef-Tonis-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.3+1.16.5-fabric\",\"observed_at\":\"2026-12-29\",\"public_version_url\":\"https://modrinth.com/mod/immersive-lanterns/version/tS72b1gs\",\"release_date\":\"2026-12-29T12:46:11.090629Z\",\"release_id\":\"tS72b1gs\",\"release_type\":\"release\",\"source_scope\":\"Selected official public version metadata and factual changelog summary; no private account data or independent game validation.\",\"summary\":\"2.0.3 backports to 1.19.2, 1.18.2 and 1.16.5. Fabric belt integration uses Trinkets; Forge uses Curios. No game-tested result.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.16.5",
+      "mod_version": "2.0.3+1.16.5-fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -126215,6 +126981,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:fallout4:mod:12665:collection:376c3247a35bc9109349",
+      "entity_id": "nexus:fallout4:mod:12665",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12665",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & outfits\",\"completeness\":\"partial\",\"mod_version\":\"1.5\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Player and companion outfits switch with weapon and dialog state; not in power armor. Upgrading from older releases requires recreating outfit assignments in holotape; prior settings cannot migrate. No independently verified runtime compatibility.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:19314:collection:5b957ad7294c14c14234",
       "entity_id": "nexus:fallout4:mod:19314",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -126527,6 +127306,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:148123:collection:112aee1f688dd1d8eed7",
+      "entity_id": "nexus:skyrimspecialedition:mod:148123",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/148123",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & terrain\",\"completeness\":\"partial\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Community Shaders terrain tiling treatment with stochastic sampling, texture/LOD and optional mesh support; author reports about 1% cost but no matched hardware numbers verified. Exact 1.5.0 changelog and runtime not isolated; Community Shaders required; no ENB claim.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:148736:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:148736",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -126670,6 +127462,32 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:175062:collection:e0e9bc42994eed3d696e",
+      "entity_id": "nexus:skyrimspecialedition:mod:175062",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/175062",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & stability\",\"completeness\":\"partial\",\"endorsements\":2897,\"endorsements_checked\":\"2026-12-29\",\"mod_version\":\"1.7.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"requirements\":[\"SKSE64\",\"Address Library\",\"Visual C++ Redistributable\"],\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Script-free configurable SKSE correction of mis-disabled references and below-floor navmesh; excludes DynDOLOD.esp by default; recovery of deleted refs off by default, navmesh option experimental. Not general FPS cure; keep known quest exclusions, test copied save.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.7.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175062:collection:e5b1f299b4a93a67effd",
+      "entity_id": "nexus:skyrimspecialedition:mod:175062",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Alaxouche/DisabledReferenceIntegrityFix/releases/tag/v1.7.0.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & stability\",\"completeness\":\"partial\",\"mod_version\":\"1.7.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T15:43:19Z\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Publisher fixes endless loading from cell pass, mistaken quest/object edits and disabling falling objects, exclusions, false positives against Synthesis/Z-Floor, and restored picked-up items when deleted-ref recovery enabled. Removes batch-cap option; old INI still works. No independent game validation.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.7.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1756:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:1756",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -126733,6 +127551,19 @@
       "mod_version": "1.1.0",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182536:collection:af50f9e41432ba0e7656",
+      "entity_id": "nexus:skyrimspecialedition:mod:182536",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/182536",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170, 1.7\",\"category\":\"Character creation & UI\",\"completeness\":\"partial\",\"endorsements\":1021,\"endorsements_checked\":\"2026-12-29\",\"game_versions\":[\"1.5.97\",\"1.6.1170\",\"1.7 (family; exact subbuild unverified)\"],\"mod_version\":\"4.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/Fuzzlesz/FUCK-RACE\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Current public page confirms 4.0.0. Camera/zoom/roll, idle freeze, color swatches, portrait presets, head-part picker, reference images, keyboard/controller. Author reports 1.5.97,1.6.1170 and 1.7 family tested; do not use other rotation or ultrawide FOV fixes. Exact 4.0.0 changes not isolated, match current FLICK requirement before trial.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.5.97, 1.6.1170, 1.7",
+      "mod_version": "4.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:182890:20260820:skyrim-animation-tools-reviewed-2026-08",
@@ -126800,6 +127631,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:197945:collection:1bd19bb59ddac4b90115",
+      "entity_id": "nexus:skyrimspecialedition:mod:197945",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/197945",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Animation framework\",\"completeness\":\"partial\",\"endorsements\":1118,\"endorsements_checked\":\"2026-12-29\",\"mod_version\":\"1.2.4\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/skypia0147-dev/Animation-Injector\",\"requirements\":[\"SKSE64\",\"Address Library appropriate for game version\"],\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"XML-driven SKSE animation framework for authored injectors, not a wholesale substitute for OAR/Nemesis/Pandora mods. Author describes graph-node counter and renumbering past vanilla 65,535 limit (~2.7x headroom claimed setup-dependent), paired-animation alignment/end-position fixes, and startup compatibility checks. Exact new 1.2.4 changelog not independently isolated.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1988:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:1988",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -126850,6 +127694,32 @@
       "mod_version": "2.13.0",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:89766e6095441d5e1a9e",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"endorsements\":268,\"endorsements_checked\":\"2026-12-29\",\"game_versions\":[\"1.5.97\",\"1.6.1170\"],\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/theosw/SkyrimNanite\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Early public beta GPU-driven distant object/tree meshlet LOD renderer, automatic modlist-aware cook, SKSE launch. Author measured builder only: Nolvus SE1.5.97 High on5800X3D/RTX4080S 33s, cache5.41GB, warm0.6s; HexRim1.6.1170 57s/4.19GB/4.5s; LoreRim1.6.1170 103s/3.30GB/2.5s on i5-4690K/1070Ti. Not whole-app benchmarks or equal DynDOLOD comparisons; keep terrain/world-map setup and trial via toggle. No independent test.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.5.97, 1.6.1170",
+      "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:e7855108a4e32058c722",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/theosw/SkyrimNanite/releases/tag/v0.3.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Public beta\",\"release_date\":\"2026-12-29T16:54:38Z\",\"sha256\":\"49de05c7cf08d91c786e0b65f12593378216a3287f0ed7315b45411026baa809\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Public beta mitigates previous exterior-load GPU hang, fixes double-applied blue fog in vanilla HDR path, adds distant tree wind sway and Community/Bottled Shaders snow integration; 0.2.1–0.3.0 caches carry over only with unchanged mods/settings/exclusions. VirtualTerrain, SoftwareRaster, ActiveCellStaticNanite experimental features off by default. GPU-hang mitigation is developer-reported, not universal cure.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:205949:20261229:skyrim-radar-reviewed-2026-12",
@@ -127353,6 +128223,32 @@
       "predicate": "collection_summary",
       "value": "{\"category\":\"Graphics\",\"creator\":\"Boring Bones\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/boringbonestv/posts/ethereal-glow-172642573\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed-access-unverified\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
       "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:174782864:collection:7f72e4b95e76b9eb5c0f",
+      "entity_id": "patreon:post:174782864",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/SimMattically/posts/cas-ui-expansion-174782864",
+      "predicate": "collection_summary",
+      "value": "{\"announced_public_date\":\"2026-12-29\",\"applicable_build\":\"1.129, 1.130\",\"category\":\"CAS & UI\",\"completeness\":\"partial\",\"game_versions\":[\"1.129\",\"1.130\"],\"mod_version\":\"0.4\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-11\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public post dated Dec1, v0.4 Dec11 and public release scheduled Dec29. Hair color wheel with slider-ready assets, resizable 2–8 columns, favorites, stand-still, selective item removal, organized filters; v0.4 improves cross-outfit colors and undo/redo with compatible Tyjokr sliders. Conflicts with More Columns, Maru Dynamic CAS Companion and any mod editing core CAS library/customizer UI. Without compatible new sliders, accumulated tiny color edits may lock earlier undo history. Do not assume latest 1.130 subpatch tested; actual public file download not verified.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.129, 1.130",
+      "mod_version": "0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:179725930:collection:58dac38de9b2d468c01b",
+      "entity_id": "patreon:post:179725930",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/sitemap",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-29\",\"public_post_url\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public sitemap lists a Dec29 Social Pie Menu Overhaul download announcement following Dec28 preview. Public file access, exact version/build and gameplay behavior not independently verified.\"}",
+      "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -128424,14 +129320,15 @@
     "github-reviewed-public-facts": "reviewed-github-public-facts-2026-11-15",
     "cyberpunk2077-github-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29",
     "cyberpunk2077-nexus-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-f4se-silverlock-org": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-loot-readthedocs-io": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-mods-bethesda-net": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-themidnightride-moddinglinked-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
     "owner-public-minecraft-historical-catalogs": "owner-public-historical-projection-2026-12-29",
     "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-aroundthesims3-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-ellacharmed-wordpress-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-ifcasims-tumblr-com": "manual-reviewed-public-facts-2026-12-29",
@@ -128440,7 +129337,6 @@
     "manual-facts-sketchbookpixels-tumblr-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-thesimscatalog-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-nraas-net": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-simlogical-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-thesimsresource-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",

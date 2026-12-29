@@ -1,0 +1,36 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "games": {
+    "sims3": "The Sims 3"
+  },
+  "sources": {
+    "manual-facts-www-patreon-com": "https://www.patreon.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "patreon:post:179725930",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Social Pie Menu Overhaul"
+    }
+  ],
+  "observations": [
+    {
+      "id": "patreon:post:179725930:collection:58dac38de9b2d468c01b",
+      "entity_id": "patreon:post:179725930",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/sitemap",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-29\",\"public_post_url\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public sitemap lists a Dec29 Social Pie Menu Overhaul download announcement following Dec28 preview. Public file access, exact version/build and gameplay behavior not independently verified.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "games": {
+    "sims4": "The Sims 4"
+  },
+  "sources": {
+    "manual-facts-www-patreon-com": "https://www.patreon.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "patreon:post:174782864",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "CAS UI Expansion"
+    }
+  ],
+  "observations": [
+    {
+      "id": "patreon:post:174782864:collection:7f72e4b95e76b9eb5c0f",
+      "entity_id": "patreon:post:174782864",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/SimMattically/posts/cas-ui-expansion-174782864",
+      "predicate": "collection_summary",
+      "value": "{\"announced_public_date\":\"2026-12-29\",\"applicable_build\":\"1.129, 1.130\",\"category\":\"CAS & UI\",\"completeness\":\"partial\",\"game_versions\":[\"1.129\",\"1.130\"],\"mod_version\":\"0.4\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-11\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public post dated Dec1, v0.4 Dec11 and public release scheduled Dec29. Hair color wheel with slider-ready assets, resizable 2–8 columns, favorites, stand-still, selective item removal, organized filters; v0.4 improves cross-outfit colors and undo/redo with compatible Tyjokr sliders. Conflicts with More Columns, Maru Dynamic CAS Companion and any mod editing core CAS library/customizer UI. Without compatible new sliders, accumulated tiny color edits may lock earlier undo history. Do not assume latest 1.130 subpatch tested; actual public file download not verified.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.129, 1.130",
+      "mod_version": "0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

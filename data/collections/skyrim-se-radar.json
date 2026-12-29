@@ -1,0 +1,140 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "games": {
+    "skyrim-se": "Skyrim Special Edition"
+  },
+  "sources": {
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "nexus:skyrimspecialedition:mod:148123",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Terrain Variation - Community Shaders"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175062",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Disabled Reference Integrity Fix (SKSE)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182536",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Racemenu Enhancer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:197945",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Animation Injector"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Skyrim Nanite - Mesh Rendering and LODs"
+    }
+  ],
+  "observations": [
+    {
+      "id": "nexus:skyrimspecialedition:mod:148123:collection:112aee1f688dd1d8eed7",
+      "entity_id": "nexus:skyrimspecialedition:mod:148123",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/148123",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & terrain\",\"completeness\":\"partial\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Community Shaders terrain tiling treatment with stochastic sampling, texture/LOD and optional mesh support; author reports about 1% cost but no matched hardware numbers verified. Exact 1.5.0 changelog and runtime not isolated; Community Shaders required; no ENB claim.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175062:collection:e0e9bc42994eed3d696e",
+      "entity_id": "nexus:skyrimspecialedition:mod:175062",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/175062",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & stability\",\"completeness\":\"partial\",\"endorsements\":2897,\"endorsements_checked\":\"2026-12-29\",\"mod_version\":\"1.7.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"requirements\":[\"SKSE64\",\"Address Library\",\"Visual C++ Redistributable\"],\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Script-free configurable SKSE correction of mis-disabled references and below-floor navmesh; excludes DynDOLOD.esp by default; recovery of deleted refs off by default, navmesh option experimental. Not general FPS cure; keep known quest exclusions, test copied save.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.7.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:175062:collection:e5b1f299b4a93a67effd",
+      "entity_id": "nexus:skyrimspecialedition:mod:175062",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Alaxouche/DisabledReferenceIntegrityFix/releases/tag/v1.7.0.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & stability\",\"completeness\":\"partial\",\"mod_version\":\"1.7.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T15:43:19Z\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Publisher fixes endless loading from cell pass, mistaken quest/object edits and disabling falling objects, exclusions, false positives against Synthesis/Z-Floor, and restored picked-up items when deleted-ref recovery enabled. Removes batch-cap option; old INI still works. No independent game validation.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.7.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:182536:collection:af50f9e41432ba0e7656",
+      "entity_id": "nexus:skyrimspecialedition:mod:182536",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/182536",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170, 1.7\",\"category\":\"Character creation & UI\",\"completeness\":\"partial\",\"endorsements\":1021,\"endorsements_checked\":\"2026-12-29\",\"game_versions\":[\"1.5.97\",\"1.6.1170\",\"1.7 (family; exact subbuild unverified)\"],\"mod_version\":\"4.0.0\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/Fuzzlesz/FUCK-RACE\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Current public page confirms 4.0.0. Camera/zoom/roll, idle freeze, color swatches, portrait presets, head-part picker, reference images, keyboard/controller. Author reports 1.5.97,1.6.1170 and 1.7 family tested; do not use other rotation or ultrawide FOV fixes. Exact 4.0.0 changes not isolated, match current FLICK requirement before trial.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.5.97, 1.6.1170, 1.7",
+      "mod_version": "4.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:197945:collection:1bd19bb59ddac4b90115",
+      "entity_id": "nexus:skyrimspecialedition:mod:197945",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/197945",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Animation framework\",\"completeness\":\"partial\",\"endorsements\":1118,\"endorsements_checked\":\"2026-12-29\",\"mod_version\":\"1.2.4\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/skypia0147-dev/Animation-Injector\",\"requirements\":[\"SKSE64\",\"Address Library appropriate for game version\"],\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"XML-driven SKSE animation framework for authored injectors, not a wholesale substitute for OAR/Nemesis/Pandora mods. Author describes graph-node counter and renumbering past vanilla 65,535 limit (~2.7x headroom claimed setup-dependent), paired-animation alignment/end-position fixes, and startup compatibility checks. Exact new 1.2.4 changelog not independently isolated.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:89766e6095441d5e1a9e",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"endorsements\":268,\"endorsements_checked\":\"2026-12-29\",\"game_versions\":[\"1.5.97\",\"1.6.1170\"],\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/theosw/SkyrimNanite\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Early public beta GPU-driven distant object/tree meshlet LOD renderer, automatic modlist-aware cook, SKSE launch. Author measured builder only: Nolvus SE1.5.97 High on5800X3D/RTX4080S 33s, cache5.41GB, warm0.6s; HexRim1.6.1170 57s/4.19GB/4.5s; LoreRim1.6.1170 103s/3.30GB/2.5s on i5-4690K/1070Ti. Not whole-app benchmarks or equal DynDOLOD comparisons; keep terrain/world-map setup and trial via toggle. No independent test.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "1.5.97, 1.6.1170",
+      "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:e7855108a4e32058c722",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/theosw/SkyrimNanite/releases/tag/v0.3.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Public beta\",\"release_date\":\"2026-12-29T16:54:38Z\",\"sha256\":\"49de05c7cf08d91c786e0b65f12593378216a3287f0ed7315b45411026baa809\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Public beta mitigates previous exterior-load GPU hang, fixes double-applied blue fog in vanilla HDR path, adds distant tree wind sway and Community/Bottled Shaders snow integration; 0.2.1–0.3.0 caches carry over only with unchanged mods/settings/exclusions. VirtualTerrain, SoftwareRaster, ActiveCellStaticNanite experimental features off by default. GPU-hang mitigation is developer-reported, not universal cure.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "games": {
+    "fallout4": "Fallout 4"
+  },
+  "sources": {
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "nexus:fallout4:mod:12665",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Automatic Outfit Swapping via Weapon Draw-Sheath and Dialog"
+    }
+  ],
+  "observations": [
+    {
+      "id": "nexus:fallout4:mod:12665:collection:376c3247a35bc9109349",
+      "entity_id": "nexus:fallout4:mod:12665",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/12665",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & outfits\",\"completeness\":\"partial\",\"mod_version\":\"1.5\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Player and companion outfits switch with weapon and dialog state; not in power armor. Upgrading from older releases requires recreating outfit assignments in holotape; prior settings cannot migrate. No independently verified runtime compatibility.\"}",
+      "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

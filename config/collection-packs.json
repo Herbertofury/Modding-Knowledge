@@ -28,6 +28,24 @@
         }
       }
     },
+    "fallout4-radar.json": {
+      "games": [
+        "fallout4"
+      ],
+      "sha256_lf": "eea12d1608f9366ccca5e73488c87b01ea501375db2c02d6b79572010eda4242",
+      "sources": {
+        "manual-facts-www-nexusmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "fallout4-reviewed.json": {
       "games": [
         "fallout4"
@@ -138,7 +156,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "4cdba439ee9b5ebc1f8a80d98e894d6f74d323aec2f10726f377fa5970c116e6",
+      "sha256_lf": "d85aaa4c73ceeb5a2cf9938254d248b52139e20dcc1fef06086df9c710da00b0",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -165,6 +183,24 @@
             "github.com"
           ],
           "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "sims3-radar.json": {
+      "games": [
+        "sims3"
+      ],
+      "sha256_lf": "5fd9c9ca77ac02a4a43840f680fd2c8d329aa1b32f10247880e95f1f636219f2",
+      "sources": {
+        "manual-facts-www-patreon-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.patreon.com"
+          ],
+          "policy_url": "https://www.patreon.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }
@@ -308,6 +344,24 @@
         }
       }
     },
+    "sims4-radar.json": {
+      "games": [
+        "sims4"
+      ],
+      "sha256_lf": "1c5da0e8216ccb6f9c0136d0e907737e58de9958d8595659465d7be119fb27e8",
+      "sources": {
+        "manual-facts-www-patreon-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.patreon.com"
+          ],
+          "policy_url": "https://www.patreon.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "sims4-reviewed.json": {
       "games": [
         "sims4"
@@ -331,6 +385,34 @@
             "www.twistedmexi.com"
           ],
           "policy_url": "https://www.twistedmexi.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
+    "skyrim-se-radar.json": {
+      "games": [
+        "skyrim-se"
+      ],
+      "sha256_lf": "980afe0785623d4a03f52097c7ffe4d9dc98190d7b50891032c82bfd5bd63877",
+      "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-nexusmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }

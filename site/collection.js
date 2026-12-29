@@ -19,6 +19,8 @@ function projected(r){
   if(o.mod_version&&!/^(?:unverified|unknown|not evaluated)$/i.test(o.mod_version))versions.add(o.mod_version);
   const v=parse(o.value);
   if(v&&typeof v==='object'&&!Array.isArray(v)){
+   // Official release records may specify multiple exact supported builds. Keep the original scope label and expose each explicitly declared build as a facet.
+   if(Array.isArray(v.game_versions))for(const build of v.game_versions)if(typeof build==='string'&&build.trim()&&!/^(?:unverified|unknown|not evaluated)$/i.test(build))patches.add(build.trim());
    summary||=typeof v.summary==='string'?v.summary:typeof v.description==='string'?v.description:typeof v.what==='string'?v.what:typeof v.notes==='string'?v.notes:'';
    category||=typeof v.category==='string'?v.category:'';
    for(const [m,k] of [['stars','github_stars'],['rating','rating'],['reviews','review_count'],['downloads','downloads']])if(metrics[m]===null&&Number.isFinite(v[k])&&v[k]>=0&&o.source_url)metrics[m]=v[k];
