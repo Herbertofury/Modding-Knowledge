@@ -12,13 +12,95 @@
   },
   "entities": [
     {
+      "id": "github:repo:1225698304",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "Bedrock LevelDB (Rust)"
+    },
+    {
+      "id": "github:repo:1225699197",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "Bedrock World (Rust)"
+    },
+    {
+      "id": "github:repo:297973149",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "bridge. v2"
+    },
+    {
       "id": "github:repo:364081327",
       "game_id": "minecraft-bedrock",
       "kind": "tool",
       "name": "Bedrock Launcher (Windows)"
+    },
+    {
+      "id": "github:repo:531163866",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "Minecraft Bedrock Editor"
+    },
+    {
+      "id": "github:repo:540129950",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "Official Bedrock Add-on Samples"
     }
   ],
   "observations": [
+    {
+      "id": "github:repo:1225698304:collection:185aea9afb9e59ba2724",
+      "entity_id": "github:repo:1225698304",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BE-Community-Dev/bedrock-leveldb",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":4,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/BE-Community-Dev/bedrock-leveldb\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/BE-Community-Dev/bedrock-leveldb\",\"repository_updated_at\":\"2026-08-06T04:57:07Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Pure Rust raw storage layer for native Bedrock LevelDB manifests, WAL and table files. README describes zero-copy goals, short state snapshots and native WAL/table writes in v0.2; no numeric benchmark or independently verified safe writeback. Not a chunk or NBT semantic parser; test on a copied save. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1225699197:collection:2565c47ef8743865050c",
+      "entity_id": "github:repo:1225699197",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BE-Community-Dev/bedrock-world",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":4,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/BE-Community-Dev/bedrock-world\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/BE-Community-Dev/bedrock-world\",\"repository_updated_at\":\"2026-08-06T04:57:18Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Rust world parsing layer using bedrock-leveldb, lazy world handles, level.dat and little endian NBT, chunks, entities, and mcstructure helpers. Read-only legacy chunks.dat path documented; not a complete Java converter. Keep originals and test round-trip integrity before writes. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:297973149:collection:11d896c19837e7c86f3d",
+      "entity_id": "github:repo:297973149",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/bridge-core/editor",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":198,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/bridge-core/editor\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/bridge-core/editor\",\"repository_updated_at\":\"2026-12-25T22:24:53Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Bedrock Add-on editor with extension support and creator documentation. Verify actual stable and preview schema compatibility; do not assume current build support from historical release.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:297973149:collection:f04ba9a5f3f2c61120d5",
+      "entity_id": "github:repo:297973149",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/bridge-core/editor/releases/tag/v2.7.54",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"2.7.54\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2025-12-20T20:52:23Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2.7.54 2025 release includes contemporary stable/preview support and autocomplete fixes. Historical tag, not proven to support 2026 versions.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "2.7.54",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "github:repo:364081327:collection:9a2c458f166540d5bc3f",
       "entity_id": "github:repo:364081327",
@@ -40,6 +122,45 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":1374,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/BedrockLauncher/BedrockLauncher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/BedrockLauncher/BedrockLauncher\",\"repository_updated_at\":\"2026-12-26T17:49:00Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Bedrock-only Windows instance/version manager; relevant cross-edition reference, NOT a Java mod loader. Requires game entitlement and separate backups; do not replace existing Store installation without verified recovery.\"}",
       "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:531163866:collection:c6bb22d528d125c6f6b1",
+      "entity_id": "github:repo:531163866",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mojang/minecraft-editor",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":331,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Mojang/minecraft-editor\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Mojang/minecraft-editor\",\"repository_updated_at\":\"2025-05-27T20:33:40Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Official in-engine Bedrock creative world editing and extension API reference. Repository README describes early Windows preview development; verify current distribution and exact engine version separately rather than treating old docs as a current availability claim. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:540129950:collection:8aaf0ec2d95fef74a88c",
+      "entity_id": "github:repo:540129950",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mojang/bedrock-samples/releases/tag/v1.26.70.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.26.70\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"game_versions\":[\"1.26.70\"],\"mod_version\":\"1.26.70.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-08T21:38:58Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"1.26.70.3 provides full and text-only minimal sample variants. Match Bedrock target edition version.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "1.26.70",
+      "mod_version": "1.26.70.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:540129950:collection:b6359bb068c1f7825d72",
+      "entity_id": "github:repo:540129950",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mojang/bedrock-samples",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":1896,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Mojang/bedrock-samples\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Mojang/bedrock-samples\",\"repository_updated_at\":\"2026-12-10T11:18:13Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Official Bedrock resource and behavior reference examples, distinct from Java mods. Check sample version and the applicable asset terms.\"}",
+      "observed_unix": 1798577387,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",

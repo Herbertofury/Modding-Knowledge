@@ -14,6 +14,18 @@
   },
   "entities": [
     {
+      "id": "github:repo:1010183860",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Geyser Rainbow"
+    },
+    {
+      "id": "github:repo:1034874649",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "JE2BE Resource Pack Converter"
+    },
+    {
       "id": "github:repo:121666950",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -24,6 +36,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Modstitch Toolkit"
+    },
+    {
+      "id": "github:repo:1254423501",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Forge to NeoForge World Migrator"
     },
     {
       "id": "github:repo:12682212",
@@ -74,6 +92,12 @@
       "name": "CFR Java Decompiler"
     },
     {
+      "id": "github:repo:199529620",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Geyser Mappings Generator"
+    },
+    {
       "id": "github:repo:219180652",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -122,10 +146,22 @@
       "name": "Architectury API"
     },
     {
+      "id": "github:repo:32741498",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Prismarine Minecraft Data"
+    },
+    {
       "id": "github:repo:346465436",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Vineflower"
+    },
+    {
+      "id": "github:repo:36097038",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Regionerator"
     },
     {
       "id": "github:repo:373597567",
@@ -158,6 +194,12 @@
       "name": "MixinExtras"
     },
     {
+      "id": "github:repo:449939952",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Misode mcmeta"
+    },
+    {
       "id": "github:repo:463737333",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -188,6 +230,12 @@
       "name": "je2be-core"
     },
     {
+      "id": "github:repo:609589694",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "ViaVersion Mapping Generator"
+    },
+    {
       "id": "github:repo:63624217",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -210,6 +258,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Enigma"
+    },
+    {
+      "id": "github:repo:680010787",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "ChunkCleaner"
     },
     {
       "id": "github:repo:68465180",
@@ -260,6 +314,12 @@
       "name": "Fabric Matcher"
     },
     {
+      "id": "github:repo:872995130",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Litematica Viewer"
+    },
+    {
       "id": "github:repo:881283983",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -298,6 +358,58 @@
   ],
   "observations": [
     {
+      "id": "github:repo:1010183860:collection:86f0ef92afb78daa61b5",
+      "entity_id": "github:repo:1010183860",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GeyserMC/Rainbow",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Asset & resource pack conversion\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Upstream README documents experimental mapping and resource-pack generation for Java 26.3 and Fabric API requirement. No distribution version established by GitHub stable-release endpoint.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "26.3",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1010183860:collection:ffb87aad9e7324f1c207",
+      "entity_id": "github:repo:1010183860",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GeyserMC/Rainbow",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Asset & resource pack conversion\",\"completeness\":\"partial\",\"github_stars\":80,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/GeyserMC/Rainbow\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/GeyserMC/Rainbow\",\"repository_updated_at\":\"2026-12-17T10:55:03Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Experimental Fabric client mod documented for Java 26.3. Generates custom block/item mappings and Bedrock resource packs for Geyser from loaded Java resource packs; supports limited models and sounds. Use only authorized assets; test custom behavior separately. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1034874649:collection:a1e48d9d2e8ad097d7be",
+      "entity_id": "github:repo:1034874649",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Seraphic-Studio/JE2BE-Resource-Pack-Converter/releases/tag/v1.0.0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Asset & resource pack conversion\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2025-08-09T07:29:29Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"1.0.0 2025 release reports 934+ texture mappings across nine categories and validation. Not a claim that all packs translate correctly.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1034874649:collection:c433da4d4412016d0549",
+      "entity_id": "github:repo:1034874649",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Seraphic-Studio/JE2BE-Resource-Pack-Converter",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Asset & resource pack conversion\",\"completeness\":\"partial\",\"github_stars\":33,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Seraphic-Studio/JE2BE-Resource-Pack-Converter\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Seraphic-Studio/JE2BE-Resource-Pack-Converter\",\"repository_updated_at\":\"2025-11-13T15:08:49Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Python Java-to-Bedrock resource pack conversion with LabPBR to MER and mapping validation. Verify texture dimensions, normal/PBR channel encoding and target rendering; no model/gameplay fidelity guarantee.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:121666950:collection:effc7849ac1ac87c6b7f",
       "entity_id": "github:repo:121666950",
       "source_id": "manual-facts-github-com",
@@ -332,6 +444,32 @@
       "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Multi-loader conventions support common/Fabric source reuse plus isolated NeoForge source sets, published variant capabilities and shared access conversion. Test actual Gradle, loader and mapping build parity; no single toolkit release inferred.\"}",
       "observed_unix": 1798573546,
       "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1254423501:collection:92afa9084e88ab2be848",
+      "entity_id": "github:repo:1254423501",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/hkniberg/mc-world-migrator",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":2,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/hkniberg/mc-world-migrator\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/hkniberg/mc-world-migrator\",\"repository_updated_at\":\"2026-06-01T05:44:35Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Repair tool specifically for 1.20.1 Forge to 1.21.1 NeoForge Create-based migrations. Original save required to restore lost mod inventory item counts, backpack and fluid data and complex item NBT. Not a universal mod porter; run on a copy and compare counts, entities, assets and gameplay. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1254423501:collection:df36710da489aad98a56",
+      "entity_id": "github:repo:1254423501",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/hkniberg/mc-world-migrator",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.21.1\"],\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"README specifies 1.20.1 Forge source and 1.21.1 NeoForge destination; repair matches position/entity/storage identifiers. Source save is essential.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "1.21.1",
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
@@ -545,6 +683,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:199529620:collection:4a0484c2cc834aa7897c",
+      "entity_id": "github:repo:199529620",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GeyserMC/mappings-generator",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"github_stars\":24,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/GeyserMC/mappings-generator\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/GeyserMC/mappings-generator\",\"repository_updated_at\":\"2026-12-27T00:44:33Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fabric data generation program outputs mappings and Java data used in Geyser and MCPL. Distinguish generated mappings from runtime protocol compatibility.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:199529620:collection:8990b030c3d92b4ffbdd",
+      "entity_id": "github:repo:199529620",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GeyserMC/mappings-generator/releases/tag/3.0.0-build.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"mod_version\":\"3.0.0-build.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-08T17:26:07Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"3.0.0-build.1 explicitly targets Java 26.3 and Bedrock 1.26.70; full/min variants, particle and map decoration mapping changes. Not all gameplay compatibility.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "26.3",
+      "mod_version": "3.0.0-build.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:219180652:collection:04d2c34eaae117060b7b",
       "entity_id": "github:repo:219180652",
       "source_id": "manual-facts-github-com",
@@ -714,6 +878,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:32741498:collection:0048d72a518ecf2655cd",
+      "entity_id": "github:repo:32741498",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PrismarineJS/minecraft-data/releases/tag/3.120.0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"3.120.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-13T07:21:58Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Repository release 3.120.0 published December 13; release body gives only the version, so no new specific feature or benchmark inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "3.120.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:32741498:collection:72870ae3e0fba7694a82",
+      "entity_id": "github:repo:32741498",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PrismarineJS/minecraft-data",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":972,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PrismarineJS/minecraft-data\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PrismarineJS/minecraft-data\",\"repository_updated_at\":\"2026-12-19T20:38:29Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Language-independent Minecraft Java and Bedrock data used by clients, servers and libraries; versioned block/item/protocol references are not a game runtime or universal cross-edition adapter.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:346465436:collection:17e7a968d62bcdb348ea",
       "entity_id": "github:repo:346465436",
       "source_id": "manual-facts-github-com",
@@ -736,6 +926,32 @@
       "observed_unix": 1798569959,
       "applicable_build": "unverified",
       "mod_version": "1.12.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:36097038:collection:f1283293f124bf2aa2ab",
+      "entity_id": "github:repo:36097038",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Jikoo/Regionerator/releases/tag/2.5.0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"mod_version\":\"2.5.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2023-07-05T15:35:01Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2.5.0 2023 release fixes entity/POI deletion and supports additional protection plugins. Structure data remains out of scope; old release not proven for current Paper.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "2.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:36097038:collection:fd443e32080c502456b6",
+      "entity_id": "github:repo:36097038",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Jikoo/Regionerator",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":64,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Jikoo/Regionerator\",\"license_spdx\":\"CC-BY-SA-4.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Jikoo/Regionerator\",\"repository_updated_at\":\"2026-12-01T10:33:56Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Bukkit area-pruning plugin deletes unused region data. Destructive operation; make and restore-test full backup, never use on a sole original.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -853,6 +1069,19 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "0.5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:449939952:collection:dc6179593607278b9058",
+      "entity_id": "github:repo:449939952",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/misode/mcmeta",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":665,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/misode/mcmeta\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/misode/mcmeta\",\"repository_updated_at\":\"2026-12-17T19:42:32Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Version-controlled reference of generated Java data, registries, command trees, block properties and item components, with branch-specific version tags. Verify exact target tag; no game runtime or current compatibility guarantee. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -987,6 +1216,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:609589694:collection:4e3d9a06b14f865af9e7",
+      "entity_id": "github:repo:609589694",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ViaVersion/Mappings",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"github_stars\":16,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ViaVersion/Mappings\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/ViaVersion/Mappings\",\"repository_updated_at\":\"2026-12-19T14:23:11Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Generates Java version mapping JSON and compact NBT for Via projects, with a helper UI for editing block, item and entity names; does not convert arbitrary mods. Validate mappings against exact versions before custom overrides. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:63624217:collection:5d8a37be4e63a58124dd",
       "entity_id": "github:repo:63624217",
       "source_id": "manual-facts-github-com",
@@ -1111,6 +1353,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":551,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/Enigma\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/Enigma\",\"repository_updated_at\":\"2026-12-20T18:45:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fabric fork of Enigma for Java deobfuscation/remapping. No GitHub latest-release result; use official Maven/docs to establish exact version rather than assuming absence.\"}",
       "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:680010787:collection:0e9bf0498b8694db4c47",
+      "entity_id": "github:repo:680010787",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/zeroBzeroT/ChunkCleaner/releases/tag/0.0.12",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"mod_version\":\"0.0.12\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2025-04-29T10:21:58Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"0.0.12 removes zero-tick invalid chunk check based on upstream large InhabitedTime handling; no current game compatibility proof.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "0.0.12",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:680010787:collection:3852ae811aa28c4b51f2",
+      "entity_id": "github:repo:680010787",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/zeroBzeroT/ChunkCleaner",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":21,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/zeroBzeroT/ChunkCleaner\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/zeroBzeroT/ChunkCleaner\",\"repository_updated_at\":\"2026-12-26T03:04:32Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Prunes low-playtime Java region files using InhabitedTime. Upstream warns that the counter can be inaccurate in some versions; dry-run and verify copies and protected builds. No performance gains established.\"}",
+      "observed_unix": 1798577387,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -1267,6 +1535,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":115,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/Matcher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/Matcher\",\"repository_updated_at\":\"2026-12-22T05:13:18Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Tracks elements across obfuscated Java archive releases; useful for comparing mappings while porting, not an automatic mod port.\"}",
       "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:872995130:collection:3183fe15b29a64bc3876",
+      "entity_id": "github:repo:872995130",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/albertchen857/Litematica-viewer/releases/tag/litematica0_9_6",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"mod_version\":\"litematica0_9_6\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-11-16T08:28:06Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"litematica0_9_6 is the upstream November 16 tag, with generic fixes but no named compatibility or benchmark evidence.\"}",
+      "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "litematica0_9_6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:872995130:collection:35725046d40826caa3ed",
+      "entity_id": "github:repo:872995130",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/albertchen857/Litematica-viewer",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"github_stars\":135,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/albertchen857/Litematica-viewer\",\"license_spdx\":\"AGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/albertchen857/Litematica-viewer\",\"repository_updated_at\":\"2026-11-23T11:50:46Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Tool for viewing and editing Minecraft structure and litematic files. Validate block states, orientation, NBT and visual fidelity before export.\"}",
+      "observed_unix": 1798577387,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",

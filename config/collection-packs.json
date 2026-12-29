@@ -118,7 +118,7 @@
       "games": [
         "minecraft-bedrock"
       ],
-      "sha256_lf": "9683118e0f090e4903a9d4d3adee1d5743e939f0b162240710ceac2f00757bc2",
+      "sha256_lf": "280366cddd34c490d2675f1b438d7911249e8eb91835bb612b505b6b48763bea",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,
@@ -156,7 +156,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "e04d449620d91266f8008a01915d531b9760cfe922e9357a6003340f6771ebdd",
+      "sha256_lf": "11b19ce10fbfa848831e1316563d3a5aff150d492cb25af5136e0cca0b43326e",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,
