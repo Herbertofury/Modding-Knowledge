@@ -1,0 +1,49 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "games": {
+    "minecraft-bedrock": "Minecraft Bedrock Edition"
+  },
+  "sources": {
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  },
+  "source_policy_revisions": {
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "github:repo:364081327",
+      "game_id": "minecraft-bedrock",
+      "kind": "tool",
+      "name": "Bedrock Launcher (Windows)"
+    }
+  ],
+  "observations": [
+    {
+      "id": "github:repo:364081327:collection:9a2c458f166540d5bc3f",
+      "entity_id": "github:repo:364081327",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BedrockLauncher/BedrockLauncher/releases/tag/2026.12.9.41",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"2026.12.9.41\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-09T18:39:37Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2026.12.9.41 bugfix for upstream issue728. This release expects an entitled Microsoft account and recommends backup before updates; actual Windows compatibility not tested.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "2026.12.9.41",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:364081327:collection:cb77c0f4524123754f83",
+      "entity_id": "github:repo:364081327",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BedrockLauncher/BedrockLauncher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":1374,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/BedrockLauncher/BedrockLauncher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/BedrockLauncher/BedrockLauncher\",\"repository_updated_at\":\"2026-12-26T17:49:00Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Bedrock-only Windows instance/version manager; relevant cross-edition reference, NOT a Java mod loader. Requires game entitlement and separate backups; do not replace existing Store installation without verified recovery.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

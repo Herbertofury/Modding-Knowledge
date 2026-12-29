@@ -5,17 +5,49 @@
     "minecraft-java": "Minecraft Java Edition"
   },
   "sources": {
-    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-multimc-org": "https://multimc.org/"
   },
   "source_policy_revisions": {
-    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-multimc-org": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "github:repo:121666950",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "MCPConfig"
+    },
+    {
+      "id": "github:repo:1229312071",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Modstitch Toolkit"
+    },
+    {
+      "id": "github:repo:12682212",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "MultiMC"
+    },
+    {
+      "id": "github:repo:1275997820",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Basalt Launcher"
+    },
     {
       "id": "github:repo:130612700",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "MCA Selector"
+    },
+    {
+      "id": "github:repo:13850187",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "ForgeGradle"
     },
     {
       "id": "github:repo:139008150",
@@ -36,6 +68,12 @@
       "name": "Jade"
     },
     {
+      "id": "github:repo:19706727",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "CFR Java Decompiler"
+    },
+    {
       "id": "github:repo:219180652",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -46,6 +84,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Amulet Map Editor"
+    },
+    {
+      "id": "github:repo:224946958",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Geyser Java/Bedrock mappings"
     },
     {
       "id": "github:repo:261242492",
@@ -60,10 +104,22 @@
       "name": "Polymorph"
     },
     {
+      "id": "github:repo:27522093",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "SpongePowered Mixin"
+    },
+    {
       "id": "github:repo:300429279",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "NBT Studio"
+    },
+    {
+      "id": "github:repo:309085718",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Architectury API"
     },
     {
       "id": "github:repo:346465436",
@@ -88,6 +144,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Mapping-IO"
+    },
+    {
+      "id": "github:repo:37844001",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "HMCL"
     },
     {
       "id": "github:repo:444907542",
@@ -126,6 +188,12 @@
       "name": "je2be-core"
     },
     {
+      "id": "github:repo:63624217",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "ViaBackwards"
+    },
+    {
       "id": "github:repo:645504703",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -162,6 +230,12 @@
       "name": "Create: Copycats+"
     },
     {
+      "id": "github:repo:786350180",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Plain Craft Launcher Community Edition"
+    },
+    {
       "id": "github:repo:800184831",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -192,6 +266,12 @@
       "name": "Structure2Schematic"
     },
     {
+      "id": "github:repo:892503310",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "SJMC Launcher (SJMCL)"
+    },
+    {
       "id": "github:repo:895167516",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -204,6 +284,12 @@
       "name": "Modstitch"
     },
     {
+      "id": "github:repo:95660324",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "X Minecraft Launcher (XMCL)"
+    },
+    {
       "id": "github:repo:98499283",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -211,6 +297,110 @@
     }
   ],
   "observations": [
+    {
+      "id": "github:repo:121666950:collection:effc7849ac1ac87c6b7f",
+      "entity_id": "github:repo:121666950",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MinecraftForge/MCPConfig",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":249,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/MinecraftForge/MCPConfig\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/MinecraftForge/MCPConfig\",\"repository_updated_at\":\"2026-12-17T21:18:15Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Public MCP SRG mapping configuration repository; distinguish mappings from game code and select target revision. GitHub license metadata does not establish exact reuse terms. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1229312071:collection:549ae5f8fee46abf9c38",
+      "entity_id": "github:repo:1229312071",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/isXander/modstitch-toolkit",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":9,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/isXander/modstitch-toolkit\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/isXander/modstitch-toolkit\",\"repository_updated_at\":\"2026-12-24T20:48:56Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Small Gradle plugins for access-modifier conversion, selecting mod tooling, source-set multi-loader conventions and generating manifests; repository metadata has no identified license, review terms before integration. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1229312071:collection:7936dbde697eed0ff4eb",
+      "entity_id": "github:repo:1229312071",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/isXander/modstitch-toolkit/blob/main/modstitch-multiloader/README.md",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Multi-loader conventions support common/Fabric source reuse plus isolated NeoForge source sets, published variant capabilities and shared access conversion. Test actual Gradle, loader and mapping build parity; no single toolkit release inferred.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:12682212:collection:3b9565c5b8b76dc82b13",
+      "entity_id": "github:repo:12682212",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MultiMC/Launcher/releases/tag/0.6.14",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"0.6.14\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2021-12-09T01:17:15Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"GitHub 0.6.14 tag dates 2021; this is historical evidence only, not latest distribution.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "0.6.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:12682212:collection:72c409c6654f8c053c38",
+      "entity_id": "github:repo:12682212",
+      "source_id": "manual-facts-multimc-org",
+      "source_url": "https://multimc.org/posts/0-7-0-update.html",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"0.7.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Official historical distribution announcement\",\"release_date\":\"2023-02-03\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Official Feb2023 0.7.0 announcement moved distribution to develop channel instead of stable releases; current downloaded build identity remains unverified.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "0.7.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:12682212:collection:74d69403911e89f7556e",
+      "entity_id": "github:repo:12682212",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MultiMC/Launcher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":4712,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/MultiMC/Launcher\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/MultiMC/Launcher\",\"repository_updated_at\":\"2026-11-30T14:26:20Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"C++/Qt multiple-instance launcher. Existing source is debranded, separate Microsoft identity registration is required for forks; official site is distribution source. GitHub license metadata does not resolve an SPDX; read exact terms.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1275997820:collection:6a0ce2abec5613a16124",
+      "entity_id": "github:repo:1275997820",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MegalithOfficial/basalt-launcher/releases/tag/v1.0.0-dev.20.1",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0-dev.20.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Prerelease\",\"release_date\":\"2026-09-11T10:14:26Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Latest listed GitHub development prerelease Sep11: auth modal copy link and natives-only classifier fixes. Explicit dev build, not stable or installed.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0-dev.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1275997820:collection:842400661ed21d8bc792",
+      "entity_id": "github:repo:1275997820",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MegalithOfficial/basalt-launcher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":106,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/MegalithOfficial/basalt-launcher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/MegalithOfficial/basalt-launcher\",\"repository_updated_at\":\"2026-12-14T22:05:02Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Rust launcher, Windows/Linux/macOS, Modrinth/CurseForge browsing, dependency resolution, instance separation, Java selection, imports and log/launch argument inspection. Candidate reference for instance-management UX; no measured speed claim. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "github:repo:130612700:collection:0badeb81f46ff7b399b2",
       "entity_id": "github:repo:130612700",
@@ -234,6 +424,32 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:13850187:collection:062f24c0382db9324d1e",
+      "entity_id": "github:repo:13850187",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MinecraftForge/ForgeGradle",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":577,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/MinecraftForge/ForgeGradle\",\"license_spdx\":\"LGPL-2.1\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/MinecraftForge/ForgeGradle\",\"repository_updated_at\":\"2026-12-10T18:36:27Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Forge/FML Gradle development tooling. Select actual target game/Gradle/JDK metadata; old GitHub tags do not establish current published plugin versions.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:13850187:collection:10c69d4942fd87eeef4e",
+      "entity_id": "github:repo:13850187",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/MinecraftForge/ForgeGradle/releases/tag/v2.0.2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"2.0.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2015-10-28T04:23:18Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"v2.0.2 is a 2015 historical GitHub tag, not current Maven/Gradle distribution.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -297,6 +513,32 @@
       "predicate": "collection_summary",
       "value": "{\"category\":\"UI & quality of life\",\"completeness\":\"partial\",\"github_stars\":346,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Snownee/Jade\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Snownee/Jade\",\"repository_updated_at\":\"2026-12-27T11:33:07Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Minecraft look-at information overlay, upstream identifies the project as a Hwyla fork. No GitHub release tag verified; distributor version and loader must match the game.\"}",
       "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:19706727:collection:0e83da9009e437dd15e6",
+      "entity_id": "github:repo:19706727",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/leibnitz27/cfr/releases/tag/0.152",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"0.152\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2021-12-11T10:48:28Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"CFR0.152 2021 historical GitHub release contains sealed class and Java15+ record support and decompiler correctness fixes; no modern bytecode parity claim.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "0.152",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:19706727:collection:8345e5b53495463a1f91",
+      "entity_id": "github:repo:19706727",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/leibnitz27/cfr",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":2778,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/leibnitz27/cfr\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/leibnitz27/cfr\",\"repository_updated_at\":\"2026-06-04T04:54:33Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Java decompiler for inspection of appropriately authorized bytecode. Decompiled source is not guaranteed original source or compilable; compare semantics and respect target licenses.\"}",
+      "observed_unix": 1798573546,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -368,6 +610,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:224946958:collection:a196ad8259593206d958",
+      "entity_id": "github:repo:224946958",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GeyserMC/mappings",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"github_stars\":77,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/GeyserMC/mappings\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/GeyserMC/mappings\",\"repository_updated_at\":\"2026-12-17T22:37:32Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"MIT repository of Java/Bedrock mappings used by the cross-edition ecosystem; not a stand-alone mod converter or guarantee that arbitrary assets, protocols or gameplay match. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:261242492:collection:47ed751401645965173d",
       "entity_id": "github:repo:261242492",
       "source_id": "manual-facts-github-com",
@@ -394,6 +649,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:27522093:collection:1e4b6ac37671a7701f40",
+      "entity_id": "github:repo:27522093",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SpongePowered/Mixin",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":1749,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/SpongePowered/Mixin\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/SpongePowered/Mixin\",\"repository_updated_at\":\"2024-08-05T04:16:27Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"ASM-based Java mixin/bytecode weaving framework; loader integration and runtime conflicts require exact build verification, avoid assuming compatibility from version names.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:27522093:collection:c1dc3abb9088d3d23602",
+      "entity_id": "github:repo:27522093",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SpongePowered/Mixin/releases/tag/releases/0.8.5",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"game_versions\":[\"1.18\"],\"mod_version\":\"0.8.5\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2021-12-02T16:06:38Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"GitHub 0.8.5 tag from 2021 fixes Minecraft1.18 module names and annotation processor generation; historical tag, not current Maven version.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "1.18",
+      "mod_version": "0.8.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:300429279:collection:1877ee696f52e860afd2",
       "entity_id": "github:repo:300429279",
       "source_id": "manual-facts-github-com",
@@ -414,6 +695,19 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":841,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/tryashtar/nbt-studio\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/tryashtar/nbt-studio\",\"repository_updated_at\":\"2026-12-23T16:07:29Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"External NBT inspector/editor. Test on copied files, not a live world. The license is not identified by the GitHub repository metadata; verify terms before reuse.\"}",
       "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:309085718:collection:4d28310f0a04923aef6f",
+      "entity_id": "github:repo:309085718",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/architectury/architectury-api",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":451,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/architectury/architectury-api\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/architectury/architectury-api\",\"repository_updated_at\":\"2026-12-24T18:25:08Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Intermediary API for multi-platform mod development. It does not by itself convert every mod or eliminate loader differences; verify supported version and platform in distributor metadata. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
+      "observed_unix": 1798573546,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -492,6 +786,45 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":61,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/mapping-io\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/mapping-io\",\"repository_updated_at\":\"2026-10-29T09:15:02Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Library for reading and writing deobfuscation mapping formats. No GitHub latest-release result; inspect upstream distribution versions before integration.\"}",
       "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:37844001:collection:11a0d865f941b6f77044",
+      "entity_id": "github:repo:37844001",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/HMCL-dev/HMCL/releases/tag/v3.18.0.371",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"3.18.0.371\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Prerelease\",\"release_date\":\"2026-12-26T12:24:58Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Dec26 development prerelease with four published package hashes. Do not conflate with stable or infer feature parity from hashes.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "3.18.0.371",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:37844001:collection:7929d7a081b975a4d36c",
+      "entity_id": "github:repo:37844001",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/HMCL-dev/HMCL/releases/tag/v3.17.3",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"3.17.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-11-27T13:36:21Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"3.17.3 stable package release provides upstream published SHA256 for Windows EXE/JAR/Linux shell and deb; no independent performance proof.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "3.17.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:37844001:collection:8d69b71e6c6d8fca4d38",
+      "entity_id": "github:repo:37844001",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/HMCL-dev/HMCL",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":11339,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/HMCL-dev/HMCL\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/HMCL-dev/HMCL\",\"repository_updated_at\":\"2026-12-29T18:12:08Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Java/JavaFX cross-platform instance manager with modpack management, loader installation and broad CPU architectures. Use an entitled account and test actual loader/provider availability.\"}",
+      "observed_unix": 1798573546,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -654,6 +987,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:63624217:collection:5d8a37be4e63a58124dd",
+      "entity_id": "github:repo:63624217",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ViaVersion/ViaBackwards",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"github_stars\":618,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ViaVersion/ViaBackwards\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/ViaVersion/ViaBackwards\",\"repository_updated_at\":\"2026-12-28T16:54:11Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Allows selected older Java clients to connect to newer supported servers with matching ViaVersion stack. Protocol adaptation is not mod-loader or gameplay feature parity.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:63624217:collection:9cf05d40dccef7af0141",
+      "entity_id": "github:repo:63624217",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ViaVersion/ViaBackwards/releases/tag/5.13.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Cross-version & protocol compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"mod_version\":\"5.13.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-16T17:52:07Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"5.13.2 upstream reports server 26.4.1 protocol support including new rc-4 protocol change; verify exact server/client and ViaVersion combination before deployment.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "26.4.1",
+      "mod_version": "5.13.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:645504703:collection:6661743e32a4ec29523a",
       "entity_id": "github:repo:645504703",
       "source_id": "manual-facts-github-com",
@@ -810,6 +1169,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:786350180:collection:75356bc23640434c72ac",
+      "entity_id": "github:repo:786350180",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PCL-Community/PCL-CE/releases/tag/v2.15.1",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"2.15.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-10-20T12:47:51Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2.15.1 includes min/max Java heap, embedded dependency parsing and relationships, MultiMC import fixes and earlier launch issues. Upstream reports immutable release and Cosign integration, not local verification.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "2.15.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:786350180:collection:abb96fae48928c274aa6",
+      "entity_id": "github:repo:786350180",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PCL-Community/PCL-CE",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":5361,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PCL-Community/PCL-CE\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PCL-Community/PCL-CE\",\"repository_updated_at\":\"2026-12-29T17:41:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Community-maintained C# launcher with instance and mod management. Source language and device compatibility matter; test exact feature coverage and account path.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:800184831:collection:cca491837e07a4855293",
       "entity_id": "github:repo:800184831",
       "source_id": "manual-facts-github-com",
@@ -901,6 +1286,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:892503310:collection:a928df08f04362098b41",
+      "entity_id": "github:repo:892503310",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/UNIkeEN/SJMCL",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":869,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/UNIkeEN/SJMCL\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/UNIkeEN/SJMCL\",\"repository_updated_at\":\"2026-12-27T05:17:18Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Tauri/Next.js cross-platform launcher with resource downloads, Microsoft sign-in, and instance management. Verify provider/loader support and read GPL additional project terms for redistribution.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:892503310:collection:ef4832a6b9d33d396940",
+      "entity_id": "github:repo:892503310",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/UNIkeEN/SJMCL/releases/tag/v1.5.0",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-04T11:15:00Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"1.5.0 adds reduced motion, individual mod update checks, instance selection search; fixes legacy Forge native architecture, Java detection and Fabric/Quilt/NeoForge listings; Mojang patched FreeType where supported.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:895167516:collection:7d1f7574e506d85239e8",
       "entity_id": "github:repo:895167516",
       "source_id": "manual-facts-github-com",
@@ -923,6 +1334,32 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:95660324:collection:5b9ddaf7ad77a9ef6d94",
+      "entity_id": "github:repo:95660324",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Voxelum/x-minecraft-launcher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":1761,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Voxelum/x-minecraft-launcher\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Voxelum/x-minecraft-launcher\",\"repository_updated_at\":\"2026-12-28T16:12:26Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Electron/TypeScript launcher with isolated instances, shared resource storage, provider pack import/export and reusable @xmcl packages. Compare resource integrity and real disk/RAM overhead; no measured advantage established.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:95660324:collection:be0d0c93c205979c8d34",
+      "entity_id": "github:repo:95660324",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Voxelum/x-minecraft-launcher/releases/tag/v0.77.3",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"0.77.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-20T04:26:53Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"0.77.3 addresses resource database contention on startup, JVM option merging per profile/instance and Linux display/Flatpak paths; verify existing data and imports on a cloned instance.\"}",
+      "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "0.77.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

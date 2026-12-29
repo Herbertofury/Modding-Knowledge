@@ -114,6 +114,24 @@
         }
       }
     },
+    "minecraft-bedrock-historical-github-reviewed.json": {
+      "games": [
+        "minecraft-bedrock"
+      ],
+      "sha256_lf": "9683118e0f090e4903a9d4d3adee1d5743e939f0b162240710ceac2f00757bc2",
+      "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "minecraft-historical-reviewed.json": {
       "games": [
         "minecraft-bedrock",
@@ -138,7 +156,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "47157d81db3f4bc384c9cef5617508b24c9a03cfd244a645f9ec9393cda9cde9",
+      "sha256_lf": "e04d449620d91266f8008a01915d531b9760cfe922e9357a6003340f6771ebdd",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,
@@ -147,6 +165,16 @@
             "github.com"
           ],
           "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-multimc-org": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "multimc.org"
+          ],
+          "policy_url": "https://multimc.org/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }
