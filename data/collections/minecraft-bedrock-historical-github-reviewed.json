@@ -12,6 +12,12 @@
   },
   "entities": [
     {
+      "id": "github:repo:1188983503",
+      "game_id": "minecraft-bedrock",
+      "kind": "mod",
+      "name": "World Animals - Remastered"
+    },
+    {
       "id": "github:repo:1225698304",
       "game_id": "minecraft-bedrock",
       "kind": "tool",
@@ -46,9 +52,41 @@
       "game_id": "minecraft-bedrock",
       "kind": "tool",
       "name": "Official Bedrock Add-on Samples"
+    },
+    {
+      "id": "github:repo:603008934",
+      "game_id": "minecraft-bedrock",
+      "kind": "mod",
+      "name": "Touhou Little Maid (Bedrock port)"
     }
   ],
   "observations": [
+    {
+      "id": "github:repo:1188983503:collection:98a4e6d2febe10e1c62c",
+      "entity_id": "github:repo:1188983503",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/shaiku/WorldAnimals/releases/tag/v2.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.20+\",\"category\":\"Mobs & wildlife\",\"completeness\":\"partial\",\"loaders\":[\"Bedrock Add-On\"],\"mod_version\":\"2.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-03-22T22:19:20Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"v2.0 Mass Migration, Bedrock 1.21.20+.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.20+",
+      "mod_version": "2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1188983503:collection:aa8d93ea5e392bf9a6bf",
+      "entity_id": "github:repo:1188983503",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/shaiku/WorldAnimals",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mobs & wildlife\",\"completeness\":\"partial\",\"github_stars\":1,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/shaiku/WorldAnimals\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-variety:world-animals-64506264\"],\"repository\":\"https://github.com/shaiku/WorldAnimals\",\"repository_updated_at\":\"2026-03-22T22:26:26Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Bedrock wildlife addon adds 70+ animals, custom items, armor and world generation according to source; unspecified license, no assets copied.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "github:repo:1225698304:collection:185aea9afb9e59ba2724",
       "entity_id": "github:repo:1225698304",
@@ -161,6 +199,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":1896,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Mojang/bedrock-samples\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Mojang/bedrock-samples\",\"repository_updated_at\":\"2026-12-10T11:18:13Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Official Bedrock resource and behavior reference examples, distinct from Java mods. Check sample version and the applicable asset terms.\"}",
       "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:603008934:collection:bd6cdc84e6a158161a00",
+      "entity_id": "github:repo:603008934",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ENIACJushi/TouHouLittleMaidBE/releases/tag/Beta_1.14.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.120+\",\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"loaders\":[\"Bedrock Add-On\"],\"mod_version\":\"Beta_1.14.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-09-06T13:23:40Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Beta 1.14.2 for Bedrock 1.21.120+ adds experimental YSM parsing and fixes item duplication/seated movement; complex model loading caveat.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.120+",
+      "mod_version": "Beta_1.14.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:603008934:collection:fcc217b0e071414e910a",
+      "entity_id": "github:repo:603008934",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ENIACJushi/TouHouLittleMaidBE",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"github_stars\":71,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ENIACJushi/TouHouLittleMaidBE\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/ENIACJushi/TouHouLittleMaidBE\",\"repository_updated_at\":\"2026-11-03T17:30:28Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Bedrock add-on port of Touhou Little Maid with companion models, switchable cushions, skin-pack registration and animated model pack conversion. Latest release adds experimental YSM source parsing and fixes item duplication/seated movement. Bedrock add-on, not Java. Code MIT, assets separately CC BY-NC-SA4.0 per source; no asset copying.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",

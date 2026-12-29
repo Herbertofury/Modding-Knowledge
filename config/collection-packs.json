@@ -118,7 +118,7 @@
       "games": [
         "minecraft-bedrock"
       ],
-      "sha256_lf": "280366cddd34c490d2675f1b438d7911249e8eb91835bb612b505b6b48763bea",
+      "sha256_lf": "8e67143736bccbd3a571741e3897614a57eed2e999587f8a3fd7d0d3cebb41b8",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,
@@ -156,7 +156,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "09bfb36a37e9655e42529221b2264af26c22f7c863bcf99f3352e0544ca6474e",
+      "sha256_lf": "88fe039c9d92c218c7c9481bb3f690f4f36ace7b3e3ddcaeb175341f96d85344",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -195,6 +195,16 @@
             "multimc.org"
           ],
           "policy_url": "https://multimc.org/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-curseforge-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.curseforge.com"
+          ],
+          "policy_url": "https://www.curseforge.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }

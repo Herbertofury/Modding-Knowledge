@@ -45,6 +45,7 @@
     "manual-facts-api-modrinth-com": "https://api.modrinth.com/",
     "manual-facts-modrinth-com": "https://modrinth.com/",
     "manual-facts-multimc-org": "https://multimc.org/",
+    "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
     "manual-facts-www-patreon-com": "https://www.patreon.com/",
     "manual-facts-aroundthesims3-com": "https://aroundthesims3.com/",
     "manual-facts-ellacharmed-wordpress-com": "https://ellacharmed.wordpress.com/",
@@ -56,7 +57,6 @@
     "manual-facts-www-nraas-net": "https://www.nraas.net/",
     "manual-facts-www-simlogical-com": "https://www.simlogical.com/",
     "manual-facts-www-thesimsresource-com": "https://www.thesimsresource.com/",
-    "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
     "manual-facts-www-twistedmexi-com": "https://www.twistedmexi.com/",
     "skyrim-animation-tools-reviewed-2026-08": "https://www.nexusmods.com/skyrimspecialedition",
     "skyrim-radar-reviewed-2026-12": "https://www.nexusmods.com/skyrimspecialedition",
@@ -670,6 +670,24 @@
       "name": "Create Rail Grinding"
     },
     {
+      "id": "github:repo:1159001836",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Zombie Apocalypse Addon"
+    },
+    {
+      "id": "github:repo:1184867457",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "MoreVariants (UltimateGamerMC)"
+    },
+    {
+      "id": "github:repo:1188983503",
+      "game_id": "minecraft-bedrock",
+      "kind": "mod",
+      "name": "World Animals - Remastered"
+    },
+    {
       "id": "github:repo:121666950",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -700,6 +718,12 @@
       "name": "Modstitch Toolkit"
     },
     {
+      "id": "github:repo:1243614229",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LittleMaidNeo"
+    },
+    {
       "id": "github:repo:1254423501",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -724,6 +748,12 @@
       "name": "Basalt Launcher"
     },
     {
+      "id": "github:repo:1276573290",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sparkle Morpher"
+    },
+    {
       "id": "github:repo:1279528928",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -740,6 +770,18 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "MCA Selector"
+    },
+    {
+      "id": "github:repo:1311871607",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Touhou Maid Eat Properly"
+    },
+    {
+      "id": "github:repo:1314132020",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "OpenYSM-Updated"
     },
     {
       "id": "github:repo:13850187",
@@ -838,6 +880,12 @@
       "name": "Architectury API"
     },
     {
+      "id": "github:repo:309363749",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LittleMaid ReBirth (Architectury)"
+    },
+    {
       "id": "github:repo:318566182",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -848,6 +896,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Prismarine Minecraft Data"
+    },
+    {
+      "id": "github:repo:344794714",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Feywild"
     },
     {
       "id": "github:repo:346465436",
@@ -892,6 +946,12 @@
       "name": "HMCL"
     },
     {
+      "id": "github:repo:440272875",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "BuddyCards Core"
+    },
+    {
       "id": "github:repo:444907542",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -914,6 +974,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Oculus"
+    },
+    {
+      "id": "github:repo:505224606",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "chappeau"
     },
     {
       "id": "github:repo:507282217",
@@ -956,6 +1022,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "je2be-core"
+    },
+    {
+      "id": "github:repo:603008934",
+      "game_id": "minecraft-bedrock",
+      "kind": "mod",
+      "name": "Touhou Little Maid (Bedrock port)"
     },
     {
       "id": "github:repo:609589694",
@@ -1006,6 +1078,12 @@
       "name": "Tiny Remapper"
     },
     {
+      "id": "github:repo:69455862",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Tribal Power"
+    },
+    {
       "id": "github:repo:720359410",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -1028,6 +1106,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Plain Craft Launcher Community Edition"
+    },
+    {
+      "id": "github:repo:788915285",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Essential Mod"
     },
     {
       "id": "github:repo:800184831",
@@ -1090,6 +1174,18 @@
       "name": "The Twilight Forest (upstream mod)"
     },
     {
+      "id": "github:repo:934384166",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sheep Variety"
+    },
+    {
+      "id": "github:repo:949583593",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Steam n Rails (GaryCraft fork)"
+    },
+    {
       "id": "github:repo:95660324",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -1106,6 +1202,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Voltaic"
+    },
+    {
+      "id": "github:repo:970363936",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create Hypertubes"
     },
     {
       "id": "github:repo:98499283",
@@ -42217,6 +42319,97 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:1159001836:collection:20f8a2e12fb26c65d5ed",
+      "entity_id": "github:repo:1159001836",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/apocolypseaddon",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Survival & progression\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Official project links; source explicitly limits permitted use, no rehosting or modification.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1159001836:collection:62ba327f4c31f0dcaae4",
+      "entity_id": "github:repo:1159001836",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Riqqqque/ZombieApocalypseAddon",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Survival & progression\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Riqqqque/ZombieApocalypseAddon\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/Riqqqque/ZombieApocalypseAddon\",\"repository_updated_at\":\"2026-12-23T23:53:38Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Server-side configurable zombie survival waves, hordes, blood moons, progression and optional siege behavior. Dedicated server only; singleplayer client includes a local server. Verified versions NeoForge 26.1.2 (3.1.0, Java 25, NeoForge 26.1.2.130), NeoForge 1.21.1 (2.14.0), NeoForge and Forge 1.20.1 (1.17.0). Public title/description/official links only. No source/assets/mirror or modified builds. All Rights Reserved; public visibility for transparency; no copying, modification, rehosting, distribution or modified builds without written permission. Official unmodified use singleplayer/private group only; larger/public/monetized servers require permission.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1159001836:collection:e8aca778a71d3a41a540",
+      "entity_id": "github:repo:1159001836",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Riqqqque/ZombieApocalypseAddon/releases/tag/v3.1.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Survival & progression\",\"completeness\":\"partial\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"3.1.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-12-23T23:54:39Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"v3.1.0 NeoForge26.1.2, Java25; official release. Prior 2.14.0 for NeoForge1.21.1 and 1.17.0 Forge/NeoForge1.20.1; license restricts distribution.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1184867457:collection:4c344fa661507642890f",
+      "entity_id": "github:repo:1184867457",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/UltimateGamerMC/MoreVariants/blob/master/gradle.properties",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mobs & variety\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Current source build properties declare version1.4.1, Minecraft26.3 and Fabric, not a verified distributed build.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1184867457:collection:75ab1d5aaef22572639b",
+      "entity_id": "github:repo:1184867457",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/UltimateGamerMC/MoreVariants",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mobs & variety\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/UltimateGamerMC/MoreVariants\",\"license_spdx\":\"CC0-1.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-variety:extra-mobs-c35101d4\"],\"repository\":\"https://github.com/UltimateGamerMC/MoreVariants\",\"repository_updated_at\":\"2026-10-29T18:29:36Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Persistent multiplayer-synced mob appearance variants, requires client and server mod; current source adds baby skins and server chicken fix. Current gradle source declares 26.3/Fabric0.19.5/mod1.4.1; README older 1.21.1. No GitHub release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1188983503:collection:98a4e6d2febe10e1c62c",
+      "entity_id": "github:repo:1188983503",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/shaiku/WorldAnimals/releases/tag/v2.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.20+\",\"category\":\"Mobs & wildlife\",\"completeness\":\"partial\",\"loaders\":[\"Bedrock Add-On\"],\"mod_version\":\"2.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-03-22T22:19:20Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"v2.0 Mass Migration, Bedrock 1.21.20+.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.20+",
+      "mod_version": "2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1188983503:collection:aa8d93ea5e392bf9a6bf",
+      "entity_id": "github:repo:1188983503",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/shaiku/WorldAnimals",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mobs & wildlife\",\"completeness\":\"partial\",\"github_stars\":1,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/shaiku/WorldAnimals\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-variety:world-animals-64506264\"],\"repository\":\"https://github.com/shaiku/WorldAnimals\",\"repository_updated_at\":\"2026-03-22T22:26:26Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Bedrock wildlife addon adds 70+ animals, custom items, armor and world generation according to source; unspecified license, no assets copied.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:121666950:collection:effc7849ac1ac87c6b7f",
       "entity_id": "github:repo:121666950",
       "source_id": "manual-facts-github-com",
@@ -42304,6 +42497,45 @@
       "observed_unix": 1798573546,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1243614229:collection:092dcfd719c84a92bd5f",
+      "entity_id": "github:repo:1243614229",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/nemonet1337/littlemaidneo/blob/v1.2.3/gradle.properties",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Exact tagged build configuration identifies Minecraft Java 26.3, NeoForge 26.3.0.64-beta; not runtime validation.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1243614229:collection:c9d883ba8ddef83221d2",
+      "entity_id": "github:repo:1243614229",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/nemonet1337/littlemaidneo",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"github_stars\":1,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/nemonet1337/littlemaidneo\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-girl:littlemaidneo-766475ab\"],\"repository\":\"https://github.com/nemonet1337/littlemaidneo\",\"repository_updated_at\":\"2026-12-29T04:47:55Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Work-in-progress NeoForge rewrite of LittleMaidMod; supports loading external voice and PNG texture resources from LMMLResources. Release v1.2.3 changes Gradle wrapper 9.9.3 to 9.9.4. WIP noncommercial source, no asset redistribution.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1243614229:collection:cdf50cb03d6de116dd67",
+      "entity_id": "github:repo:1243614229",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/nemonet1337/littlemaidneo/releases/tag/v1.2.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-12-29T04:47:55Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"v1.2.3 Gradle wrapper update; exact tag source specifies Java 26.3 and NeoForge 26.3.0.64-beta.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.3",
+      "mod_version": "1.2.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -42412,6 +42644,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:1276573290:collection:c3652d69a5ae2ff277d5",
+      "entity_id": "github:repo:1276573290",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/sdf123098/Sparkle-Morpher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Model runtime & compatibility\",\"completeness\":\"partial\",\"github_stars\":73,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/sdf123098/Sparkle-Morpher\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-girl:sparkle-s-morpher-8feff987\"],\"repository\":\"https://github.com/sdf123098/Sparkle-Morpher\",\"repository_updated_at\":\"2026-12-28T03:39:17Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Client appearance/model replacement and supported animations; local or accessible Cloud library, model rights and identities checked; does not alter server gameplay/hitboxes/permissions. Supports YSM, Blockbench, Figura, Bedrock geometry, glTF/GLB import formats (NOT a Bedrock-edition mod). Latest release 2.5.0 builds Fabric and Forge 1.20.1; Fabric/NeoForge 1.21.1, 26.1.2, 26.2, 26.3, 26.4 and 26.4.1. Public project metadata/official links only. Hold third-party or private cloud models, explicit material, textures, audio, restricted assets and binaries. MIT original code; third-party model/texture/audio assets not covered; separate third-party licenses and trademark exclusion. GitHub SPDX NOASSERTION due custom notices.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1276573290:collection:ff15b291c666abc4a4d8",
+      "entity_id": "github:repo:1276573290",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/sdf123098/Sparkle-Morpher/releases/tag/v2.5.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1;1.21.1;26.1.2;26.2;26.3;26.4;26.4.1\",\"category\":\"Model runtime & compatibility\",\"completeness\":\"partial\",\"loaders\":[\"Fabric\",\"Forge\",\"NeoForge\"],\"mod_version\":\"2.5.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-12-27T08:35:35Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"2.5.0 stable supports Java Fabric/Forge1.20.1, Fabric/NeoForge1.21.1 and 26.1.2–26.4.1 listed versions. Bedrock geometry import is not Bedrock edition runtime.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.20.1;1.21.1;26.1.2;26.2;26.3;26.4;26.4.1",
+      "mod_version": "2.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:1279528928:collection:70e139a110b33129425f",
       "entity_id": "github:repo:1279528928",
       "source_id": "manual-facts-github-com",
@@ -42484,6 +42742,58 @@
       "predicate": "collection_summary",
       "value": "{\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":5074,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Querz/mcaselector\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Querz/mcaselector\",\"repository_updated_at\":\"2026-12-27T15:06:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"External editor for choosing chunks/regions in Java world saves to export or remove. Publisher provides portable/download and Windows installer options; a world backup is required before destructive editing.\"}",
       "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1311871607:collection:3dee7d6053dd28e9833f",
+      "entity_id": "github:repo:1311871607",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/TouDingGuoLiCheng/touhou-maid-eat-properly",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Companions & gameplay\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Source identifies Minecraft1.20.1 Forge; no standalone release verified.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1311871607:collection:88e6463a5fca6ec05812",
+      "entity_id": "github:repo:1311871607",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/TouDingGuoLiCheng/touhou-maid-eat-properly",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Companions & gameplay\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/TouDingGuoLiCheng/touhou-maid-eat-properly\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/TouDingGuoLiCheng/touhou-maid-eat-properly\",\"repository_updated_at\":\"2026-11-19T02:47:54Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Touhou Little Maid addon for Java 1.20.1 Forge adds favorability cap, food requests and satiety; all rights reserved; no GitHub releases. Metadata only.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1314132020:collection:36a970bd701f55627a69",
+      "entity_id": "github:repo:1314132020",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/gege-tlph/OpenYSM-Updated/releases/tag/openysm-fabric-2.6.6.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Model runtime & compatibility\",\"completeness\":\"partial\",\"loaders\":[\"Fabric\"],\"mod_version\":\"openysm-fabric-2.6.6.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-07-30T18:16:06Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Maintained OpenYSM port. Release 2.6.6.1 fixes elevated seating for optional Touhou Little Maid models, requires Fabric Loader 0.17.0+, Java 21, both client and server; requires Touhou Little Maid Tsumugi 0.8.5+ if installed.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.11",
+      "mod_version": "openysm-fabric-2.6.6.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1314132020:collection:a7930efeea7baa232ef0",
+      "entity_id": "github:repo:1314132020",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/gege-tlph/OpenYSM-Updated",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Model runtime & compatibility\",\"completeness\":\"partial\",\"github_stars\":3,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/gege-tlph/OpenYSM-Updated\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-girl:openysm-updated-tsumugi-fork-630e4841\"],\"repository\":\"https://github.com/gege-tlph/OpenYSM-Updated\",\"repository_updated_at\":\"2026-09-01T02:01:04Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Maintained OpenYSM port. Release 2.6.6.1 fixes elevated seating for optional Touhou Little Maid models, requires Fabric Loader 0.17.0+, Java 21, both client and server; requires Touhou Little Maid Tsumugi 0.8.5+ if installed. No third-party models or assets copied; metadata only.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -42854,6 +43164,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:309363749:collection:00b30b53505b16f87618",
+      "entity_id": "github:repo:309363749",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SistrScarlet/LittleMaidReBirth-Architectury/releases/tag/v8.11.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"loaders\":[\"Fabric\",\"Forge\"],\"mod_version\":\"8.11.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-04-05T01:24:53Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Stable v8.11.1 Fabric/Forge1.20.1; separately reported beta for 1.21.1 is not stable.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.20.1",
+      "mod_version": "8.11.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:309363749:collection:4ca5a3bf078b08645576",
+      "entity_id": "github:repo:309363749",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SistrScarlet/LittleMaidReBirth-Architectury",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"github_stars\":71,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/SistrScarlet/LittleMaidReBirth-Architectury\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-girl:littlemaid-rebirth-a2711a63\"],\"repository\":\"https://github.com/SistrScarlet/LittleMaidReBirth-Architectury\",\"repository_updated_at\":\"2026-08-08T13:33:08Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Custom LittleMaid license; stable v8.11.1 Fabric/Forge1.20.1. Separate beta.6 July26 Fabric/NeoForge1.21.1; compatibility not independently tested.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:318566182:collection:c2766c2c5e070be22543",
       "entity_id": "github:repo:318566182",
       "source_id": "manual-facts-github-com",
@@ -42900,6 +43236,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":972,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PrismarineJS/minecraft-data\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PrismarineJS/minecraft-data\",\"repository_updated_at\":\"2026-12-19T20:38:29Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Language-independent Minecraft Java and Bedrock data used by clients, servers and libraries; versioned block/item/protocol references are not a game runtime or universal cross-edition adapter.\"}",
       "observed_unix": 1798577387,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:344794714:collection:b804d658c8089b1d61b0",
+      "entity_id": "github:repo:344794714",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/feywild",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Magic & adventure\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"5.6.4 Reboot Oct25 for NeoForge1.21.1; Forge1.20.1 and1.19.2 variants. No GitHub releases. Source/asset terms distinct.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:344794714:collection:ecae9fb83ea13d39c343",
+      "entity_id": "github:repo:344794714",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SaphieNyako/Feywild",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Magic & adventure\",\"completeness\":\"partial\",\"github_stars\":7,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/SaphieNyako/Feywild\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-girl:feywild-92a0df55\"],\"repository\":\"https://github.com/SaphieNyako/Feywild\",\"repository_updated_at\":\"2026-12-15T15:24:24Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Magic/mobs/quests mod; summon Fey with abilities and quests, client plus server. Current 5.6.4 Reboot release for NeoForge 1.21.1, Forge 1.20.1 and 1.19.2. Metadata only; no music, screenshots, models, other assets or binaries reused. MIT source license plus explicit separate Four Seasons theme soundtrack use notice restricted to Feywild mod/server/promotion; GitHub SPDX NOASSERTION due extra terms; CurseForge labels MIT. Do not infer reusable music/assets.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -43075,6 +43437,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:440272875:collection:2c0458e66354b6686eed",
+      "entity_id": "github:repo:440272875",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/wildcardgamez/Buddycards-Core",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Adventure & collectibles\",\"completeness\":\"partial\",\"github_stars\":9,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/wildcardgamez/Buddycards-Core\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/wildcardgamez/Buddycards-Core\",\"repository_updated_at\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Buddycards source, mod_id buddycards; current source work on Bulk Box. Build configuration declares JEI/Curios integrations. Source declares NeoForge21.1.234 Java21 MC1.21.1; all rights reserved, no actual GitHub release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:440272875:collection:7488ec497ff98bab13ba",
+      "entity_id": "github:repo:440272875",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/wildcardgamez/Buddycards-Core/blob/main/gradle.properties",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure & collectibles\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Source version1.21.1-5.2.2; NeoForge, Minecraft1.21.1. Not a published version.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:444907542:collection:497f9a2177f751ef63cd",
       "entity_id": "github:repo:444907542",
       "source_id": "manual-facts-github-com",
@@ -43159,6 +43547,32 @@
       "source_url": "https://github.com/Asek3/Oculus",
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"github_stars\":150,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Asek3/Oculus\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Asek3/Oculus\",\"repository_updated_at\":\"2025-05-25T14:00:55Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Legacy Forge-oriented Iris fork. Upstream default branch is 1.16.5 and README historically mentions Rubidium; do not treat that branch as current loader/runtime support. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:505224606:collection:653c29d381e4be4f2d3e",
+      "entity_id": "github:repo:505224606",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/OpenBagTwo/chappeau/releases/tag/v26.07.26",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5+ as source documents\",\"category\":\"Resource packs & cosmetics\",\"completeness\":\"partial\",\"mod_version\":\"26.07.26\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-07-26T13:49:46Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Adds Cuberalis item textures; README reports vanilla renamed-item resource packs require no mod/datapack/commands since 1.21.5.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.5+ as source documents",
+      "mod_version": "26.07.26",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:505224606:collection:8a86638a52828811b1d7",
+      "entity_id": "github:repo:505224606",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/OpenBagTwo/chappeau",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Resource packs & cosmetics\",\"completeness\":\"partial\",\"github_stars\":3,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/OpenBagTwo/chappeau\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/OpenBagTwo/chappeau\",\"repository_updated_at\":\"2026-12-23T04:21:03Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Standalone resource packs add custom renamed items without replacing defaults. README says no mod, datapack or commands required since 1.21.5. Latest release adds Cuberalis item textures. Vanilla resource pack; metadata only, not mod/loader dependent. No asset copying.\"}",
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -43329,6 +43743,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":65,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/kbinani/je2be-core\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/kbinani/je2be-core\",\"repository_updated_at\":\"2026-12-19T12:06:46Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Conversion core for Java, Bedrock, Xbox 360 and PS3 worlds; upstream links its web and desktop applications. Do not assume every block or entity translates. GitHub latest-release endpoint returned 404; distribution version remains unverified.\"}",
       "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:603008934:collection:bd6cdc84e6a158161a00",
+      "entity_id": "github:repo:603008934",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ENIACJushi/TouHouLittleMaidBE/releases/tag/Beta_1.14.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.120+\",\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"loaders\":[\"Bedrock Add-On\"],\"mod_version\":\"Beta_1.14.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-09-06T13:23:40Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Beta 1.14.2 for Bedrock 1.21.120+ adds experimental YSM parsing and fixes item duplication/seated movement; complex model loading caveat.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.120+",
+      "mod_version": "Beta_1.14.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:603008934:collection:fcc217b0e071414e910a",
+      "entity_id": "github:repo:603008934",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ENIACJushi/TouHouLittleMaidBE",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Companions & mobs\",\"completeness\":\"partial\",\"github_stars\":71,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ENIACJushi/TouHouLittleMaidBE\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/ENIACJushi/TouHouLittleMaidBE\",\"repository_updated_at\":\"2026-11-03T17:30:28Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Bedrock add-on port of Touhou Little Maid with companion models, switchable cushions, skin-pack registration and animated model pack conversion. Latest release adds experimental YSM source parsing and fixes item duplication/seated movement. Bedrock add-on, not Java. Code MIT, assets separately CC BY-NC-SA4.0 per source; no asset copying.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -43543,6 +43983,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:69455862:collection:bfd7b7fcc32818b1f579",
+      "entity_id": "github:repo:69455862",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/AhmiDarrow/Tribal-Power",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Adventure & progression\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/AhmiDarrow/Tribal-Power\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/AhmiDarrow/Tribal-Power\",\"repository_updated_at\":\"2026-11-29T06:45:26Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Shamanic technomancy progression with rhythmic Pulse energy, elemental workshops, equipment, rituals, a new dimension, villages and quests. Latest release fixes protection-aware equipment, server-scored rhythms and world upgrade handling. Developer advises full world backups and client/server updates; no runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:69455862:collection:e42b6efb18698e88c71b",
+      "entity_id": "github:repo:69455862",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/AhmiDarrow/Tribal-Power/releases/tag/v6.2.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure & progression\",\"completeness\":\"partial\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"6.2.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-11-29T06:44:56Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Shamanic technomancy progression with rhythmic Pulse energy, elemental workshops, equipment, rituals, a new dimension, villages and quests. Latest release fixes protection-aware equipment, server-scored rhythms and world upgrade handling. Backup worlds before upgrading.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "6.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:720359410:collection:c776a2c5c4023c8cbddc",
       "entity_id": "github:repo:720359410",
       "source_id": "manual-facts-github-com",
@@ -43628,6 +44094,19 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":5361,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PCL-Community/PCL-CE\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PCL-Community/PCL-CE\",\"repository_updated_at\":\"2026-12-29T17:41:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Community-maintained C# launcher with instance and mod management. Source language and device compatibility matter; test exact feature coverage and account path.\"}",
       "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:788915285:collection:54925448f5aa6aea1016",
+      "entity_id": "github:repo:788915285",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/SparkUniverse/Essential-Mod",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Social & quality of life\",\"completeness\":\"partial\",\"github_stars\":337,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/SparkUniverse/Essential-Mod\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/SparkUniverse/Essential-Mod\",\"repository_updated_at\":\"2026-12-08T10:29:40Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Java quality-of-life mod, source-available restrictive custom license. Fabric/Forge/NeoForge container variants; no GitHub release. No exact game build verified.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -43816,6 +44295,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:934384166:collection:a4ffcc552b4bf9ec4ee7",
+      "entity_id": "github:repo:934384166",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Fuzss/sheep-variety",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mobs & variety\",\"completeness\":\"partial\",\"github_stars\":1,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Fuzss/sheep-variety\",\"license_spdx\":\"MPL-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[\"historical:enderloom:mob-variety:sheep-variety-925842f9\"],\"repository\":\"https://github.com/Fuzss/sheep-variety\",\"repository_updated_at\":\"2026-12-21T01:13:12Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Adds climate-specific sheep appearances. Latest release updates to Minecraft 26.4.1 and regenerates configuration-screen translations; repository lists 26.4.x as primary for Fabric and NeoForge. Separate LICENSE-ASSETS.md; metadata only, no asset redistribution.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:934384166:collection:be794a82fb87bbce5d79",
+      "entity_id": "github:repo:934384166",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Fuzss/sheep-variety/releases/tag/v26.4.1-mc26.4.x",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Mobs & variety\",\"completeness\":\"partial\",\"loaders\":[\"Fabric\",\"NeoForge\"],\"mod_version\":\"26.4.1-mc26.4.x\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"Source-verified tagged release; other distributors may differ\",\"release_date\":\"2026-12-21T01:12:46Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Adds climate-specific sheep appearances. Latest release updates to Minecraft 26.4.1 and regenerates configuration-screen translations; repository lists 26.4.x as primary for Fabric and NeoForge.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4.1-mc26.4.x",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:949583593:collection:319e9a158c366dd2db98",
+      "entity_id": "github:repo:949583593",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/GaryCraft/steam-n-rails",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Create addons\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/GaryCraft/steam-n-rails\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/GaryCraft/steam-n-rails\",\"repository_updated_at\":\"2026-02-18T20:02:43Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Fork of Layers-of-Railways/Railway, extending Create railways with custom tracks, signals and conductors. Default 1.20/dev branch contains Fabric and Forge source modules, but no released build or exact version was verified. Do not present this as the official upstream despite copied description. Metadata only; not a confirmed release; upstream/fork relationship must be retained.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:95660324:collection:5b9ddaf7ad77a9ef6d94",
       "entity_id": "github:repo:95660324",
       "source_id": "manual-facts-github-com",
@@ -43861,6 +44379,32 @@
       "source_url": "https://github.com/aurilisdev/Voltaic",
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Mod development & dependencies\",\"completeness\":\"partial\",\"github_stars\":2,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/aurilisdev/Voltaic\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/aurilisdev/Voltaic\",\"repository_updated_at\":\"2026-12-26T01:05:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Public source API supporting the Ampz mod family, including Electrodynamics and Nuclear Science. Default branch is 1.21.1; no exact standalone version or compatibility verified. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:970363936:collection:d4f5769ede85341327f0",
+      "entity_id": "github:repo:970363936",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/hypertubes",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Create addons\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Official distributor 0.6.1 Nov19, Forge1.20.1 / NeoForge1.21.1; no GitHub release. Separate Fabric fork is not this repo.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:970363936:collection:f3a894345d4dfbdb219b",
+      "entity_id": "github:repo:970363936",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PedroRok/CreateHypertubes",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Create addons\",\"completeness\":\"partial\",\"github_stars\":22,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PedroRok/CreateHypertubes\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/PedroRok/CreateHypertubes\",\"repository_updated_at\":\"2026-11-19T04:33:47Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no raw assets, private material or independent game testing.\",\"summary\":\"Create add-on for Satisfactory-inspired tube transportation of players/entities. Client and server. Native Forge 1.20.1 and NeoForge 1.21.1; linked Fabric project is separate community fork, not this repository. Public metadata only; do not import raw assets or binaries. Apache-2.0 (GitHub and CurseForge); source metadata only; no asset rights inferred\"}",
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -131484,6 +132028,7 @@
     "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-multimc-org": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-aroundthesims3-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-ellacharmed-wordpress-com": "manual-reviewed-public-facts-2026-12-29",
@@ -131495,7 +132040,6 @@
     "manual-facts-www-nraas-net": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-simlogical-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-thesimsresource-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-twistedmexi-com": "manual-reviewed-public-facts-2026-12-29",
     "skyrim-animation-tools-reviewed-2026-08": "skyrim-collection-manual-fact-projection-2026-12-29",
     "skyrim-radar-reviewed-2026-12": "skyrim-collection-manual-fact-projection-2026-12-29",
