@@ -39214,16 +39214,34 @@
       "name": "SKSE-Bridge"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200921",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Multithreaded Physics NG"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:202109",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "SkyGolf"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204453",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "MO2 Conflict Resolution - Mutagen Conflict Check"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204915",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Crash Bundle"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204991",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Persistent FPS Drop Fix"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204993",
@@ -126588,6 +126606,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:107e96bbd02229b5e279",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nEdDM3lP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:26.806370Z\",\"release_id\":\"nEdDM3lP\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:11ca8cbbf4fdd0adf450",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126614,6 +126645,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:14fa65d28ad29dca1b11",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HLq0upBH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:31.254229Z\",\"release_id\":\"HLq0upBH\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.2",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:15f088b753d0657656ba",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ybcuocep",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:22.808427Z\",\"release_id\":\"ybcuocep\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:1dfbd0bcee9c809756c5",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/vsNqPvxY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:05.978212Z\",\"release_id\":\"vsNqPvxY\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:268efc952fdf48ff636c",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/r5iJpcNd",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:02.646088Z\",\"release_id\":\"r5iJpcNd\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:2b109e8ee21dd7fcd3ac",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126627,6 +126710,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:2fdaa82fed794d7a4497",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XjURyTv3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.4\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:10.094993Z\",\"release_id\":\"XjURyTv3\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.4",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:36f9e566cf022d4624dc",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/x0NhIwiI",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.2, 1.21.3, 1.21.4\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:08.784679Z\",\"release_id\":\"x0NhIwiI\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:3700f58eeeae97551358",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tD9nulqr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:36.322098Z\",\"release_id\":\"tD9nulqr\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:3d026e706a1be2181b7a",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OPkbeOoU",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:33.634716Z\",\"release_id\":\"OPkbeOoU\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.3",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:42bbb58e032d72f04f4c",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126636,6 +126771,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "1.21.11",
       "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:4ad671ab3b8fb1d9d133",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ltxyHWgH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:28.365115Z\",\"release_id\":\"ltxyHWgH\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:4c4ea95fc13f2c8c8f0b",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Zlr3v8zj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.9, 1.21.10\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:21.470778Z\",\"release_id\":\"Zlr3v8zj\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.9, 1.21.10",
+      "mod_version": "1.8.10",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -126679,6 +126840,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:73dfc127292b37ef5088",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JNRULNOQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:29.622558Z\",\"release_id\":\"JNRULNOQ\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.2",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:7654a8c3e51a4f65a059",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126692,6 +126866,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:7e9aac1717138e803364",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/aSAk4Nks",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:24.894153Z\",\"release_id\":\"aSAk4Nks\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:874d090265b8725b0119",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126701,6 +126888,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.3",
       "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:94bbc950c10518f7370e",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qezZd2ah",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7, 1.21.8\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:17.728097Z\",\"release_id\":\"qezZd2ah\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:9878a15853920dd3589c",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CxoR9dPq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:16.240850Z\",\"release_id\":\"CxoR9dPq\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.10",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -126744,6 +126957,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:ac6a5a53cf975236590b",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/R4lzzDDG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:37.941989Z\",\"release_id\":\"R4lzzDDG\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:ae6c785f8cf3837cb3a4",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126757,6 +126983,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:b10c948e7ad029d17b0d",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6EMnrc7X",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:35.171200Z\",\"release_id\":\"6EMnrc7X\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.3",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:b3ccb1a6a6456cae8a05",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/66nJzauq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.2, 1.21.3, 1.21.4\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:11.820720Z\",\"release_id\":\"66nJzauq\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:be7306a35a771069b195",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126766,6 +127018,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4, 26.4.1",
       "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:c3b9fc5cc8f1f9bf33f6",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/yjT7zhlS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:13.393098Z\",\"release_id\":\"yjT7zhlS\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.10",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -126822,6 +127087,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:d3ccd86ad8c1155b1be6",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/WKaBAtFy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:00.737625Z\",\"release_id\":\"WKaBAtFy\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:d5d8dbd8c7d577a2969e",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/phJemNbB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:07.588482Z\",\"release_id\":\"phJemNbB\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:dbe4aef525f783310882",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126835,6 +127126,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:RLzHAoZe:collection:e7a6faffd1c37adbe654",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/12TWAZ6T",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7, 1.21.8\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:19.981642Z\",\"release_id\":\"12TWAZ6T\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:ee3124a6904cba409696",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pB0piYok",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"forge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:04.160374Z\",\"release_id\":\"pB0piYok\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.8.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:RLzHAoZe:collection:f2edb32655cd8bc5fa8f",
       "entity_id": "modrinth:project:RLzHAoZe",
       "source_id": "manual-facts-api-modrinth-com",
@@ -126844,6 +127161,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.2",
       "mod_version": "1.8.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RLzHAoZe:collection:fb7056036cb363969ef6",
+      "entity_id": "modrinth:project:RLzHAoZe",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IB48GkCr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Resource pack management & UI\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8.10\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-29T21:22:14.345563Z\",\"release_id\":\"IB48GkCr\",\"source_scope\":\"Official version factual evidence; no independent game test.\",\"summary\":\"Resourcify 1.8.10 corrects Elementa text placement for bold text at GUI scale 5 or above, italic text and characters with ascenders. Follow-up to 1.8.9; no independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.8.10",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -129006,6 +129336,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200921:collection:a4561f0ecad01d73a0b1",
+      "entity_id": "nexus:skyrimspecialedition:mod:200921",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/200921",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Physics & performance\",\"completeness\":\"partial\",\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public distributor factual evidence; no account data or independent game test.\",\"summary\":\"Version 1.2.3 observed on distributor page; exact changes and compatibility not isolated. No independent performance measurement.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:202109:20261229:skyrim-radar-reviewed-2026-12",
       "entity_id": "nexus:skyrimspecialedition:mod:202109",
       "source_id": "skyrim-radar-reviewed-2026-12",
@@ -129019,6 +129362,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204453:collection:aa77bce9b97c4d6c712c",
+      "entity_id": "nexus:skyrimspecialedition:mod:204453",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204453",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod managers & tools\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public distributor factual evidence; no account data or independent game test.\",\"summary\":\"Current distributor page version is 1.0.0. MO2 right-click conflict check uses Mutagen and offers patch creation with backups; limits include plugins using separate string files. This observation is not an upgrade claim or independent runtime test.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204915:20261229:skyrim-radar-reviewed-2026-12",
       "entity_id": "nexus:skyrimspecialedition:mod:204915",
       "source_id": "skyrim-radar-reviewed-2026-12",
@@ -129030,6 +129386,32 @@
       "mod_version": "2.13.0",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204991:collection:699c02f3e8d2a39f7561",
+      "entity_id": "nexus:skyrimspecialedition:mod:204991",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204991",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & graphics\",\"completeness\":\"partial\",\"mod_version\":\"0.3.2\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public distributor factual evidence; no account data or independent game test.\",\"summary\":\"Author page reports fix targeting low GPU utilization in DX12 presentation with DX11 rendering; 0.3.2 observed, author testing on 1.5.97 with RTX 5080. Exact patch details and other actual runtime builds unverified.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:36ff6a02d805275a3d6a",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"mod_version\":\"0.3.2\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public distributor factual evidence; no account data or independent game test.\",\"summary\":\"Public beta version 0.3.2 observed on author page; exact patch notes were not isolated. Page reports distant swaps with BOS 3.5+ evaluated with specified modlists; no independent performance proof.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204993:collection:89766e6095441d5e1a9e",
