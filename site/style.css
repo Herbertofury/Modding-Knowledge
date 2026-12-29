@@ -132,3 +132,151 @@ body.light[data-game]{--accent:var(--accent-light,#006a5b)}
 .wave-drop{animation:drop-link .43s cubic-bezier(.2,.85,.2,1.1) both;animation-delay:calc(var(--i) * 32ms)}
 @keyframes drop-link{0%{transform:translateY(-12px) scale(.75);opacity:.05}55%{transform:translateY(2px) scale(1.03);opacity:1}100%{transform:translateY(0) scale(1);opacity:1}}
 @media(max-width:720px){.discovery-meta{grid-template-columns:1fr;gap:2px}.discovery-meta button{grid-row:3;grid-column:1}.discovery-meta small{grid-row:2;grid-column:1}.discovery-strip{padding:3px}}
+
+/* World editions: rich game-native palettes, all panels themed, not just text. */
+:root{--bg:#111012;--surface:#1a191d;--panel:#211f24;--border:#3d3940;--ink:#f4f0e9;--muted:#b7b0ba;--accent:#e5bb87;--accent2:#cab4dc;--accent-deep:#5d413b;--row-even:#1d1c20;--row-hover:#2a262a;--head:#252228;--paper:#111012;--display:"Arial Narrow","Impact","Segoe UI",sans-serif;--font:Segoe UI,system-ui,sans-serif}
+[data-game="minecraft-java"]{--bg:#141a13;--surface:#20261b;--panel:#292e20;--border:#444f35;--ink:#f2eed8;--muted:#c0c5a9;--accent:#a7db73;--accent2:#d4ac77;--accent-deep:#426627;--row-even:#242b1f;--row-hover:#34442a;--head:#303a25;--paper:#181d14;--accent-light:#355b1e;--display:"Arial Black","Segoe UI",sans-serif}
+[data-game="skyrim-se"]{--bg:#12191d;--surface:#1a242b;--panel:#222f37;--border:#3e5059;--ink:#eaf3f3;--muted:#b1c3c7;--accent:#a7dce8;--accent2:#d0c7ae;--accent-deep:#315c69;--row-even:#202b32;--row-hover:#2d3e49;--head:#263740;--paper:#182127;--accent-light:#285c70;--display:Georgia,"Times New Roman",serif}
+[data-game="sims4"]{--bg:#101b18;--surface:#182922;--panel:#20352b;--border:#3d5e4b;--ink:#f0fff3;--muted:#bbd2c6;--accent:#a8ee61;--accent2:#73d9c9;--accent-deep:#3a682e;--row-even:#1d3027;--row-hover:#304a33;--head:#293e31;--paper:#14231d;--accent-light:#326b16;--display:"Segoe UI",sans-serif}
+[data-game="sims3"]{--bg:#111e2c;--surface:#1a2c3d;--panel:#253e53;--border:#446078;--ink:#f0f9ff;--muted:#c3d7e5;--accent:#7ddcea;--accent2:#9ce16a;--accent-deep:#2d647b;--row-even:#203447;--row-hover:#354c60;--head:#2a4257;--paper:#172739;--accent-light:#145f82;--display:"Segoe UI",sans-serif}
+[data-game="cyberpunk2077"]{--bg:#111111;--surface:#1b1c1c;--panel:#222425;--border:#454743;--ink:#f7f3dc;--muted:#c0c4b9;--accent:#f7e64d;--accent2:#54ddd9;--accent-deep:#665c17;--row-even:#20211f;--row-hover:#353421;--head:#2b2c25;--paper:#171818;--accent-light:#695500;--display:Impact,"Arial Narrow","Segoe UI",sans-serif}
+[data-game="fallout4"]{--bg:#171b16;--surface:#232921;--panel:#2b3528;--border:#4b5e42;--ink:#e8f2d9;--muted:#bbc8a7;--accent:#b3e283;--accent2:#d8b16b;--accent-deep:#426435;--row-even:#283125;--row-hover:#3c4c34;--head:#313e2b;--paper:#1c231b;--accent-light:#365b27;--display:"Courier New",monospace}
+[data-game="oblivion"]{--bg:#1b1714;--surface:#29211b;--panel:#33281e;--border:#5a4732;--ink:#f8edd5;--muted:#d0c1ac;--accent:#ecc47e;--accent2:#a95845;--accent-deep:#775333;--row-even:#30261e;--row-hover:#423224;--head:#3a2d22;--paper:#231b16;--accent-light:#80541a;--display:Georgia,"Times New Roman",serif}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);font-size:14px;line-height:1.43}
+body>header{max-width:none;padding:8px clamp(16px,2.25vw,38px);border-bottom:1px solid var(--border);background:var(--paper);gap:12px;min-height:51px}
+header .logo{background:var(--accent);color:var(--bg);width:32px;height:32px;border-radius:7px;font-weight:900;box-shadow:inset 0 -3px 0 #0002}
+header .brand{font-size:12px;letter-spacing:.025em;font-weight:750}
+header small{font-family:var(--font);font-size:10px;letter-spacing:.01em;text-transform:none;color:var(--muted)}
+header .push{font-size:12px;color:var(--muted)}
+button,input,select{background:var(--panel);border-color:var(--border);border-radius:6px}
+button:hover{border-color:var(--accent);color:var(--accent)}
+main{max-width:1840px;padding:12px clamp(16px,2.25vw,38px) 14px}
+.hero.collection-hero{margin:0;padding:12px 16px;min-height:128px;background:linear-gradient(110deg,var(--surface),var(--paper));border:1px solid var(--border);border-top:2px solid var(--accent);border-radius:10px;gap:12px;overflow:hidden}
+.collection-hero::before{width:65%;background:repeating-linear-gradient(110deg,transparent 0 16px,color-mix(in srgb,var(--accent) 7%,transparent) 16px 17px,transparent 17px 27px);opacity:.55}
+.collection-hero>.world-mark{position:absolute;right:325px;top:-33px;width:200px;height:200px;color:var(--accent);opacity:.19;pointer-events:none;z-index:-1;transform:rotate(-8deg)}
+.hero-copy{flex:1 1 420px}.eyebrow{font-family:var(--font);font-size:11px;text-transform:none;letter-spacing:.03em;color:var(--muted)}
+h1{font-family:var(--display);line-height:.98;font-size:clamp(32px,3.4vw,50px);font-weight:800;letter-spacing:-.045em;text-transform:none;color:var(--ink);margin:6px 0 5px}
+[data-game="minecraft-java"] h1{letter-spacing:-.055em;text-transform:uppercase}
+[data-game="cyberpunk2077"] h1{font-style:italic;text-transform:uppercase;color:var(--accent);letter-spacing:.012em}
+[data-game="skyrim-se"] h1,[data-game="oblivion"] h1{font-weight:500;letter-spacing:-.045em}
+[data-game="fallout4"] h1{letter-spacing:-.08em;color:var(--accent);text-transform:uppercase}
+.hero-copy p{font-size:12px;max-width:75ch;margin:5px 0;color:var(--muted)}
+.buttons{font:12px var(--font);gap:8px}.buttons a{padding:2px 0;text-decoration:none}.buttons a:hover{text-decoration:underline}
+.stats{border:none;background:transparent;border-radius:0;gap:14px;align-content:center}
+.stat{border:0!important;border-left:1px solid var(--border)!important;background:none;padding:6px 13px 5px 14px;min-width:87px}
+.stat b{font:700 27px/1 var(--font);font-variant-numeric:tabular-nums;letter-spacing:-.06em;color:var(--ink)}
+.stat small{font:11px var(--font);color:var(--muted);margin-top:3px;display:block}
+.stat:first-child b{color:var(--accent)}
+/* The actual data drips into a shallow pool, then name chips become clickable. */
+.discovery-strip{margin:9px 0 4px;padding:6px 9px;background:var(--paper);border:1px solid var(--border);border-radius:9px;gap:10px;min-height:66px}
+.discovery-meta{display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-family:var(--font);min-width:150px}
+.discovery-meta span{font-size:12px;font-weight:750;color:var(--ink)}
+.discovery-meta small{font-size:10px;line-height:1.1;color:var(--muted)}
+.discovery-meta button{font:600 11px var(--font);color:var(--bg);background:var(--accent);border:none;padding:5px 9px;border-radius:4px;min-height:26px}
+.discovery-meta button:disabled{background:var(--panel);color:var(--muted)}
+.discovery-wave{min-height:50px;align-items:flex-end;gap:7px;padding:12px 4px 12px;isolation:isolate;background:linear-gradient(0deg,color-mix(in srgb,var(--accent) 15%,transparent),transparent 65%);border-bottom:1px solid color-mix(in srgb,var(--accent) 50%,var(--border));border-radius:0 0 6px 6px;position:relative}
+.discovery-wave::after{content:"";position:absolute;bottom:4px;left:0;width:100%;height:5px;border-top:1px solid var(--accent);opacity:.27;pointer-events:none;border-radius:50%;z-index:-1}
+.wave-record{position:relative;flex:0 0 auto;border:1px solid color-mix(in srgb,var(--accent) 42%,var(--border));background:color-mix(in srgb,var(--accent) 9%,var(--surface));padding:6px 9px;color:var(--ink);font:600 11px/1.2 var(--font);border-radius:5px 12px 5px 5px;box-shadow:0 3px 6px #0002;max-width:250px}
+.wave-record .wave-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.wave-record .droplet{display:block;width:8px;height:8px;flex:0 0 8px;background:var(--accent);border-radius:0 60% 60% 60%;transform:rotate(45deg);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 60%,transparent)}
+.wave-drop{animation:pool-appear .72s cubic-bezier(.2,.9,.2,1) both;animation-delay:calc(var(--i) * 48ms)}
+.wave-drop .droplet{animation:pool-drop .72s both;animation-delay:calc(var(--i)*48ms)}
+.wave-drop::after{position:absolute;content:"";inset:auto 10% -8px;height:6px;border:1px solid var(--accent);border-radius:50%;animation:ripple .75s ease-out both;animation-delay:calc(var(--i)*48ms);pointer-events:none}
+@keyframes pool-drop{0%{transform:translateY(-22px) rotate(45deg) scale(.55);opacity:.4}40%{transform:translateY(3px) rotate(45deg) scale(1.6,.6)}70%{transform:translateY(-2px) rotate(45deg) scale(.85)}100%{transform:rotate(45deg);opacity:1}}
+@keyframes pool-appear{0%{opacity:0;transform:translateY(8px) scaleX(.3)}38%{opacity:.55;transform:translateY(4px) scaleX(.5)}72%{opacity:1;transform:translateY(-3px) scaleX(1.03)}100%{opacity:1;transform:translateY(0) scaleX(1)}}
+@keyframes ripple{0%,35%{transform:scale(.2);opacity:0}45%{opacity:.8}100%{transform:scale(1.45,1.25);opacity:0}}
+.compact-notice{background:transparent;border:0;border-left:2px solid var(--accent-deep);padding:3px 8px;line-height:1.3;margin:5px 0;color:var(--muted);font-size:11px;border-radius:0}
+.explorer-head{margin:7px 0 3px;align-items:center}.explorer-head h2{font-size:17px;letter-spacing:-.02em}.explorer-head p{font-size:11px;margin:0}
+.view-actions{border-color:var(--border);border-radius:6px;background:var(--surface)}.view-actions button{font:600 12px var(--font);padding:6px 10px}.view-actions button[aria-pressed=true]{color:var(--bg);background:var(--accent)}
+.facet-bar{margin:5px 0;gap:8px}.facet-caption{flex:0 0 122px;font:12px var(--font)}.facet-caption small{display:none}.facet-caption span{font-weight:650}
+.facet{font:11px var(--font);padding:5px 9px 8px;border-color:var(--border);border-radius:5px;gap:8px}.facet[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 17%,var(--surface))}
+.facet i{background:var(--accent);opacity:.77;height:2px}
+.controls{background:var(--paper);border:1px solid var(--border);border-radius:9px;padding:8px;gap:7px;margin:6px 0;grid-template-columns:minmax(210px,1.75fr) repeat(5,minmax(95px,1fr)) minmax(65px,auto) auto}
+.controls label{font:11px var(--font);color:var(--muted);gap:3px}.controls select,.controls input{font-family:var(--font);border-radius:5px;padding:7px 8px;color:var(--ink);background:var(--surface)}
+.controls .search input{padding-right:8px}.search .keyhint{display:none}
+.controls #reset{font:600 11px var(--font);padding:7px 10px}
+.resultsbar{margin:5px 0}.count{font:600 12px var(--font);font-variant-numeric:tabular-nums;color:var(--muted)}
+.filter-chip{font-family:var(--font);color:var(--accent);border-color:var(--border)}
+.tablewrap,.cards-view{max-height:calc(100vh - 375px);min-height:260px;border-radius:8px}
+.tablewrap{border:1px solid var(--border);background:var(--surface)}
+table{table-layout:fixed;min-width:1110px;background:var(--surface)}
+col.col-name{width:22%}col.col-kind{width:14%}col.col-version{width:15%}col.col-summary{width:27%}col.col-popularity{width:7%}col.col-activity{width:7%}col.col-evidence{width:8%}
+td:nth-child(1){min-width:0}th{font:650 11px var(--font);letter-spacing:.01em;text-transform:none;background:var(--head);color:var(--ink)}
+td,th{padding:7px 11px;border-color:var(--border);vertical-align:top}td{font:13px/1.43 var(--font);color:var(--ink)}
+tr:nth-child(even){background:var(--row-even)}tbody tr:hover{background:var(--row-hover)}
+td:nth-child(3),td:nth-child(5),td:nth-child(6),td:nth-child(7){font-variant-numeric:tabular-nums}
+td:nth-child(4){color:var(--muted)}td:nth-child(5),td:nth-child(6){word-break:normal;overflow-wrap:normal}
+.titlebutton{font:650 14px/1.35 var(--font);color:var(--accent)}.titlebutton:hover{text-decoration:underline;text-underline-offset:3px}
+.status{font:11px/1.35 var(--font);color:var(--muted);overflow-wrap:anywhere}.tag{font:650 10px var(--font);letter-spacing:.025em;color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--panel));border-radius:4px;padding:3px 6px}
+.fav,.compare-btn{background:var(--surface);border-color:var(--border);border-radius:4px;padding:2px 6px;color:var(--muted)}.compare-btn:hover,.fav:hover{color:var(--accent)}
+.cards-view{gap:9px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.record-card,.compare-record{background:var(--surface);border:1px solid var(--border);border-top:2px solid color-mix(in srgb,var(--accent) 75%,var(--border));border-radius:8px;padding:12px;box-shadow:0 2px 8px #0001}
+.record-card h3,.card-title{font-size:18px;letter-spacing:-.03em}.record-card p{color:var(--muted);font-size:13px}
+.record-metrics div{background:var(--panel);border-radius:4px}
+.record-top{background:transparent;min-height:0}.record-foot{border-color:var(--border);font-family:var(--font)}
+.details{background:var(--surface);border-color:var(--border);color:var(--ink);border-top:3px solid var(--accent);border-radius:12px;box-shadow:0 25px 100px #0006}
+.dialoghead{background:var(--head);border-bottom:1px solid var(--border);color:var(--ink)}
+.evidence{background:var(--paper);border-color:var(--border);border-radius:7px}.evidence pre,.evidence summary{color:var(--ink)}
+.notice,.compare-tray,.signal-field{background:var(--paper);border-color:var(--border);color:var(--muted)}
+.signal-field{border-radius:8px}.compact td,.compact th{padding:5px 8px;font-size:12px}.compact .titlebutton{font-size:13px}
+footer{padding:12px;font:11px var(--font);color:var(--muted)}
+/* Unified home: deliberately cinematic color fields and unique world emblems. */
+.library-home{max-width:1560px}.home-hero{padding:18px 0 14px;border-color:var(--border)}.home-hero h1{font-size:clamp(38px,4.2vw,60px);font-family:var(--display);letter-spacing:-.055em}.home-hero h1 span{color:var(--accent)}.home-hero p{font-size:14px;margin:5px 0 9px;max-width:72ch}
+.library-heading{display:flex;align-items:baseline;gap:12px;justify-content:space-between;margin:16px 0 8px}.library-heading h2{margin:0;font:750 22px var(--font);letter-spacing:-.04em}.library-heading>span{font-size:12px;color:var(--muted)}
+.gamegrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.gamecard{min-height:156px;border:1px solid var(--border);border-top:2px solid var(--accent);border-radius:9px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,var(--surface) 0,var(--panel) 100%);padding:14px;gap:6px;color:var(--ink);transition:border-color .15s,transform .15s}
+.gamecard:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.gamecard .world-mark{position:absolute;right:-10px;top:3px;width:114px;height:114px;color:var(--accent);opacity:.27;transform:rotate(-9deg);z-index:-1;transition:opacity .15s,transform .2s}
+.gamecard:hover .world-mark{transform:rotate(0deg) scale(1.11);opacity:.55}
+.gamecard .game-kicker{font:11px var(--font);color:var(--muted)}
+.gamecard h2{font:750 25px/1.1 var(--display);letter-spacing:-.04em;color:var(--ink);margin:0;padding-right:40px}
+.gamecard[data-game="skyrim-se"] h2,.gamecard[data-game="oblivion"] h2{font-weight:500}
+.gamecard[data-game="cyberpunk2077"] h2{font-style:italic;color:var(--accent);letter-spacing:.015em;text-transform:uppercase}
+.gamecard[data-game="fallout4"] h2{color:var(--accent);text-transform:uppercase}
+.game-numbers{display:flex;flex-wrap:wrap;gap:10px;font:11px var(--font);color:var(--muted);margin:3px 0 8px}
+.game-numbers b{color:var(--accent);font:750 17px var(--font);font-variant-numeric:tabular-nums}
+.game-go{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;border-top:1px solid var(--border);font-size:11px;color:var(--muted)}
+.game-go strong{color:var(--accent);font-size:12px}
+.library-home .notice{padding:9px 12px;background:var(--surface);border-radius:7px;font-size:12px}
+body.light{--bg:#f6f2e9;--surface:#fffdf6;--panel:#eee8dc;--border:#d0c9bc;--ink:#252a25;--muted:#535f54;--accent:var(--accent-light,#66503a);--accent2:#786d56;--row-even:#f6f3eb;--row-hover:#eae6d9;--head:#ebe7dc;--paper:#f7f3ea;--accent-deep:#d6cab4;background:var(--bg);color:var(--ink)}
+body.light[data-game="skyrim-se"]{--bg:#e8f0f4;--surface:#f5fafc;--panel:#dbe9ee;--border:#b4c6cd;--ink:#20333b;--muted:#445963;--row-even:#edf5f8;--row-hover:#d9e9ef;--head:#dbe9ef;--paper:#e7f1f5}
+body.light[data-game="sims4"]{--bg:#eef8eb;--surface:#fafdF7;--panel:#e1efdb;--border:#bbd0b3;--ink:#1d3523;--muted:#435e46;--row-even:#edf6e9;--row-hover:#deefd7;--head:#e1eddb;--paper:#f0f8ec}
+body.light[data-game="sims3"]{--bg:#e9f4fa;--surface:#f7fbff;--panel:#dcecf5;--border:#b6cfdf;--ink:#203b4c;--muted:#426377;--row-even:#edf7fb;--row-hover:#dceef6;--head:#dcecf5;--paper:#f1f8fc}
+body.light[data-game="cyberpunk2077"]{--bg:#f4f1d5;--surface:#fffee9;--panel:#e9e4bc;--border:#c6bd8a;--ink:#292919;--muted:#605f48;--row-even:#f7f4da;--row-hover:#eae6b6;--head:#eee7c0;--paper:#f8f5d9}
+body.light[data-game="fallout4"]{--bg:#eff4e4;--surface:#f9fbed;--panel:#e2e9d5;--border:#b9c5ac;--ink:#293829;--muted:#4e6049;--row-even:#eff4e5;--row-hover:#dfead1;--head:#e0e9d0;--paper:#eff5e6}
+body.light[data-game="oblivion"]{--bg:#f5e7cf;--surface:#fff7e6;--panel:#eee0c5;--border:#d6c1a0;--ink:#392a1f;--muted:#6c5841;--row-even:#fbefda;--row-hover:#eedbb7;--head:#eee0c5;--paper:#f7ead2}
+body.light .details,body.light table,body.light .dialoghead,body.light .notice{background:var(--surface);color:var(--ink)}body.light th{background:var(--head)}body.light tr:nth-child(even){background:var(--row-even)}body.light tbody tr:hover{background:var(--row-hover)}body.light .tag{color:var(--accent);background:var(--panel)}
+@media(max-width:1180px){.controls{grid-template-columns:repeat(4,minmax(0,1fr))}.controls .search{grid-column:span 4}.gamegrid{grid-template-columns:repeat(3,minmax(0,1fr))}.tablewrap,.cards-view{max-height:64vh}}
+@media(max-width:720px){body>header{padding:7px 12px;gap:8px}.push{margin-left:auto}.push{font-size:10px!important}main{padding:8px 10px}.hero.collection-hero{padding:10px 11px;min-height:0;gap:6px}.collection-hero>.world-mark{right:-20px;top:-22px;width:160px;height:160px}.hero-copy p{font-size:11px}.stats{gap:0;width:100%}.stat{padding:5px 8px;min-width:0}.stat b{font-size:21px}.stat small{font-size:10px}.discovery-strip{gap:6px;padding:4px 6px}.discovery-meta{min-width:92px}.discovery-meta span{font-size:10px}.discovery-meta button{font-size:10px;padding:5px}.discovery-wave{min-height:44px;padding:8px 2px}.wave-record{font-size:10px;max-width:165px}.facet-caption{display:none}.facet-bar{display:block}.controls{grid-template-columns:repeat(2,minmax(0,1fr));padding:6px}.controls .search{grid-column:span 2}.controls label{min-width:0}.view-actions button{font-size:11px;padding:5px 7px}.gamegrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.gamecard{min-height:137px;padding:10px}.gamecard h2{font-size:20px;padding-right:12px}.gamecard .world-mark{width:80px;height:80px;right:-12px;top:1px}.game-numbers{gap:4px;display:grid;margin:0}.game-numbers b{font-size:15px}.game-go{gap:5px;flex-wrap:wrap}.library-heading{align-items:flex-start;flex-direction:column;gap:3px;margin:10px 0}.library-heading h2{font-size:18px}.library-heading span{font-size:11px}.tablewrap,.cards-view{max-height:63vh;min-height:250px}.home-hero h1{font-size:34px}.home-hero p{font-size:12px}}
+@media(max-width:370px){.gamegrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.wave-drop,.wave-drop .droplet,.wave-drop::after{animation:none!important}.wave-drop::after{display:none}}
+@media(forced-colors:active){.gamecard,.hero.collection-hero,.wave-record{border:1px solid CanvasText}.wave-record .droplet{background:CanvasText}}
+
+/* Final density pass after actual 1440 × 900 screenshots. */
+:root{background:#111012}body{min-height:100vh}body>header{min-height:48px;padding-top:6px;padding-bottom:6px}
+.link-arrow{display:inline-block;vertical-align:-1px;margin-left:2px;flex:none}
+.hero.collection-hero{min-height:112px;padding:8px 15px;gap:8px}.hero-copy h1{font-size:clamp(32px,3.2vw,46px);margin:4px 0 3px}
+.hero-copy p{margin:3px 0;font-size:12px}.hero-copy .buttons{line-height:1.25}
+.collection-hero>.world-mark{right:330px;top:-28px;width:167px;height:167px}
+.discovery-strip{min-height:52px;padding:4px 8px;margin:7px 0 3px}
+.discovery-meta{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;min-width:175px;column-gap:7px;row-gap:1px;align-items:center}.discovery-meta span{grid-column:1;grid-row:1}.discovery-meta small{grid-column:1;grid-row:2}.discovery-meta button{grid-column:2;grid-row:1/3;font-size:10px;padding:6px 8px}
+.discovery-wave{min-height:45px;padding:7px 4px 9px}.wave-record{padding:5px 8px}
+.explorer-head{margin:5px 0 2px}.explorer-head p{display:none}.facet-bar{margin:4px 0 3px}
+.controls{padding:6px;gap:6px;margin:5px 0}.controls input,.controls select{padding:6px 7px}.resultsbar{margin:4px 0}
+.compact-notice{font-size:11px;margin:4px 0;padding:3px 7px}.tablewrap,.cards-view{max-height:calc(100vh - 390px)}
+.home-hero{flex-wrap:nowrap;padding:14px 0 12px;gap:25px}.home-hero>div:first-child{flex:1 1 0;min-width:0}.home-hero p{max-width:100ch}
+.home-hero .stats{flex:0 0 auto}.gamecard .game-kicker{color:var(--muted)}.gamecard .world-mark{opacity:.38}
+[data-game="minecraft-java"]{--bg:#141814;--surface:#1c251d;--panel:#253027;--border:#3b4d37;--ink:#f2f0e6;--muted:#c2cab8;--accent:#98d66f;--accent2:#bd9468;--row-even:#202b20;--row-hover:#31442b;--head:#2d392a;--paper:#191e19}
+[data-game="fallout4"]{--bg:#121912;--surface:#1a2419;--panel:#263222;--border:#43543c;--row-even:#202d1e;--row-hover:#2c4226;--head:#2a3825;--paper:#182018}
+body.light[data-game="minecraft-java"]{--bg:#eff3e7;--surface:#fcfff6;--panel:#e3ead9;--border:#c2ceba;--ink:#2b3928;--muted:#4b6047;--accent:#355b1e;--row-even:#f1f5eb;--row-hover:#e2eed8;--head:#e3ead7;--paper:#f3f7ed}
+@media(max-width:1180px){.tablewrap,.cards-view{max-height:65vh}}
+@media(max-width:720px){body>header{min-height:47px}.hero.collection-hero{padding:8px 10px}.hero-copy h1{font-size:32px}.collection-hero>.world-mark{right:-10px;top:-20px;width:145px;height:145px}.discovery-meta{min-width:93px;display:flex;flex-direction:column;align-items:flex-start}.discovery-meta button{padding:4px 6px}.discovery-wave{min-height:40px}.home-hero{flex-wrap:wrap;gap:8px}.home-hero>div:first-child{flex-basis:100%}.home-hero .stats{flex-basis:100%;width:100%}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.tablewrap,.cards-view{max-height:65vh}}
+/* The game name is present on both body and main. In light mode the inner shell
+   must inherit the light edition tokens rather than reapply the dark palette. */
+body.light .collection-shell[data-game]{--bg:inherit;--surface:inherit;--panel:inherit;--border:inherit;--ink:inherit;--muted:inherit;--accent:inherit;--accent2:inherit;--accent-deep:inherit;--row-even:inherit;--row-hover:inherit;--head:inherit;--paper:inherit;color:var(--ink)}
+body.light .collection-shell .compact-notice{background:transparent}
+body.light .collection-shell .view-actions button[aria-pressed=true]{color:var(--surface)}
+body.light .discovery-meta button{color:var(--surface)}
+[data-game="cyberpunk2077"] .collection-hero>.world-mark,[data-game="sims4"] .collection-hero>.world-mark,[data-game="fallout4"] .collection-hero>.world-mark,[data-game="oblivion"] .collection-hero>.world-mark{color:var(--accent2)}
+[data-game="cyberpunk2077"] .discovery-wave{border-bottom-color:var(--accent2)}
+@media(max-width:720px){body>header{flex-wrap:nowrap;gap:7px}body>header .brand{flex:1;min-width:0;font-size:11px;white-space:nowrap}body>header small{font-size:8px;letter-spacing:0}body>header .push{margin-left:0;white-space:nowrap;font-size:10px}body>header #theme{font-size:10px;padding:6px 8px;white-space:nowrap}body>header .logo{flex:none;width:28px;height:28px}}
