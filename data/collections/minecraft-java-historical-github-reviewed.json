@@ -1,0 +1,458 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Individually reviewed historical GitHub project leads, public upstream facts and version-specific source evidence; no raw private file or bulk provider data.",
+  "games": {
+    "minecraft-java": "Minecraft Java Edition"
+  },
+  "sources": {
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  },
+  "source_policy_revisions": {
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "github:repo:130612700",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "MCA Selector"
+    },
+    {
+      "id": "github:repo:192666786",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Jade"
+    },
+    {
+      "id": "github:repo:222710374",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Amulet Map Editor"
+    },
+    {
+      "id": "github:repo:261242492",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "GeckoLib"
+    },
+    {
+      "id": "github:repo:272125320",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Polymorph"
+    },
+    {
+      "id": "github:repo:444907542",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "MixinExtras"
+    },
+    {
+      "id": "github:repo:584919568",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Kilt"
+    },
+    {
+      "id": "github:repo:645504703",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sinytra Connector"
+    },
+    {
+      "id": "github:repo:648281845",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Forgified Fabric API"
+    },
+    {
+      "id": "github:repo:720359410",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Stonecutter"
+    },
+    {
+      "id": "github:repo:749849194",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Copycats+"
+    },
+    {
+      "id": "github:repo:800184831",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "NeoFormRuntime"
+    },
+    {
+      "id": "github:repo:805045814",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "ModDevGradle"
+    },
+    {
+      "id": "github:repo:895167516",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Crash Assistant"
+    },
+    {
+      "id": "github:repo:901714995",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Modstitch"
+    }
+  ],
+  "observations": [
+    {
+      "id": "github:repo:130612700:collection:0badeb81f46ff7b399b2",
+      "entity_id": "github:repo:130612700",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Querz/mcaselector/releases/tag/2.9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"mod_version\":\"2.9\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2026-09-15T19:12:11Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Adds Minecraft 26.3 handling and new zoom options; snapshot-world support is not guaranteed.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.3",
+      "mod_version": "2.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:130612700:collection:1ad943200224ce108e79",
+      "entity_id": "github:repo:130612700",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Querz/mcaselector",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":5074,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Querz/mcaselector\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Querz/mcaselector\",\"repository_updated_at\":\"2026-12-27T15:06:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"External editor for choosing chunks/regions in Java world saves to export or remove. Publisher provides portable/download and Windows installer options; a world backup is required before destructive editing.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:192666786:collection:09f60982b5ec5dbea32b",
+      "entity_id": "github:repo:192666786",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Snownee/Jade",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"UI & quality of life\",\"completeness\":\"partial\",\"github_stars\":346,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Snownee/Jade\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Snownee/Jade\",\"repository_updated_at\":\"2026-12-27T11:33:07Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Minecraft look-at information overlay, upstream identifies the project as a Hwyla fork. No GitHub release tag verified; distributor version and loader must match the game.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:222710374:collection:00245fa6dedc75f76feb",
+      "entity_id": "github:repo:222710374",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Amulet-Team/Amulet-Map-Editor",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":2273,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Amulet-Team/Amulet-Map-Editor\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Amulet-Team/Amulet-Map-Editor\",\"repository_updated_at\":\"2026-12-22T09:42:54Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"External Minecraft world editor/converter; upstream describes Java 1.12 onward and Bedrock 1.7 onward. This collection records the Java-side use; the latest stable and prerelease support are distinct. Work on a backup.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:222710374:collection:05df0e88bda6e15e90ae",
+      "entity_id": "github:repo:222710374",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Amulet-Team/Amulet-Map-Editor/releases/tag/0.10.68",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"mod_version\":\"0.10.68\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2026-12-04T15:01:38Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Stable update improves inspection and fixes OpenGL 2 initialization; stable Java build support beyond publisher general statement not asserted.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "0.10.68",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:222710374:collection:6ba1f1176093ba184536",
+      "entity_id": "github:repo:222710374",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Amulet-Team/Amulet-Map-Editor/releases/tag/0.10.69b0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"mod_version\":\"0.10.69b0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub prerelease metadata\",\"release_date\":\"2026-12-11T16:44:54Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Beta adds handling for Java 26.4 chunk format and newer translation tables; not stable or full game-tested world compatibility.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.4",
+      "mod_version": "0.10.69b0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:261242492:collection:47ed751401645965173d",
+      "entity_id": "github:repo:261242492",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/bernie-g/geckolib",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Animation & asset libraries\",\"completeness\":\"partial\",\"github_stars\":856,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/bernie-g/geckolib\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/bernie-g/geckolib\",\"repository_updated_at\":\"2026-12-20T00:07:41Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Minecraft animation library supporting keyframed models and related animation events across major loaders. No GitHub release tag verified; choose a distributor file matched to the mod loader and game build.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:272125320:collection:ff65d6efd63cf792add8",
+      "entity_id": "github:repo:272125320",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/illusivesoulworks/polymorph",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Conflict resolution\",\"completeness\":\"partial\",\"github_stars\":95,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/illusivesoulworks/polymorph\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/illusivesoulworks/polymorph\",\"repository_updated_at\":\"2026-09-10T10:27:04Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Minecraft recipe conflict selector that lets players choose the intended craft output when multiple recipes match. The original repository route redirects to illusivesoulworks/polymorph, so retain the numeric repo identity. No GitHub release tag verified.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:444907542:collection:497f9a2177f751ef63cd",
+      "entity_id": "github:repo:444907542",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/LlamaLad7/MixinExtras",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":456,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/LlamaLad7/MixinExtras\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/LlamaLad7/MixinExtras\",\"repository_updated_at\":\"2026-08-28T20:53:53Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Companion library to SpongePowered Mixin that adds custom injection mechanisms. Use exact loader-provided or declared dependency versions; not a standalone loader.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:444907542:collection:4c22d5beafb72d403624",
+      "entity_id": "github:repo:444907542",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/LlamaLad7/MixinExtras/releases/tag/0.5.5",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"mod_version\":\"0.5.5\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2026-08-28T20:52:28Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fixes newly compiled Redirect incompatibility with Fabric Mixin 0.17.4; not an independent Minecraft game-build compatibility claim.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "0.5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:584919568:collection:0230339f624d83510e49",
+      "entity_id": "github:repo:584919568",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/KiltMC/Kilt/releases/tag/v21.1.21",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"mod_version\":\"v21.1.21\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2026-11-19T19:12:38Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Release fixes a startup crash when Architectury API is absent. 1.21.1 upstream branch context comes from v21.1.19 release; not separately game-tested.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "1.21.1",
+      "mod_version": "v21.1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:584919568:collection:1e75e4376fa1f5d6944f",
+      "entity_id": "github:repo:584919568",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/KiltMC/Kilt",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"github_stars\":719,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/KiltMC/Kilt\",\"license_spdx\":\"LGPL-2.1\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/KiltMC/Kilt\",\"repository_updated_at\":\"2026-12-23T14:40:13Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fabric-side translation of Forge and NeoForge mods, opposite direction to Connector. Translation does not establish full native loader parity.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:584919568:collection:a0803855208a314c35fd",
+      "entity_id": "github:repo:584919568",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/KiltMC/Kilt/releases/tag/v21.1.19",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"mod_version\":\"v21.1.19\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub historical release\",\"release_date\":\"2026-11-08T12:35:08Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Publisher explicitly marked 1.20.1 maintenance EOL and published an updated 1.21.1 release. Not proof of universal compatibility.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "1.21.1",
+      "mod_version": "v21.1.19",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:645504703:collection:6661743e32a4ec29523a",
+      "entity_id": "github:repo:645504703",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Connector/blob/26.2.x/docs/docs/introduction.mdx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"incompatible_with\":[\"original Fabric API\"],\"loaders\":[\"neoforge\"],\"observed_at\":\"2026-12-29\",\"requires\":[\"Forgified Fabric API\"],\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Upstream 26.2.x instructions require NeoForge and Forgified Fabric API rather than the original Fabric API. Does not make all Fabric mods compatible.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.2",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:645504703:collection:871b60f7a621ab803fec",
+      "entity_id": "github:repo:645504703",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Connector/releases/tag/3.1.0-beta.4%2B26.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"mod_version\":\"3.1.0-beta.4+26.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub prerelease metadata\",\"release_date\":\"2026-10-30T10:07:45Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Prerelease on NeoForge, includes Adapter changes and Cinderscapes compatibility fix; individual modpack testing still needed.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.2",
+      "mod_version": "3.1.0-beta.4+26.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:645504703:collection:9b6531ea352547fa3d77",
+      "entity_id": "github:repo:645504703",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Connector/releases/tag/3.0.0-beta.7%2B26.1.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"mod_version\":\"3.0.0-beta.7+26.1.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub prerelease metadata\",\"release_date\":\"2026-10-30T10:11:45Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Separate prerelease for Minecraft 26.1.2; updated Adapter and fixes for picture-in-picture renderer compatibility; not universal.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.0.0-beta.7+26.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:645504703:collection:9ea9ab8cf2a68517a843",
+      "entity_id": "github:repo:645504703",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Connector",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"github_stars\":777,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Sinytra/Connector\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Sinytra/Connector\",\"repository_updated_at\":\"2026-11-27T14:36:01Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Translation layer from Fabric mods to NeoForge; actual mod compatibility varies. See a separate official 26.2.x installation source for requirements.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:648281845:collection:624af8f321f8f3a2d257",
+      "entity_id": "github:repo:648281845",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/ForgifiedFabricAPI/releases/tag/0.161.0%2B26.2%2B4.0.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"mod_version\":\"0.161.0+26.2+4.0.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2026-10-23T20:30:53Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"NeoForge API compatibility release for 26.2; fixes initialization of dynamic registries and entity-fluid interaction calls.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "26.2",
+      "mod_version": "0.161.0+26.2+4.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:648281845:collection:c531024e089481274b37",
+      "entity_id": "github:repo:648281845",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/ForgifiedFabricAPI",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"loaders\":[\"neoforge\"],\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Publisher documents a NeoForge implementation of Fabric API; implementation/internal APIs are not guaranteed stable.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:648281845:collection:f34fe2425ce78530bb9a",
+      "entity_id": "github:repo:648281845",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/ForgifiedFabricAPI",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Loader interoperability\",\"completeness\":\"partial\",\"github_stars\":187,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Sinytra/ForgifiedFabricAPI\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Sinytra/ForgifiedFabricAPI\",\"repository_updated_at\":\"2026-10-23T20:30:53Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fabric API implemented on NeoForge; supporting APIs for cross-loader development. See official README for the exact supported scope.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:720359410:collection:c776a2c5c4023c8cbddc",
+      "entity_id": "github:repo:720359410",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/stonecutter-versioning/stonecutter",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":106,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/stonecutter-versioning/stonecutter\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/stonecutter-versioning/stonecutter\",\"repository_updated_at\":\"2025-12-25T16:00:27Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Gradle plugin for maintaining projects that target multiple dependency/game versions. The exact repository is stonecutter-versioning/stonecutter, not similarly named forks. No GitHub release tag verified.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:749849194:collection:1a9e0f4b496f93ba378c",
+      "entity_id": "github:repo:749849194",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/copycats-plus/copycats",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Create ecosystem\",\"completeness\":\"partial\",\"github_stars\":70,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/copycats-plus/copycats\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/copycats-plus/copycats\",\"repository_updated_at\":\"2026-12-17T00:11:10Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Copycat block add-on for Minecraft Create. GitHub releases observed are dated 2024 historical files, not evidence of latest distributor package; do not claim current game/loader compatibility from the old tag.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:749849194:collection:aa0b38683c741a9c7a2d",
+      "entity_id": "github:repo:749849194",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/copycats-plus/copycats/releases/tag/1.1.0-mc1.20.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Create ecosystem\",\"completeness\":\"partial\",\"mod_version\":\"1.1.0-mc1.20.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub stable-tag metadata\",\"release_date\":\"2024-02-11T04:16:41Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Historical 1.20.1 release tag from February 2024. Not the latest version across official distributor channels.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.0-mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:800184831:collection:cca491837e07a4855293",
+      "entity_id": "github:repo:800184831",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/neoforged/NeoFormRuntime",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":10,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/neoforged/NeoFormRuntime\",\"license_spdx\":\"LGPL-2.1\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/neoforged/NeoFormRuntime\",\"repository_updated_at\":\"2026-09-11T18:22:23Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"NeoForge CLI for preparing Minecraft compilation artifacts for mod development. No GitHub release tag verified; distinguish build-time artifacts from a mod loader or game runtime.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:805045814:collection:cef64c20693b23471ba5",
+      "entity_id": "github:repo:805045814",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/neoforged/ModDevGradle",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":118,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/neoforged/ModDevGradle\",\"license_spdx\":\"LGPL-2.1\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/neoforged/ModDevGradle\",\"repository_updated_at\":\"2026-12-26T17:28:42Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Official NeoForge Gradle plugin for creating and building Minecraft mods and configuring development runs. Version should be pinned from the official plugin distribution; no GitHub release tag verified.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:895167516:collection:7d1f7574e506d85239e8",
+      "entity_id": "github:repo:895167516",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/KostromDan/Crash-Assistant",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Crash diagnostics\",\"completeness\":\"partial\",\"github_stars\":37,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/KostromDan/Crash-Assistant\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/KostromDan/Crash-Assistant\",\"repository_updated_at\":\"2026-12-10T23:32:06Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Upstream project provides a graphical post-crash assistant for Minecraft. No stable GitHub release is exposed; use the project’s official distribution links for exact version/build rather than assuming current compatibility.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:901714995:collection:d6d7209bfa45566ef083",
+      "entity_id": "github:repo:901714995",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/isXander/modstitch",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":33,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/isXander/modstitch\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/isXander/modstitch\",\"repository_updated_at\":\"2026-04-01T19:25:49Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Gradle abstraction for first-party Fabric Loom and NeoForge tooling, including cross-loader build configuration helpers. No GitHub release tag verified; README example does not establish newest stable plugin version.\"}",
+      "observed_unix": 1798566600,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}

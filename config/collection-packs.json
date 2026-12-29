@@ -116,6 +116,24 @@
         }
       }
     },
+    "minecraft-java-historical-github-reviewed.json": {
+      "games": [
+        "minecraft-java"
+      ],
+      "sha256_lf": "8379f5c0dc18dfd83faee6c8f40bee0cc98fdad9ff04c83dadd2e15b53967028",
+      "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "minecraft-java-radar.json": {
       "games": [
         "minecraft-java"
