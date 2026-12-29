@@ -3,13 +3,18 @@ on:
   schedule:
     - cron: '23 * * * *'
   workflow_dispatch:
-permissions:
-  contents: write
+permissions: {}
 concurrency:
   group: modrinth-public-refresh
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.publish.outputs.changed }}
+      sha: ${{ steps.publish.outputs.sha }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -23,6 +28,11 @@ jobs:
         id: source
         continue-on-error: true
         run: python tools/refresh_modrinth.py
+      - name: Validate sanitized source failure or cooldown
+        if: steps.source.outcome != 'success'
+        run: |
+          git show HEAD:data/live/modrinth-refresh.json > /tmp/previous-modrinth-receipt.json
+          python tools/modrinth_publish_gate.py --failure /tmp/previous-modrinth-receipt.json data/live/modrinth-refresh.json
       - if: steps.source.outcome == 'success'
         uses: dtolnay/rust-toolchain@master
         with:
@@ -34,9 +44,18 @@ jobs:
           cargo run --locked --example seed_reviewed_bundle -- refreshed.sqlite
           python tools/package_snapshot.py refreshed.sqlite
           cargo run --locked --example query -- refreshed.sqlite modrinth:project:AANobbMI
+      - name: Check changed source facts and reconcile deployed fingerprint
+        if: steps.source.outcome == 'success'
+        id: material
+        run: |
+          git show HEAD:data/live/modrinth-current.json > /tmp/previous-modrinth.json
+          changed=$(python tools/modrinth_publish_gate.py /tmp/previous-modrinth.json data/live/modrinth-current.json data/live/modrinth-refresh.json)
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
       - name: Publish reviewed projection or sanitized failure receipt
+        id: publish
         env:
           SOURCE_OUTCOME: ${{ steps.source.outcome }}
+          NEEDS_PUBLISH: ${{ steps.material.outputs.changed }}
         run: |
           if [ "$SOURCE_OUTCOME" = "success" ]; then
             git add data/live/modrinth-current.json data/live/modrinth-refresh.json data/reviewed-bundle.json artifacts/modding-knowledge-latest.sqlite.gz artifacts/latest-validation.json
@@ -44,5 +63,23 @@ jobs:
             git add data/live/modrinth-refresh.json
           fi
           if git diff --cached --quiet; then exit 0; fi
+          if [ "$SOURCE_OUTCOME" = "success" ] && [ "$NEEDS_PUBLISH" = "true" ]; then
+            git diff --cached --name-only | grep -Fx 'data/reviewed-bundle.json'
+            git diff --cached --name-only | grep -Fx 'data/live/modrinth-current.json'
+          fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh bounded public metadata and preserve source receipt'
           git push origin HEAD:main
+          if [ "$SOURCE_OUTCOME" = "success" ] && [ "$NEEDS_PUBLISH" = "true" ]; then
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+  publish:
+    needs: refresh
+    if: github.ref == 'refs/heads/main' && needs.refresh.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+    with:
+      refresh_sha: ${{ needs.refresh.outputs.sha }}

@@ -156,8 +156,18 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "11b19ce10fbfa848831e1316563d3a5aff150d492cb25af5136e0cca0b43326e",
+      "sha256_lf": "09bfb36a37e9655e42529221b2264af26c22f7c863bcf99f3352e0544ca6474e",
       "sources": {
+        "manual-facts-api-modrinth-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "api.modrinth.com"
+          ],
+          "policy_url": "https://api.modrinth.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-github-com": {
           "allow_publish": true,
           "allow_retain": true,
@@ -165,6 +175,16 @@
             "github.com"
           ],
           "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-modrinth-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "modrinth.com"
+          ],
+          "policy_url": "https://modrinth.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         },

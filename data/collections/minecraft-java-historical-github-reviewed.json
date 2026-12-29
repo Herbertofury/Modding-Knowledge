@@ -6,11 +6,15 @@
   },
   "sources": {
     "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
-    "manual-facts-multimc-org": "https://multimc.org/"
+    "manual-facts-multimc-org": "https://multimc.org/",
+    "manual-facts-api-modrinth-com": "https://api.modrinth.com/",
+    "manual-facts-modrinth-com": "https://modrinth.com/"
   },
   "source_policy_revisions": {
     "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-multimc-org": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-multimc-org": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
     {
@@ -26,10 +30,22 @@
       "name": "JE2BE Resource Pack Converter"
     },
     {
+      "id": "github:repo:1125214473",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create Rail Grinding"
+    },
+    {
       "id": "github:repo:121666950",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "MCPConfig"
+    },
+    {
+      "id": "github:repo:1228179737",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Shinoyuki Better AutoSave"
     },
     {
       "id": "github:repo:1229312071",
@@ -44,6 +60,12 @@
       "name": "Forge to NeoForge World Migrator"
     },
     {
+      "id": "github:repo:1258061516",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "World Converter (imSirr)"
+    },
+    {
       "id": "github:repo:12682212",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -54,6 +76,18 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Basalt Launcher"
+    },
+    {
+      "id": "github:repo:1279528928",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Sinytra Launchpad"
+    },
+    {
+      "id": "github:repo:1300838504",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Seed Atlas"
     },
     {
       "id": "github:repo:130612700",
@@ -72,6 +106,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "DataFixerUpper"
+    },
+    {
+      "id": "github:repo:159297753",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Apotheosis"
     },
     {
       "id": "github:repo:162610309",
@@ -146,6 +186,12 @@
       "name": "Architectury API"
     },
     {
+      "id": "github:repo:318566182",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Aether (upstream mod)"
+    },
+    {
       "id": "github:repo:32741498",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -206,6 +252,12 @@
       "name": "Porting Lib"
     },
     {
+      "id": "github:repo:478673514",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Oculus"
+    },
+    {
       "id": "github:repo:507282217",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -216,6 +268,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Unimined"
+    },
+    {
+      "id": "github:repo:522136359",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "XaeroPlus"
     },
     {
       "id": "github:repo:584919568",
@@ -266,6 +324,12 @@
       "name": "ChunkCleaner"
     },
     {
+      "id": "github:repo:682739783",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sounds"
+    },
+    {
       "id": "github:repo:68465180",
       "game_id": "minecraft-java",
       "kind": "tool",
@@ -282,6 +346,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Create: Copycats+"
+    },
+    {
+      "id": "github:repo:769616039",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "QuantumLauncher"
     },
     {
       "id": "github:repo:786350180",
@@ -344,16 +414,40 @@
       "name": "Modstitch"
     },
     {
+      "id": "github:repo:91139814",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Twilight Forest (upstream mod)"
+    },
+    {
       "id": "github:repo:95660324",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "X Minecraft Launcher (XMCL)"
     },
     {
+      "id": "github:repo:959890509",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create Bionics"
+    },
+    {
+      "id": "github:repo:962247532",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Voltaic"
+    },
+    {
       "id": "github:repo:98499283",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Recaf"
+    },
+    {
+      "id": "modrinth:project:YL57xq9U",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Iris Shaders"
     }
   ],
   "observations": [
@@ -410,6 +504,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:1125214473:collection:ff4402af5d0f8eb0bbb3",
+      "entity_id": "github:repo:1125214473",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/JuniKnytt/CreateRailGrinding",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Create addons\",\"completeness\":\"partial\",\"github_stars\":2,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/JuniKnytt/CreateRailGrinding\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/JuniKnytt/CreateRailGrinding\",\"repository_updated_at\":\"2026-07-30T23:32:27Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Source describes using diving shoes to ride Create train tracks. No exact game build, loader or published GitHub version confirmed. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:121666950:collection:effc7849ac1ac87c6b7f",
       "entity_id": "github:repo:121666950",
       "source_id": "manual-facts-github-com",
@@ -417,6 +524,32 @@
       "predicate": "collection_summary",
       "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":249,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/MinecraftForge/MCPConfig\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/MinecraftForge/MCPConfig\",\"repository_updated_at\":\"2026-12-17T21:18:15Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Public MCP SRG mapping configuration repository; distinguish mappings from game code and select target revision. GitHub license metadata does not establish exact reuse terms. GitHub latest stable release endpoint returned 404; distribution version not inferred.\"}",
       "observed_unix": 1798573546,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1228179737:collection:93e40ff01c3524792c57",
+      "entity_id": "github:repo:1228179737",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ShinoyukiMiyako/Shinoyuki-BetterAutoSave/releases/tag/v0.20.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Server performance & reliability\",\"completeness\":\"partial\",\"mod_version\":\"0.20.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-09-21T21:37:28Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"0.20.2 author notes fix two rare asynchronous chunk-save races that could issue duplicate writes or miss the latest write, with possible stale chunk after restart. Do not trust prior 0.20.x save safety or install on original world; validate backup/restore.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.20.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1228179737:collection:d1027b1a2c240e75f14b",
+      "entity_id": "github:repo:1228179737",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ShinoyukiMiyako/Shinoyuki-BetterAutoSave",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Server performance & reliability\",\"completeness\":\"partial\",\"github_stars\":5,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ShinoyukiMiyako/Shinoyuki-BetterAutoSave\",\"license_spdx\":\"AGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/ShinoyukiMiyako/Shinoyuki-BetterAutoSave\",\"repository_updated_at\":\"2026-12-23T08:50:38Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Forge 1.20.1 asynchronous world-save project including latency measurement. No independent speed or save-safety benchmark. Test world copy, forced restart, final-save durability.\"}",
+      "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -470,6 +603,19 @@
       "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World editing, migration & repair\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.21.1\"],\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"README specifies 1.20.1 Forge source and 1.21.1 NeoForge destination; repair matches position/entity/storage identifiers. Source save is essential.\"}",
       "observed_unix": 1798577387,
       "applicable_build": "1.21.1",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1258061516:collection:82aed47abe70b04feed9",
+      "entity_id": "github:repo:1258061516",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/imSirr/world-converter",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World tools & migration\",\"completeness\":\"partial\",\"github_stars\":0,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/imSirr/world-converter\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/imSirr/world-converter\",\"repository_updated_at\":\"2026-06-05T16:10:13Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Source describes server-world to singleplayer-world conversion. No exact supported edition/version or valid save roundtrip established; use copies only. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
@@ -536,6 +682,58 @@
       "observed_unix": 1798573546,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1279528928:collection:70e139a110b33129425f",
+      "entity_id": "github:repo:1279528928",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Launchpad/releases/tag/1.10.2%2B26.1.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"mod_version\":\"1.10.2+26.1.2\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-10-16T20:33:16Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"1.10.2+26.1.2 release includes merging overlapping intervals and version comparisons for metadata-free NeoForge dependencies. Verify target toolchain independently.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.10.2+26.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1279528928:collection:dfe1d939a26ccd569c16",
+      "entity_id": "github:repo:1279528928",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Sinytra/Launchpad",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mod development & builds\",\"completeness\":\"partial\",\"github_stars\":15,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Sinytra/Launchpad\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Sinytra/Launchpad\",\"repository_updated_at\":\"2026-10-16T20:33:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Developer tool for Fabric-like NeoForge development workflows. Current default branch 26.2.x does not establish published compatibility.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1300838504:collection:290da03c7b00c560ed5f",
+      "entity_id": "github:repo:1300838504",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/DUzzL/Seed-Atlas",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World tools & seed exploration\",\"completeness\":\"partial\",\"github_stars\":20,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/DUzzL/Seed-Atlas\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/DUzzL/Seed-Atlas\",\"repository_updated_at\":\"2026-12-25T06:45:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"C++ seed/world analysis and generation search tool. Validate results against actual game seeds and datapacks, not a gameplay mod.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1300838504:collection:8feba1d2c93a795d221a",
+      "entity_id": "github:repo:1300838504",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/DUzzL/Seed-Atlas/releases/tag/1.4.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"World tools & seed exploration\",\"completeness\":\"partial\",\"mod_version\":\"1.4.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-12-05T15:33:26Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Version 1.4.0 adds Java 26.4 worldgen, biome/structure/portal and loot support. Author reports testing against 26.4 release candidate 1; final-version parity not independently verified. Loot support spans 1.21.1 through 26.4.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4",
+      "mod_version": "1.4.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -614,6 +812,32 @@
       "observed_unix": 1798569959,
       "applicable_build": "unverified",
       "mod_version": "1.0.20",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:159297753:collection:5b0a4c7dd9a6f766e976",
+      "entity_id": "github:repo:159297753",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Shadows-of-Fire/Apotheosis",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Adventure & progression\",\"completeness\":\"partial\",\"github_stars\":273,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Shadows-of-Fire/Apotheosis\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Shadows-of-Fire/Apotheosis\",\"repository_updated_at\":\"2026-12-20T20:38:08Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Modrinth project author describes an adventure module for affixes, gems and world tiers with data-driven progression. GitHub project source has default 26.1 branch; no exact release tag or current distribution version verified. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:159297753:collection:c0008bdf23719412bd70",
+      "entity_id": "github:repo:159297753",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/apotheosis",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure & progression\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Author-described adventure and progression module supports affixes, gems, sockets, world tiers, and data-driven configuration. Separate enchanting modules should be treated as separate projects.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -878,6 +1102,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:318566182:collection:c2766c2c5e070be22543",
+      "entity_id": "github:repo:318566182",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/The-Aether-Team/The-Aether/releases/tag/1.21.1-1.5.10-neoforge",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Dimensions & adventure\",\"completeness\":\"partial\",\"mod_version\":\"1.21.1-1.5.10-neoforge\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2025-09-28T20:04:45Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Historical 1.21.1-1.5.10 release tagged NeoForge in September 2025, includes title-screen compatibility and mod extensibility improvements. Not current distributor claim.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-1.5.10-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:318566182:collection:e7b24cae83e7792fc51e",
+      "entity_id": "github:repo:318566182",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/The-Aether-Team/The-Aether",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Dimensions & adventure\",\"completeness\":\"partial\",\"github_stars\":469,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/The-Aether-Team/The-Aether\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/The-Aether-Team/The-Aether\",\"repository_updated_at\":\"2026-06-29T19:35:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Official rewritten port of original Aether. Existing historical guide entries are retained as distinct source evidence; no compatibility inferred from their names.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:32741498:collection:0048d72a518ecf2655cd",
       "entity_id": "github:repo:32741498",
       "source_id": "manual-facts-github-com",
@@ -1112,6 +1362,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:478673514:collection:13cb3d7742a9f388e8d2",
+      "entity_id": "github:repo:478673514",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Asek3/Oculus/blob/1.16.5/README.md",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"observed_at\":\"2026-12-29\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Upstream README explicitly describes an unofficial Iris fork for Forge with historical Rubidium dependency. Applies to the reviewed historical branch, not a tested modern build.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:478673514:collection:c2886780033e0bc6d8c3",
+      "entity_id": "github:repo:478673514",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Asek3/Oculus",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"github_stars\":150,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Asek3/Oculus\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Asek3/Oculus\",\"repository_updated_at\":\"2025-05-25T14:00:55Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Legacy Forge-oriented Iris fork. Upstream default branch is 1.16.5 and README historically mentions Rubidium; do not treat that branch as current loader/runtime support. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:507282217:collection:2182acc9a795654c4c53",
       "entity_id": "github:repo:507282217",
       "source_id": "manual-facts-github-com",
@@ -1160,6 +1436,32 @@
       "observed_unix": 1798569959,
       "applicable_build": "unverified",
       "mod_version": "1.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:522136359:collection:459c3a3a902ca954157e",
+      "entity_id": "github:repo:522136359",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/rfresh2/XaeroPlus",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Maps & navigation\",\"completeness\":\"partial\",\"github_stars\":186,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/rfresh2/XaeroPlus\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/rfresh2/XaeroPlus\",\"repository_updated_at\":\"2026-12-21T02:41:41Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Feature extensions requiring Xaero World Map/Minimap; neither dependency alone implies compatibility with each game version.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:522136359:collection:5f56bf33713f3f58597e",
+      "entity_id": "github:repo:522136359",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/rfresh2/XaeroPlus/releases/tag/2.37.4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Maps & navigation\",\"completeness\":\"partial\",\"mod_version\":\"2.37.4\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-12-14T22:40:03Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"2.37.4 release states Fabric and Forge use World Map 1.47.0 and Minimap 26.6.0. Release includes 26.4 badges and release-script updates; exact game builds not independently checked.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "2.37.4",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1385,6 +1687,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:682739783:collection:d846f0d5224b5e20dfe4",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IMB11-Mods/Sounds/releases/tag/2.5.2%2Blts",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Audio & ambience\",\"completeness\":\"partial\",\"mod_version\":\"2.5.2+lts\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-09-09T16:08:09Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"2.5.2 LTS includes early block-initialization crash mitigation on NeoForge, item-sound toggles and translation changes. Historical tag; archive status limits maintenance confidence.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "2.5.2+lts",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:682739783:collection:f7ba059b564df5167aa0",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IMB11-Mods/Sounds",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":true,\"category\":\"Audio & ambience\",\"completeness\":\"partial\",\"github_stars\":33,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/IMB11-Mods/Sounds\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/IMB11-Mods/Sounds\",\"repository_updated_at\":\"2026-10-04T13:07:45Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Repository is archived; configurable sound additions and vanilla sound improvement source. Current independent distributor maintenance not established.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:68465180:collection:05b670e1c81560b406f0",
       "entity_id": "github:repo:68465180",
       "source_id": "manual-facts-github-com",
@@ -1433,6 +1761,32 @@
       "observed_unix": 1798566600,
       "applicable_build": "1.20.1",
       "mod_version": "1.1.0-mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:769616039:collection:7aecca6beebe99b21c5f",
+      "entity_id": "github:repo:769616039",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mrmayman/quantumlauncher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"github_stars\":198,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Mrmayman/quantumlauncher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Mrmayman/quantumlauncher\",\"repository_updated_at\":\"2026-12-29T10:22:49Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Native Rust launcher with instance and mod management; Windows, Linux and macOS official upstream documentation. No independent startup/RAM comparison.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:769616039:collection:c32ec37108ecce646b61",
+      "entity_id": "github:repo:769616039",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mrmayman/quantumlauncher/releases/tag/v0.6.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Launchers & instance management\",\"completeness\":\"partial\",\"mod_version\":\"0.6.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2026-12-29T10:22:49Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"0.6.0 adds redesigned mod-store categories/galleries, dependency management and quick uninstall, resource pack and shader management, configurable Rich Presence. Author reports UX/performance work but no matched metrics.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "0.6.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1632,6 +1986,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:91139814:collection:c40ab6c158a6d5804a92",
+      "entity_id": "github:repo:91139814",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/TeamTwilight/twilightforest",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Dimensions & adventure\",\"completeness\":\"partial\",\"github_stars\":792,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/TeamTwilight/twilightforest\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/TeamTwilight/twilightforest\",\"repository_updated_at\":\"2026-12-28T03:22:02Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Canonical project source repository; original historical guide records remain separate source evidence, not current verified release metadata. No latest GitHub release tag, no exact build established. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:95660324:collection:5b9ddaf7ad77a9ef6d94",
       "entity_id": "github:repo:95660324",
       "source_id": "manual-facts-github-com",
@@ -1658,6 +2025,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:959890509:collection:2730596ff76a29f00bd3",
+      "entity_id": "github:repo:959890509",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Dshbwlto/Create-Bionics",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Create addons\",\"completeness\":\"partial\",\"github_stars\":6,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Dshbwlto/Create-Bionics\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Dshbwlto/Create-Bionics\",\"repository_updated_at\":\"2026-12-03T00:34:36Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Repository describes itself as Create Robotics source; no public GitHub release or exact game/loader build verified. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:962247532:collection:d2d94a600366bab6e50d",
+      "entity_id": "github:repo:962247532",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/aurilisdev/Voltaic",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Mod development & dependencies\",\"completeness\":\"partial\",\"github_stars\":2,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/aurilisdev/Voltaic\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/aurilisdev/Voltaic\",\"repository_updated_at\":\"2026-12-26T01:05:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Public source API supporting the Ampz mod family, including Electrodynamics and Nuclear Science. Default branch is 1.21.1; no exact standalone version or compatibility verified. GitHub latest-release endpoint returned 404; this does not mean the project has no other distribution release.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:98499283:collection:3e9b0c8f91cf14450511",
       "entity_id": "github:repo:98499283",
       "source_id": "manual-facts-github-com",
@@ -1680,6 +2073,45 @@
       "observed_unix": 1798569959,
       "applicable_build": "unverified",
       "mod_version": "4.0.0-alpha",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:YL57xq9U:collection:304c1672c9ad75807af8",
+      "entity_id": "modrinth:project:YL57xq9U",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IrisShaders/Iris/releases/tag/1.7.3%2B1.21",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21\",\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"mod_version\":\"1.7.3+1.21\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub tagged release; other distributors may differ\",\"release_date\":\"2024-07-01T00:09:45Z\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"GitHub tag 1.7.3 for Minecraft 1.21 is from July 2024, not current Modrinth release. Historical fixes cover name-tag crashes and Ender Dragon death animation.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "1.21",
+      "mod_version": "1.7.3+1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:YL57xq9U:collection:320ac28d3b6a2feb77de",
+      "entity_id": "modrinth:project:YL57xq9U",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nBF8yX1c",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.12.5+26.4.1-fabric\",\"observed_at\":\"2026-12-29\",\"release_date\":\"2026-12-17T20:41:57.798835Z\",\"release_id\":\"nBF8yX1c\",\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Official Iris 1.12.5 Fabric release adds 26.4.1 support and reports bug fixes. Version confirmed at exact distributor ID; no independent shader-pack compatibility proof.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "1.12.5+26.4.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:YL57xq9U:collection:cddf53e71af19b3a9054",
+      "entity_id": "modrinth:project:YL57xq9U",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IrisShaders/Iris",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Graphics & shaders\",\"completeness\":\"partial\",\"github_stars\":3942,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/IrisShaders/Iris\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/IrisShaders/Iris\",\"repository_updated_at\":\"2026-12-27T20:54:47Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed upstream public factual observation; no private material or independent game testing.\",\"summary\":\"Official repository matches the existing Modrinth Iris project source URL. Java shader loader with OptiFine-pack compatibility goals. Retain current provider entity; GitHub stars are not shader quality or runtime performance.\"}",
+      "observed_unix": 1798502400,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
