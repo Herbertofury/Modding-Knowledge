@@ -138,7 +138,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "8379f5c0dc18dfd83faee6c8f40bee0cc98fdad9ff04c83dadd2e15b53967028",
+      "sha256_lf": "47157d81db3f4bc384c9cef5617508b24c9a03cfd244a645f9ec9393cda9cde9",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

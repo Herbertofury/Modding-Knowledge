@@ -656,10 +656,28 @@
       "name": "MCA Selector"
     },
     {
+      "id": "github:repo:139008150",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "DataFixerUpper"
+    },
+    {
+      "id": "github:repo:162610309",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "FastAsyncWorldEdit"
+    },
+    {
       "id": "github:repo:192666786",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Jade"
+    },
+    {
+      "id": "github:repo:219180652",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "BlueMap"
     },
     {
       "id": "github:repo:222710374",
@@ -680,16 +698,70 @@
       "name": "Polymorph"
     },
     {
+      "id": "github:repo:300429279",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "NBT Studio"
+    },
+    {
+      "id": "github:repo:346465436",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Vineflower"
+    },
+    {
+      "id": "github:repo:373597567",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Parchment mappings"
+    },
+    {
+      "id": "github:repo:374456724",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Paper DataConverter"
+    },
+    {
+      "id": "github:repo:375133150",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Mapping-IO"
+    },
+    {
       "id": "github:repo:444907542",
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "MixinExtras"
     },
     {
+      "id": "github:repo:463737333",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Porting Lib"
+    },
+    {
+      "id": "github:repo:507282217",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Forgix"
+    },
+    {
+      "id": "github:repo:520718125",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Unimined"
+    },
+    {
       "id": "github:repo:584919568",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Kilt"
+    },
+    {
+      "id": "github:repo:596840753",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "je2be-core"
     },
     {
       "id": "github:repo:645504703",
@@ -702,6 +774,18 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Forgified Fabric API"
+    },
+    {
+      "id": "github:repo:65560861",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Enigma"
+    },
+    {
+      "id": "github:repo:68465180",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Tiny Remapper"
     },
     {
       "id": "github:repo:720359410",
@@ -728,6 +812,24 @@
       "name": "ModDevGradle"
     },
     {
+      "id": "github:repo:841350609",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Chunker"
+    },
+    {
+      "id": "github:repo:85358582",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Fabric Matcher"
+    },
+    {
+      "id": "github:repo:881283983",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Structure2Schematic"
+    },
+    {
       "id": "github:repo:895167516",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -738,6 +840,12 @@
       "game_id": "minecraft-java",
       "kind": "tool",
       "name": "Modstitch"
+    },
+    {
+      "id": "github:repo:98499283",
+      "game_id": "minecraft-java",
+      "kind": "tool",
+      "name": "Recaf"
     },
     {
       "id": "github:repo:just-harry/tiny-ui-fix-for-ts3",
@@ -41792,6 +41900,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:139008150:collection:6a0c2c2f8d78a1961b73",
+      "entity_id": "github:repo:139008150",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mojang/DataFixerUpper",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":1325,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Mojang/DataFixerUpper\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Mojang/DataFixerUpper\",\"repository_updated_at\":\"2026-12-28T14:57:33Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Mojang library for incremental data transformations, useful for migration schema reasoning. A GitHub release tag is not necessarily the current Maven version.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:139008150:collection:86579fc2476c35249b53",
+      "entity_id": "github:repo:139008150",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Mojang/DataFixerUpper/releases/tag/1.0.20",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"1.0.20\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2018-10-16T13:25:32Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"The GitHub latest endpoint identifies 1.0.20 from 2018; historical concurrency/bootstrap task improvements only, not present-day Minecraft runtime compatibility proof.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.20",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:162610309:collection:0589ae445ea61f876322",
+      "entity_id": "github:repo:162610309",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IntellectualSites/FastAsyncWorldEdit",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":817,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/IntellectualSites/FastAsyncWorldEdit\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/IntellectualSites/FastAsyncWorldEdit\",\"repository_updated_at\":\"2026-12-28T14:33:54Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"WorldEdit-derived world manipulation for builders; performance varies by workload and server configuration and is not independently measured here. Review license and back up world.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:162610309:collection:64eb0ba29110764e0947",
+      "entity_id": "github:repo:162610309",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/IntellectualSites/FastAsyncWorldEdit/releases/tag/2.16.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"mod_version\":\"2.16.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-11-21T10:41:21Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2.16.3 addresses clipboard file detection, tile limit error arguments, high block ordinals in vectorized patterns and main-thread block-entity removal. Exact Minecraft server/runtime compatibility must be verified separately.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "2.16.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:192666786:collection:09f60982b5ec5dbea32b",
       "entity_id": "github:repo:192666786",
       "source_id": "manual-facts-github-com",
@@ -41801,6 +41961,32 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:219180652:collection:04d2c34eaae117060b7b",
+      "entity_id": "github:repo:219180652",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BlueMap-Minecraft/BlueMap",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"github_stars\":2897,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/BlueMap-Minecraft/BlueMap\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/BlueMap-Minecraft/BlueMap\",\"repository_updated_at\":\"2026-12-29T10:16:03Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Creates 3D models of Minecraft worlds for a browser-based map viewer. Do not treat rendering as a converter or a game performance optimization.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:219180652:collection:f8580004f1303b050ec7",
+      "entity_id": "github:repo:219180652",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/BlueMap-Minecraft/BlueMap/releases/tag/v5.31",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"loaders\":[\"Paper\",\"Spigot\",\"Fabric\",\"NeoForge\",\"Sponge\"],\"mod_version\":\"v5.31\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-09T12:26:34Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"v5.31 supports Java 26.4 for Paper, Spigot, Fabric, NeoForge and Sponge; release explicitly says Forge 26.4 is not yet ready. Fabric permissions now use Fabric API.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "26.4",
+      "mod_version": "v5.31",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -41870,6 +42056,110 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:300429279:collection:1877ee696f52e860afd2",
+      "entity_id": "github:repo:300429279",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/tryashtar/nbt-studio/releases/tag/v1.15.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"mod_version\":\"v1.15.3\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2022-10-13T17:38:03Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"v1.15.3 is an older Windows executable release and requires .NET Desktop Runtime 6.0. Fixes empty-looking documents during format detection; latest Minecraft schema compatibility not verified.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "v1.15.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:300429279:collection:8a8d288779859defc273",
+      "entity_id": "github:repo:300429279",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/tryashtar/nbt-studio",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":841,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/tryashtar/nbt-studio\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/tryashtar/nbt-studio\",\"repository_updated_at\":\"2026-12-23T16:07:29Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"External NBT inspector/editor. Test on copied files, not a live world. The license is not identified by the GitHub repository metadata; verify terms before reuse.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:346465436:collection:17e7a968d62bcdb348ea",
+      "entity_id": "github:repo:346465436",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Vineflower/vineflower",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":2542,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Vineflower/vineflower\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Vineflower/vineflower\",\"repository_updated_at\":\"2026-12-29T05:58:59Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Java bytecode decompiler focused on output accuracy; use it for authorized source analysis and verify generated code behavior.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:346465436:collection:275549528ee74d7e5097",
+      "entity_id": "github:repo:346465436",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Vineflower/vineflower/releases/tag/1.12.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"1.12.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-04-29T00:53:00Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"1.12.0 reports variable handling, Kotlin support and output formatting improvements. Regular JAR includes three bundled plugins; slim does not.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "1.12.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:373597567:collection:16d00772b9490954bc1f",
+      "entity_id": "github:repo:373597567",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ParchmentMC/Parchment",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":333,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/ParchmentMC/Parchment\",\"license_spdx\":\"CC0-1.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/ParchmentMC/Parchment\",\"repository_updated_at\":\"2026-11-06T13:27:06Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Repository for Parchment mappings data, CC0-1.0 per GitHub metadata; pin exact game-version mapping exports before use.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:373597567:collection:4b1e81b2bd1ac7b2eb3f",
+      "entity_id": "github:repo:373597567",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ParchmentMC/Parchment/releases/tag/releases/1.17-2021.07.21",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.17\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"releases/1.17-2021.07.21\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2021-07-21T21:28:12Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"GitHub latest endpoint returns historical release 1.17-2021.07.21 for Java 1.17; this is not proof of current distribution version.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "1.17",
+      "mod_version": "releases/1.17-2021.07.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:374456724:collection:35c93e6869e51996b95d",
+      "entity_id": "github:repo:374456724",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PaperMC/DataConverter",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":77,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PaperMC/DataConverter\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PaperMC/DataConverter\",\"repository_updated_at\":\"2026-10-10T22:14:11Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"PaperMC rewrite of the data conversion system targeting performance; no comparative measured benchmark recorded and no GitHub latest-release result. Not a drop-in universal world converter.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:375133150:collection:96b2fe23ad7dcaa5480b",
+      "entity_id": "github:repo:375133150",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/FabricMC/mapping-io",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":61,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/mapping-io\",\"license_spdx\":\"Apache-2.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/mapping-io\",\"repository_updated_at\":\"2026-10-29T09:15:02Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Library for reading and writing deobfuscation mapping formats. No GitHub latest-release result; inspect upstream distribution versions before integration.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:444907542:collection:497f9a2177f751ef63cd",
       "entity_id": "github:repo:444907542",
       "source_id": "manual-facts-github-com",
@@ -41892,6 +42182,84 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "0.5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:463737333:collection:9682a25bf6d9daeb0206",
+      "entity_id": "github:repo:463737333",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Fabricators-of-Create/Porting-Lib",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":151,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Fabricators-of-Create/Porting-Lib\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Fabricators-of-Create/Porting-Lib\",\"repository_updated_at\":\"2026-12-05T11:08:33Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Utilities for porting Forge mods to Fabric. Loader-specific testing remains necessary; tags alone do not establish current build support.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:463737333:collection:ed77ee09109363e60823",
+      "entity_id": "github:repo:463737333",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Fabricators-of-Create/Porting-Lib/releases/tag/1.0.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2022-05-17T02:28:41Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"GitHub latest endpoint currently returns initial 1.0.0 from May 2022; no inference about newer Maven or Modrinth distributions.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:507282217:collection:2182acc9a795654c4c53",
+      "entity_id": "github:repo:507282217",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PacifistMC/Forgix",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":193,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/PacifistMC/Forgix\",\"license_spdx\":null,\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/PacifistMC/Forgix\",\"repository_updated_at\":\"2026-12-24T20:25:31Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Gradle plugin for merging outputs for multiple mod loaders/plugins into one jar. Test loader-specific installation and resource/metadata collision handling; not universal automatic code conversion.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:507282217:collection:ea1db9e3dd1a3794f97d",
+      "entity_id": "github:repo:507282217",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/PacifistMC/Forgix/releases/tag/2.0.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-08-02T03:38:09Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"2.0.0 GitHub release points to 1.3.4…2.0.0 comparison. No game compatibility or speed claim inferred.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:520718125:collection:0832f52633325dffdf0f",
+      "entity_id": "github:repo:520718125",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/unimined/Unimined",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":129,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/unimined/Unimined\",\"license_spdx\":\"LGPL-2.1\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/unimined/Unimined\",\"repository_updated_at\":\"2026-12-06T23:40:11Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Gradle environment for multiple Minecraft loaders including Fabric, Quilt, Forge, NeoForge and legacy targets. Repository description mentions config-cache-native 2.0; no release or parity claim inferred.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:520718125:collection:a440fec7414bcf590363",
+      "entity_id": "github:repo:520718125",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/unimined/Unimined/releases/tag/1.4.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"1.4.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2025-06-30T03:58:33Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"GitHub tag 1.4.1 reports experimental Better Than Adventure, mapping library rewrite, older Forge patch and mixin remapping fixes. Treat as historical 1.4-series evidence.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "1.4.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -41931,6 +42299,19 @@
       "observed_unix": 1798566600,
       "applicable_build": "1.21.1",
       "mod_version": "v21.1.19",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:596840753:collection:7e40e0c90e6169bd7342",
+      "entity_id": "github:repo:596840753",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/kbinani/je2be-core",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":65,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/kbinani/je2be-core\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/kbinani/je2be-core\",\"repository_updated_at\":\"2026-12-19T12:06:46Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Conversion core for Java, Bedrock, Xbox 360 and PS3 worlds; upstream links its web and desktop applications. Do not assume every block or entity translates. GitHub latest-release endpoint returned 404; distribution version remains unverified.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -42026,6 +42407,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:65560861:collection:921fd04dcbd823fd38ce",
+      "entity_id": "github:repo:65560861",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/FabricMC/Enigma",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":551,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/Enigma\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/Enigma\",\"repository_updated_at\":\"2026-12-20T18:45:16Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Fabric fork of Enigma for Java deobfuscation/remapping. No GitHub latest-release result; use official Maven/docs to establish exact version rather than assuming absence.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:68465180:collection:05b670e1c81560b406f0",
+      "entity_id": "github:repo:68465180",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/FabricMC/tiny-remapper",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":160,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/tiny-remapper\",\"license_spdx\":\"LGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/tiny-remapper\",\"repository_updated_at\":\"2026-12-16T23:59:55Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"JAR remapping utility, a narrow building block rather than a full source or runtime conversion framework. No GitHub latest-release result.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:720359410:collection:c776a2c5c4023c8cbddc",
       "entity_id": "github:repo:720359410",
       "source_id": "manual-facts-github-com",
@@ -42091,6 +42498,71 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:841350609:collection:597de42f031bf887cc47",
+      "entity_id": "github:repo:841350609",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/HiveGamesOSS/Chunker",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":1089,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/HiveGamesOSS/Chunker\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/HiveGamesOSS/Chunker\",\"repository_updated_at\":\"2026-12-28T02:28:23Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Java/Bedrock world-format converter; verify terrain, entities and structures on a cloned world before adopting a conversion.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:841350609:collection:e80dfa7ff0207fc61be9",
+      "entity_id": "github:repo:841350609",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/HiveGamesOSS/Chunker/releases/tag/1.22.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4; Bedrock 1.26.70\",\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"Bedrock 1.26.70\"],\"mod_version\":\"1.22.1\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2026-12-14T19:33:55Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"1.22.1 reports initial Java 26.4 and Bedrock 1.26.70 handling, legacy skull profile textures and chunk metadata fixes. Initial support is not full-world parity.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "26.4; Bedrock 1.26.70",
+      "mod_version": "1.22.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:85358582:collection:59d6bf3f1031ea4dbf14",
+      "entity_id": "github:repo:85358582",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/FabricMC/Matcher/releases/tag/0.1.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"0.1.0\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub latest-tag metadata; distribution version may differ\",\"release_date\":\"2025-03-12T14:17:53Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"0.1.0 first GitHub release dated March 2025; no later distribution version inferred.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:85358582:collection:6aada0a22eb16868f14f",
+      "entity_id": "github:repo:85358582",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/FabricMC/Matcher",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":115,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/FabricMC/Matcher\",\"license_spdx\":\"GPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/FabricMC/Matcher\",\"repository_updated_at\":\"2026-12-22T05:13:18Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Tracks elements across obfuscated Java archive releases; useful for comparing mappings while porting, not an automatic mod port.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:881283983:collection:f6c34c65506c577f49ba",
+      "entity_id": "github:repo:881283983",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Chaoscaot/Structure2Schematic",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"World editing & conversion\",\"completeness\":\"partial\",\"github_stars\":1,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Chaoscaot/Structure2Schematic\",\"license_spdx\":\"AGPL-3.0\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Chaoscaot/Structure2Schematic\",\"repository_updated_at\":\"2025-09-30T15:29:17Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Converts Java/Bedrock structure files to WorldEdit schematics. AGPL-3.0 repository; limited evidence, no GitHub latest-release result, no conversion fidelity proof. Use copied structures.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:895167516:collection:7d1f7574e506d85239e8",
       "entity_id": "github:repo:895167516",
       "source_id": "manual-facts-github-com",
@@ -42113,6 +42585,32 @@
       "observed_unix": 1798566600,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:98499283:collection:3e9b0c8f91cf14450511",
+      "entity_id": "github:repo:98499283",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Col-E/Recaf",
+      "predicate": "collection_summary",
+      "value": "{\"archived\":false,\"category\":\"Development & porting\",\"completeness\":\"partial\",\"github_stars\":7529,\"github_stars_checked\":\"2026-12-29\",\"github_stars_source\":\"https://github.com/Col-E/Recaf\",\"license_spdx\":\"MIT\",\"observed_at\":\"2026-12-29\",\"public_rating\":null,\"repository\":\"https://github.com/Col-E/Recaf\",\"repository_updated_at\":\"2026-12-28T13:00:17Z\",\"review_count\":null,\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"Java bytecode editor with UI and class inspection; do not assume rebuilt code is behavior-identical.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:98499283:collection:59e993f4690175254a43",
+      "entity_id": "github:repo:98499283",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Col-E/Recaf/releases/tag/4.0.0-alpha",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Development & porting\",\"completeness\":\"partial\",\"mod_version\":\"4.0.0-alpha\",\"observed_at\":\"2026-12-29\",\"release_channel\":\"GitHub preview tag\",\"release_date\":\"2025-08-31T17:43:14Z\",\"source_scope\":\"Individually reviewed public upstream factual observation; no private profile, raw provider payload, independent game testing or universal compatibility claim.\",\"summary\":\"The 4.0.0-alpha tag is explicitly a 4.x preview even though GitHub prerelease flag is false; notes report July 29 2026 build refresh and Java 22+ requirement. Treat preview only.\"}",
+      "observed_unix": 1798569959,
+      "applicable_build": "unverified",
+      "mod_version": "4.0.0-alpha",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
