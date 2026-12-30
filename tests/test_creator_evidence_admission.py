@@ -38,6 +38,11 @@ class CreatorEvidenceAdmission(unittest.TestCase):
         # generator's canonical UTF-8 output always uses LF.
         expected = self.before.replace(b"\r\n", b"\n")
         self.assertEqual(self.bundle.read_bytes(), expected)
+        # Generated bundle uses compact, deterministic UTF-8 JSON; no facts or
+        # string whitespace may be lost by formatting the outer JSON.
+        payload = json.loads(expected)
+        canonical = (json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n").encode("utf-8")
+        self.assertEqual(expected, canonical)
 
     def test_same_creator_can_have_separately_scoped_projects(self):
         data = copy.deepcopy(self.source)

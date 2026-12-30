@@ -232,7 +232,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "c9ec0c650060a31c052aa40793cf5d3cd620c320608015497aa667c8e1fe8dc2",
+      "sha256_lf": "234c9103162f375f748bcea5bda1e76e44a4c5110381eab8c973e12cad345f16",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
