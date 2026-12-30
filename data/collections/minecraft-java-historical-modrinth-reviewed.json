@@ -68,6 +68,12 @@
       "name": "Essential Mod"
     },
     {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "game_id": "minecraft-java",
+      "kind": "guide",
+      "name": "Animal Weights"
+    },
+    {
       "id": "historical:enderloom:mob-variety:betterend-af329f21",
       "game_id": "minecraft-java",
       "kind": "guide",
@@ -78,6 +84,12 @@
       "game_id": "minecraft-java",
       "kind": "guide",
       "name": "BetterNether"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "game_id": "minecraft-java",
+      "kind": "guide",
+      "name": "Birds | Boids Addon"
     },
     {
       "id": "historical:enderloom:mob-variety:bosses-of-mass-destruction-02786b65",
@@ -102,6 +114,12 @@
       "game_id": "minecraft-java",
       "kind": "guide",
       "name": "Fintastic"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "game_id": "minecraft-java",
+      "kind": "guide",
+      "name": "Genetic Animals"
     },
     {
       "id": "historical:enderloom:mob-variety:more-mob-variants-daf97110",
@@ -230,6 +248,12 @@
       "name": "More Culling"
     },
     {
+      "id": "modrinth:project:5Hu4HCfZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Quick Stack Nearby"
+    },
+    {
       "id": "modrinth:project:5ZwdcRci",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -260,6 +284,12 @@
       "name": "Do a Barrel Roll"
     },
     {
+      "id": "modrinth:project:6lyP0JxW",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Better Combat Integrations"
+    },
+    {
       "id": "modrinth:project:6xwxDTgf",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -270,6 +300,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "GregTech CEu Modern"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Repurposed Structures - Better Nether Fortress Compat"
     },
     {
       "id": "modrinth:project:8auYYPlH",
@@ -440,6 +476,12 @@
       "name": "Modern Industrialization"
     },
     {
+      "id": "modrinth:project:Grn2JrYW",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Repurposed Structures - Immersive Engineering Compat"
+    },
+    {
       "id": "modrinth:project:H8CaAYZC",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -560,6 +602,12 @@
       "name": "Memory Leak Fix"
     },
     {
+      "id": "modrinth:project:NdeIBctc",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "QuickStack"
+    },
+    {
       "id": "modrinth:project:NkGaQMDA",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -618,6 +666,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Sodium Extra"
+    },
+    {
+      "id": "modrinth:project:PyrtYbyy",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Quick Stack Inventory"
     },
     {
       "id": "modrinth:project:QgooUXAJ",
@@ -728,6 +782,12 @@
       "name": "DashLoader"
     },
     {
+      "id": "modrinth:project:Zl6rTul9",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LNE Archers Add-On"
+    },
+    {
       "id": "modrinth:project:ZzjhlDgM",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -804,6 +864,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Storage Tracker"
+    },
+    {
+      "id": "modrinth:project:dJDguz4I",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Repurposed Structures - More Villagers Compat"
     },
     {
       "id": "modrinth:project:defK2XM3",
@@ -884,6 +950,12 @@
       "name": "Lithium"
     },
     {
+      "id": "modrinth:project:h6BAXuvn",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Storage [Neo/Forge]"
+    },
+    {
       "id": "modrinth:project:hMlaZH8f",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -906,6 +978,18 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Pipez"
+    },
+    {
+      "id": "modrinth:project:iiESLHPz",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Fresh Items"
+    },
+    {
+      "id": "modrinth:project:ix2S0LbR",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Train Track Rail Grinding"
     },
     {
       "id": "modrinth:project:j2HhbEE7",
@@ -966,6 +1050,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Chest deposit"
+    },
+    {
+      "id": "modrinth:project:nGFJD9cB",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Better Combat Extension"
     },
     {
       "id": "modrinth:project:nTW3yKrm",
@@ -1160,6 +1250,12 @@
       "name": "AE2 Things"
     },
     {
+      "id": "modrinth:project:vukREL4F",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LNE Wizards Add-On"
+    },
+    {
       "id": "modrinth:project:wbWoo11W",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1184,10 +1280,22 @@
       "name": "Concurrent Chunk Management Engine for Forge"
     },
     {
+      "id": "modrinth:project:ysICqMga",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LNE Paladins & Priests Add On"
+    },
+    {
       "id": "modrinth:project:zCh7omyG",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Better Archeology"
+    },
+    {
+      "id": "modrinth:project:zOzXr9l5",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Better Combat Compat"
     }
   ],
   "observations": [
@@ -2830,6 +2938,201 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:289e976507e371221034",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ZPLzM7E7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/ZPLzM7E7\",\"release_date\":\"2026-12-21T21:08:56.279200Z\",\"release_id\":\"ZPLzM7E7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:2c834a67aa8493595a85",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cQzD4XEt",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/cQzD4XEt\",\"release_date\":\"2026-12-19T19:03:21.119136Z\",\"release_id\":\"cQzD4XEt\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:32dc5af27383f1895e3f",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gVMKXZKE",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/gVMKXZKE\",\"release_date\":\"2026-09-30T09:20:40.040338Z\",\"release_id\":\"gVMKXZKE\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:390bac1b7eae7c60245e",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RZE2yLGP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/RZE2yLGP\",\"release_date\":\"2026-09-25T20:08:17.735869Z\",\"release_id\":\"RZE2yLGP\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.11; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:487fcbb243a3bc355c06",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/AxJPq792",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/AxJPq792\",\"release_date\":\"2026-12-21T21:08:55.659927Z\",\"release_id\":\"AxJPq792\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:4fe92ed482d7da150216",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/animal-weight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife & breeding\",\"caveat\":\"Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":36049,\"followers\":104,\"license\":\"MIT\",\"modrinth_project_id\":\"L8hKhAzB\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Leclowndu93150/Animal-Weights\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Models animal weight as a function of farming conditions, with weight affecting resource drops.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:550e19a49301365b2679",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ca2ujuQX",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/ca2ujuQX\",\"release_date\":\"2026-09-25T20:08:20.853485Z\",\"release_id\":\"ca2ujuQX\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.11; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:5efd0869303f123e14ec",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CGGdrFsm",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/CGGdrFsm\",\"release_date\":\"2026-12-21T21:09:19.994036Z\",\"release_id\":\"CGGdrFsm\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1.2; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:63a75735011146544497",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Iv4YZutp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/Iv4YZutp\",\"release_date\":\"2026-09-30T09:20:31.799334Z\",\"release_id\":\"Iv4YZutp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.2; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:73bb390ad2797f576da2",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/n3SkJIha",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/n3SkJIha\",\"release_date\":\"2026-12-21T21:09:08.858725Z\",\"release_id\":\"n3SkJIha\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:80943e2d4a985f0391c9",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/bcvwLUl7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/bcvwLUl7\",\"release_date\":\"2026-12-21T21:09:09.422985Z\",\"release_id\":\"bcvwLUl7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:95abb4b78e3260670b62",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/9mf4TSpM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/9mf4TSpM\",\"release_date\":\"2026-09-30T09:20:40.850949Z\",\"release_id\":\"9mf4TSpM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:c45490bc9eaa8083dec5",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TgVcgxnl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/TgVcgxnl\",\"release_date\":\"2026-09-30T09:20:32.519031Z\",\"release_id\":\"TgVcgxnl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.2; loader(s): neoforge. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:e7f4997313ca6433a33e",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qF6rylkA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/qF6rylkA\",\"release_date\":\"2026-12-21T21:09:19.419611Z\",\"release_id\":\"qF6rylkA\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1.2; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.2.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a:collection:fad66cfeb23d5c521522",
+      "entity_id": "historical:enderloom:mob-variety:animal-weights-bd4f7a3a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Kf8d2DdD",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/animal-weight/version/Kf8d2DdD\",\"release_date\":\"2026-12-19T19:03:20.458658Z\",\"release_id\":\"Kf8d2DdD\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Both sides required. Latest stable for 26.4/26.4.1 explicitly lists 1.2.3 Fabric and NeoForge; newer 1.2.5 on 26.1.2/1.21.1/1.20.1 is a separate build branch. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "historical:enderloom:mob-variety:betterend-af329f21:collection:1334f53fc641b3024065",
       "entity_id": "historical:enderloom:mob-variety:betterend-af329f21",
       "source_id": "manual-facts-api-modrinth-com",
@@ -3064,6 +3367,123 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:5fe99fca536b906c7a8f",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/irbZay3b",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/irbZay3b\",\"release_date\":\"2026-03-06T17:49:25.857027Z\",\"release_id\":\"irbZay3b\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.5; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.5",
+      "mod_version": "1.3.1+1.21.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:62adc2ba19cc6619b280",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lYVmJD5R",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.4\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/lYVmJD5R\",\"release_date\":\"2024-09-15T17:41:05.462898Z\",\"release_id\":\"lYVmJD5R\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.4; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.4",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:8e240611089327656a2c",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/birds-boids-addon",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife & breeding\",\"caveat\":\"Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1379936,\"followers\":388,\"license\":\"MIT\",\"modrinth_project_id\":\"CvX6rOtB\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Tomate0613/birds-boids\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds birds in a Boids add-on.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:8f4049137e30c835b156",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/4qQsi4jV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+26.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/4qQsi4jV\",\"release_date\":\"2026-03-29T15:53:18.332921Z\",\"release_id\":\"4qQsi4jV\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1",
+      "mod_version": "1.3.1+26.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:c2823201b40a837970c3",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DJWy7Wlh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/DJWy7Wlh\",\"release_date\":\"2025-05-26T14:18:12.685526Z\",\"release_id\":\"DJWy7Wlh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3.1+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:d28597a8d7cf0f9c8ee0",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rngrVh1V",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.5, 1.20.6, 1.20.6-rc1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.5\",\"1.20.6\",\"1.20.6-rc1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/rngrVh1V\",\"release_date\":\"2024-04-28T13:46:05.499889Z\",\"release_id\":\"rngrVh1V\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.5, 1.20.6, 1.20.6-rc1; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.5, 1.20.6, 1.20.6-rc1",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:d46f2fd83cb73e321755",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YCV393Wi",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.4\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/YCV393Wi\",\"release_date\":\"2025-05-14T16:53:19.155519Z\",\"release_id\":\"YCV393Wi\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.4; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.4",
+      "mod_version": "1.3.1+1.21.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:e14162de3e3a9f72bb70",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kUcR0o7l",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/kUcR0o7l\",\"release_date\":\"2025-05-14T16:59:12.939168Z\",\"release_id\":\"kUcR0o7l\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.3.1+1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274:collection:fa156b46a8727fd0908e",
+      "entity_id": "historical:enderloom:mob-variety:birds-boids-addon-e16b6274",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/SmT7jMft",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/birds-boids-addon/version/SmT7jMft\",\"release_date\":\"2026-03-29T15:27:45.877471Z\",\"release_id\":\"SmT7jMft\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.11; loader(s): fabric. Both sides required. Latest listed Fabric release explicitly covers 26.1, with older exact builds; no exact 26.4.1 listing or runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.3.1+1.21.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "historical:enderloom:mob-variety:bosses-of-mass-destruction-02786b65:collection:18daddc991d53fb6e55a",
       "entity_id": "historical:enderloom:mob-variety:bosses-of-mass-destruction-02786b65",
       "source_id": "manual-facts-api-modrinth-com",
@@ -3294,6 +3714,84 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:16d779760efe8ab531fb",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RKMZAPFF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"21.1.16\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/genetic-animals/version/RKMZAPFF\",\"release_date\":\"2026-12-24T22:30:24.441281Z\",\"release_id\":\"RKMZAPFF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "21.1.16",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:17f032d1e1bc81da236e",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pJW55fYF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"18.7.105\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/genetic-animals/version/pJW55fYF\",\"release_date\":\"2026-12-27T07:08:29.312480Z\",\"release_id\":\"pJW55fYF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.18.2; loader(s): forge. Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.18.2",
+      "mod_version": "18.7.105",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:3aa1ea9550ddd8f6b412",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nQjMwI77",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"0.11.9\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/genetic-animals/version/nQjMwI77\",\"release_date\":\"2025-01-03T11:38:53.359208Z\",\"release_id\":\"nQjMwI77\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): forge. Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "0.11.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:5dc23f82f38f93dd5313",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/genetic-animals",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife & breeding\",\"caveat\":\"Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":43825,\"followers\":101,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"DYjPZExA\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds a genetics system for livestock and other animals.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:5fd1c5f22668723e6e2a",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/onGk9QV5",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"21.1.16\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/genetic-animals/version/onGk9QV5\",\"release_date\":\"2026-12-24T22:28:32.302945Z\",\"release_id\":\"onGk9QV5\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "21.1.16",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "historical:enderloom:mob-variety:genetic-animals-385a9a39:collection:66b1ef55351091fbf33e",
+      "entity_id": "historical:enderloom:mob-variety:genetic-animals-385a9a39",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/7juWXKAf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife & breeding\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"0.11.32\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/genetic-animals/version/7juWXKAf\",\"release_date\":\"2026-12-24T22:27:32.873583Z\",\"release_id\":\"7juWXKAf\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Both sides required. All rights reserved; no public source URL listed. Latest upload 18.7.105 is Forge 1.18.2, separate from 21.1.16 1.21.1 and 0.11.32 1.20.1 builds; no exact 26.4.1, no runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.11.32",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -5248,6 +5746,110 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:5Hu4HCfZ:collection:07e82ce34725eb66846a",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8jKbz4JT",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.5.0+mc1.20-1.20.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/8jKbz4JT\",\"release_date\":\"2026-12-21T01:39:44.451272Z\",\"release_id\":\"8jKbz4JT\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4; loader(s): fabric. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4",
+      "mod_version": "0.5.0+mc1.20-1.20.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:09bdf476acbacdfc3899",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/85nIMwIy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.5.0+mc1.20.5-1.21.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/85nIMwIy\",\"release_date\":\"2026-12-21T01:39:46.009035Z\",\"release_id\":\"85nIMwIy\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8; loader(s): fabric. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "0.5.0+mc1.20.5-1.21.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:6e42989e247db78e167a",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Hx6SViuN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.5.0+mc26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/Hx6SViuN\",\"release_date\":\"2026-12-21T01:39:51.088118Z\",\"release_id\":\"Hx6SViuN\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "0.5.0+mc26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:86e7bcf3618f29131f28",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/7Fjizl74",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.0+neoforge-mc26.4-26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/7Fjizl74\",\"release_date\":\"2026-12-21T01:40:00.260492Z\",\"release_id\":\"7Fjizl74\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "0.5.0+neoforge-mc26.4-26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:aaddf160b43a14e73652",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/46kVPHbK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.0+neoforge-mc1.20.5-1.21.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/46kVPHbK\",\"release_date\":\"2026-12-21T01:39:55.230834Z\",\"release_id\":\"46kVPHbK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8; loader(s): neoforge. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "0.5.0+neoforge-mc1.20.5-1.21.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:bc1c44b336108859ea59",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/quick-stack-nearby",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & quick stacking\",\"caveat\":\"Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1212,\"followers\":3,\"license\":\"LGPL-3.0-or-later\",\"modrinth_project_id\":\"5Hu4HCfZ\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ThatMasonGuy/minecraft-quick-stack-nearby\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Quick stacking to nearby storage.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:cde8f2228ce1a6e9b1e5",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/blFE9JZY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.0+neoforge-mc26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/blFE9JZY\",\"release_date\":\"2026-12-21T01:39:59.129340Z\",\"release_id\":\"blFE9JZY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "0.5.0+neoforge-mc26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5Hu4HCfZ:collection:cf7628ff395ce532a693",
+      "entity_id": "modrinth:project:5Hu4HCfZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ube5JvVX",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.5.0+mc26.4-26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-nearby/version/ube5JvVX\",\"release_date\":\"2026-12-21T01:39:52.608765Z\",\"release_id\":\"ube5JvVX\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Stable0.5.0 Fabric and NeoForge26.4.1, exact other loader/build records preserved, both sides required, no Forge/Quilt or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "0.5.0+mc26.4-26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:5ZwdcRci:collection:53c4929088cc3554e965",
       "entity_id": "modrinth:project:5ZwdcRci",
       "source_id": "manual-facts-api-modrinth-com",
@@ -5885,6 +6487,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:6lyP0JxW:collection:4a19586e3684ac37be17",
+      "entity_id": "modrinth:project:6lyP0JxW",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/better-combat-integrations",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat compatibility\",\"caveat\":\"Only listed Forge release for1.19.2/1.19.3/1.19.4; both sides required, ARR, source URL absent. Listing metadata only; no runtime validation or user rating.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":2226,\"followers\":25,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"6lyP0JxW\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds animation sets for Better Combat.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6lyP0JxW:collection:e1488197a362b93ea216",
+      "entity_id": "modrinth:project:6lyP0JxW",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/dP46dX2L",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2, 1.19.3, 1.19.4\",\"category\":\"Combat compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\",\"1.19.3\",\"1.19.4\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.19.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/better-combat-integrations/version/dP46dX2L\",\"release_date\":\"2024-08-14T09:52:24.424189Z\",\"release_id\":\"dP46dX2L\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2, 1.19.3, 1.19.4; loader(s): forge. Only listed Forge release for1.19.2/1.19.3/1.19.4; both sides required, ARR, source URL absent. Listing metadata only; no runtime validation or user rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2, 1.19.3, 1.19.4",
+      "mod_version": "1.19.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:6xwxDTgf:collection:2619fc1ad3b6be0b89e0",
       "entity_id": "modrinth:project:6xwxDTgf",
       "source_id": "manual-facts-api-modrinth-com",
@@ -6050,6 +6678,71 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.20.1",
       "mod_version": "mc1.20.1-7.5.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9:collection:35ab9e86a94ecfc97b81",
+      "entity_id": "modrinth:project:7vT7Bwz9",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/repurposed-structures-better-nether-fortress-compat",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World generation compatibility\",\"caveat\":\"Latest listed 14 for 1.21.1 datapack, July 2026; older 1.20/1.20.1, 1.20.4 and 1.19.2–1.19.4 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":43184,\"followers\":55,\"license\":\"MIT\",\"modrinth_project_id\":\"7vT7Bwz9\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/TelepathicGrunt/RepurposedStructuresCompatDatapacks\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Repurposed Structures compatibility datapack for Better Nether Fortress.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9:collection:37f86f7c1d327529a194",
+      "entity_id": "modrinth:project:7vT7Bwz9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/bz0DOPF9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"14\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-better-nether-fortress-compat/version/bz0DOPF9\",\"release_date\":\"2026-07-01T21:01:36.913394Z\",\"release_id\":\"bz0DOPF9\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): datapack. Latest listed 14 for 1.21.1 datapack, July 2026; older 1.20/1.20.1, 1.20.4 and 1.19.2–1.19.4 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9:collection:64321e0d5a94cda3e3a9",
+      "entity_id": "modrinth:project:7vT7Bwz9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jckvwCXz",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2, 1.19.3, 1.19.4\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\",\"1.19.3\",\"1.19.4\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-better-nether-fortress-compat/version/jckvwCXz\",\"release_date\":\"2023-06-10T14:23:56.511817Z\",\"release_id\":\"jckvwCXz\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2, 1.19.3, 1.19.4; loader(s): datapack. Latest listed 14 for 1.21.1 datapack, July 2026; older 1.20/1.20.1, 1.20.4 and 1.19.2–1.19.4 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2, 1.19.3, 1.19.4",
+      "mod_version": "5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9:collection:71d50b639c04d1359a83",
+      "entity_id": "modrinth:project:7vT7Bwz9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kBB20IK7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-better-nether-fortress-compat/version/kBB20IK7\",\"release_date\":\"2026-04-25T11:42:13.593173Z\",\"release_id\":\"kBB20IK7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): datapack. Latest listed 14 for 1.21.1 datapack, July 2026; older 1.20/1.20.1, 1.20.4 and 1.19.2–1.19.4 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7vT7Bwz9:collection:ef5f82c1bc90dc323eb7",
+      "entity_id": "modrinth:project:7vT7Bwz9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qpGLXNZK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.20.4\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"6\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-better-nether-fortress-compat/version/qpGLXNZK\",\"release_date\":\"2023-09-12T23:24:01.265764Z\",\"release_id\":\"qpGLXNZK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1, 1.20.4; loader(s): datapack. Latest listed 14 for 1.21.1 datapack, July 2026; older 1.20/1.20.1, 1.20.4 and 1.19.2–1.19.4 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1, 1.20.4",
+      "mod_version": "6",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -8615,6 +9308,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:Grn2JrYW:collection:06441023c212031ba697",
+      "entity_id": "modrinth:project:Grn2JrYW",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/repurposed-structures-immersive-engineering-compat",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World generation compatibility\",\"caveat\":\"Latest listed 7 for 1.20.1 datapack, October 2023; earlier 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":2330,\"followers\":7,\"license\":\"MIT\",\"modrinth_project_id\":\"Grn2JrYW\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/TelepathicGrunt/RepurposedStructuresCompatDatapacks\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Repurposed Structures compatibility datapack for Immersive Engineering.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Grn2JrYW:collection:35278162c681b365b46e",
+      "entity_id": "modrinth:project:Grn2JrYW",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6uuYE8pF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"7\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-immersive-engineering-compat/version/6uuYE8pF\",\"release_date\":\"2023-10-05T23:27:53.194820Z\",\"release_id\":\"6uuYE8pF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): datapack. Latest listed 7 for 1.20.1 datapack, October 2023; earlier 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Grn2JrYW:collection:77aa48b26c459a0487a7",
+      "entity_id": "modrinth:project:Grn2JrYW",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CKWlXK7x",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.2\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-immersive-engineering-compat/version/CKWlXK7x\",\"release_date\":\"2023-01-08T04:46:16.144139Z\",\"release_id\":\"CKWlXK7x\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.18.2; loader(s): datapack. Latest listed 7 for 1.20.1 datapack, October 2023; earlier 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.18.2",
+      "mod_version": "4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Grn2JrYW:collection:f693ca0efca0629f812c",
+      "entity_id": "modrinth:project:Grn2JrYW",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/dx278LvM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2, 1.19.3\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\",\"1.19.3\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"6\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-immersive-engineering-compat/version/dx278LvM\",\"release_date\":\"2023-01-08T04:46:56.656178Z\",\"release_id\":\"dx278LvM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2, 1.19.3; loader(s): datapack. Latest listed 7 for 1.20.1 datapack, October 2023; earlier 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2, 1.19.3",
+      "mod_version": "6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:H8CaAYZC:collection:6eb4587fc9470fa4c4a1",
       "entity_id": "modrinth:project:H8CaAYZC",
       "source_id": "manual-facts-api-modrinth-com",
@@ -10097,6 +10842,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:NdeIBctc:collection:2120084ddec2fba51592",
+      "entity_id": "modrinth:project:NdeIBctc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Q0IBH3hq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.2+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quickstack/version/Q0IBH3hq\",\"release_date\":\"2024-01-07T05:54:17.610457Z\",\"release_id\":\"Q0IBH3hq\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Stable Fabric1.20.4 and1.20.1, older Fabric/Quilt1.20 beta, both sides required. No current26.x or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.2+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NdeIBctc:collection:4158c877627927fe3f44",
+      "entity_id": "modrinth:project:NdeIBctc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TKmGPC6D",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"1.0.1-beta1+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quickstack/version/TKmGPC6D\",\"release_date\":\"2023-06-13T00:37:47.024203Z\",\"release_id\":\"TKmGPC6D\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.20, 1.20.1; loader(s): fabric, quilt. Stable Fabric1.20.4 and1.20.1, older Fabric/Quilt1.20 beta, both sides required. No current26.x or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.0.1-beta1+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NdeIBctc:collection:74faa70e68a59d16d013",
+      "entity_id": "modrinth:project:NdeIBctc",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/quickstack",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & quick stacking\",\"caveat\":\"Stable Fabric1.20.4 and1.20.1, older Fabric/Quilt1.20 beta, both sides required. No current26.x or runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":18577,\"followers\":93,\"license\":\"MIT\",\"modrinth_project_id\":\"NdeIBctc\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/2Retr0/QuickStack\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Inventory stacking utility.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NdeIBctc:collection:b5db2b653acf07d41f75",
+      "entity_id": "modrinth:project:NdeIBctc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pBldPtfC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.4\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.2+1.20.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quickstack/version/pBldPtfC\",\"release_date\":\"2024-01-09T04:41:38.491904Z\",\"release_id\":\"pBldPtfC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.4; loader(s): fabric. Stable Fabric1.20.4 and1.20.1, older Fabric/Quilt1.20 beta, both sides required. No current26.x or runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.4",
+      "mod_version": "1.0.2+1.20.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:NkGaQMDA:collection:141988f72865db1feb26",
       "entity_id": "modrinth:project:NkGaQMDA",
       "source_id": "manual-facts-api-modrinth-com",
@@ -11042,6 +11839,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.4.1",
       "mod_version": "mc26.4.1-0.9.10+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:PyrtYbyy:collection:56991d1d82b9ea237e3f",
+      "entity_id": "modrinth:project:PyrtYbyy",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TpGCloBt",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Inventory & quick stacking\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/quick-stack-inventory/version/TpGCloBt\",\"release_date\":\"2026-05-27T21:30:44.718945Z\",\"release_id\":\"TpGCloBt\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Stable1.2.0 NeoForge1.21.1 only, both sides required, no26.x or runtime claims.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:PyrtYbyy:collection:6983393db9b2104f2199",
+      "entity_id": "modrinth:project:PyrtYbyy",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/quick-stack-inventory",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & quick stacking\",\"caveat\":\"Stable1.2.0 NeoForge1.21.1 only, both sides required, no26.x or runtime claims.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1634,\"followers\":6,\"license\":\"MIT\",\"modrinth_project_id\":\"PyrtYbyy\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/jacgoldberg/Inventory-Quick-Stack\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Inventory quick-stack utility.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -12216,6 +13039,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:Zl6rTul9:collection:60c98b91c9f25dd9bb53",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/P0xApW5T",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.4-1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-archers/version/P0xApW5T\",\"release_date\":\"2025-06-05T18:28:44.055084Z\",\"release_id\":\"P0xApW5T\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.21, 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0.4-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Zl6rTul9:collection:805894db068d55ace7d1",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/FPA041Ug",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-archers/version/FPA041Ug\",\"release_date\":\"2026-11-26T17:37:17.020381Z\",\"release_id\":\"FPA041Ug\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.1+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Zl6rTul9:collection:8dc4bc28eae293d06bc2",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/KeLegKiB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.2.2+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-archers/version/KeLegKiB\",\"release_date\":\"2026-09-20T19:43:28.444218Z\",\"release_id\":\"KeLegKiB\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Zl6rTul9:collection:90a7b6dc7d8c9b7a427e",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/vFcq5Zvs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.2+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-archers/version/vFcq5Zvs\",\"release_date\":\"2026-09-20T19:44:03.568626Z\",\"release_id\":\"vFcq5Zvs\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Zl6rTul9:collection:ce33556c38196a456408",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/lne-archers",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"RPG classes & progression\",\"caveat\":\"Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":138243,\"followers\":77,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"Zl6rTul9\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ProfessorFichte/Loot-N-Explore\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"An expansion for Loot & Explore adding archery-themed RPG content, including structures and weapons.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Zl6rTul9:collection:e7e98d3623d7415da317",
+      "entity_id": "modrinth:project:Zl6rTul9",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/wgaXkPas",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.1+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-archers/version/wgaXkPas\",\"release_date\":\"2026-11-26T17:36:55.477862Z\",\"release_id\":\"wgaXkPas\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.1+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:ZzjhlDgM:collection:21366ce60051daa8133e",
       "entity_id": "modrinth:project:ZzjhlDgM",
       "source_id": "manual-facts-api-modrinth-com",
@@ -13386,6 +14287,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:dJDguz4I:collection:8dffa95fcab4c7910ac7",
+      "entity_id": "modrinth:project:dJDguz4I",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/repurposed-structures-more-villagers-compat",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"World generation compatibility\",\"caveat\":\"Latest listed 10 for 1.20.1 datapack, February 2025; older 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":6497,\"followers\":16,\"license\":\"MIT\",\"modrinth_project_id\":\"dJDguz4I\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/TelepathicGrunt/RepurposedStructuresCompatDatapacks\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Repurposed Structures compatibility datapack for More Villagers.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:dJDguz4I:collection:a3be8fceca7871f5e055",
+      "entity_id": "modrinth:project:dJDguz4I",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/w9XrXCX9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"10\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-more-villagers-compat/version/w9XrXCX9\",\"release_date\":\"2025-02-17T02:00:47.334658Z\",\"release_id\":\"w9XrXCX9\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): datapack. Latest listed 10 for 1.20.1 datapack, February 2025; older 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:dJDguz4I:collection:c26bfbd9a6d53412f732",
+      "entity_id": "modrinth:project:dJDguz4I",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/wMZkcjUn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2, 1.19.3\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\",\"1.19.3\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-more-villagers-compat/version/wMZkcjUn\",\"release_date\":\"2023-01-08T04:43:35.239996Z\",\"release_id\":\"wMZkcjUn\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2, 1.19.3; loader(s): datapack. Latest listed 10 for 1.20.1 datapack, February 2025; older 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2, 1.19.3",
+      "mod_version": "8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:dJDguz4I:collection:ddeaf5aaef7e7bbcbc9a",
+      "entity_id": "modrinth:project:dJDguz4I",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RBRP8PMB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"World generation compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.2\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"6\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/repurposed-structures-more-villagers-compat/version/RBRP8PMB\",\"release_date\":\"2023-01-08T04:43:10.352998Z\",\"release_id\":\"RBRP8PMB\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.18.2; loader(s): datapack. Latest listed 10 for 1.20.1 datapack, February 2025; older 1.18.2, 1.19.2 and 1.19.3 listed. Project metadata type mod; version loader explicitly datapack only, not claimed standalone Forge/Fabric/NeoForge mod. Client optional/server required. Intended compatibility with named projects; align exact dependencies and game version, runtime untested. No listed 26.4.1 variant.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.18.2",
+      "mod_version": "6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:defK2XM3:collection:00270390164c17c118b7",
       "entity_id": "modrinth:project:defK2XM3",
       "source_id": "manual-facts-api-modrinth-com",
@@ -14309,6 +15262,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:h6BAXuvn:collection:87d4d3652d10d03506af",
+      "entity_id": "modrinth:project:h6BAXuvn",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/oSsfZYxj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Create addons\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"forge\"],\"mod_version\":\"1.2.7\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/create-storage-neo-forge/version/oSsfZYxj\",\"release_date\":\"2026-08-23T06:06:02.259086Z\",\"release_id\":\"oSsfZYxj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Requires both client and server per project metadata. NeoForge 1.21.1 release 1.3.10 published Dec30 2026; historical Forge builds must not be assumed to support that current version. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:h6BAXuvn:collection:ce04cabc212fdefb27f6",
+      "entity_id": "modrinth:project:h6BAXuvn",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-storage-neo-forge",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Create addons\",\"caveat\":\"Requires both client and server per project metadata. NeoForge 1.21.1 release 1.3.10 published Dec30 2026; historical Forge builds must not be assumed to support that current version. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1027621,\"followers\":69,\"license\":\"GPL-3.0-or-later\",\"modrinth_project_id\":\"h6BAXuvn\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ausmez/create-storage-neo-forge\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Create add-on providing storage boxes and backpacks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:h6BAXuvn:collection:e22b528123826f4ea6d9",
+      "entity_id": "modrinth:project:h6BAXuvn",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/BubcUvLc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Create addons\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.10\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/create-storage-neo-forge/version/BubcUvLc\",\"release_date\":\"2026-12-30T08:05:35.011329Z\",\"release_id\":\"BubcUvLc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Requires both client and server per project metadata. NeoForge 1.21.1 release 1.3.10 published Dec30 2026; historical Forge builds must not be assumed to support that current version. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:hMlaZH8f:collection:18e5465969e439b43ac0",
       "entity_id": "modrinth:project:hMlaZH8f",
       "source_id": "manual-facts-api-modrinth-com",
@@ -14578,6 +15570,84 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.21, 1.21.1",
       "mod_version": "neoforge-1.21.1-1.2.31",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:iiESLHPz:collection:0aece1f397668767b23d",
+      "entity_id": "modrinth:project:iiESLHPz",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/create-fresh-food",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item visuals\",\"caveat\":\"Client-required resource pack, server unsupported; metadata loader minecraft is not a Forge/NeoForge compatibility promise. No source URL listed; do not classify as a code mod or infer source reuse. Newest listing supports Minecraft 1.21.8 only. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":5056,\"followers\":25,\"license\":\"GPL-3.0-or-later\",\"modrinth_project_id\":\"iiESLHPz\",\"observed_at\":\"2026-12-30\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Resource pack add-on for Cyberia’s Fresh Food and Create, under the current title Create: Fresh Items.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:iiESLHPz:collection:606dde2c625539ba348f",
+      "entity_id": "modrinth:project:iiESLHPz",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/5oFDoCMJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.21.1\",\"category\":\"Resource packs / item visuals\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.21.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/resourcepack/create-fresh-food/version/5oFDoCMJ\",\"release_date\":\"2025-11-15T11:26:45.107847Z\",\"release_id\":\"5oFDoCMJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1, 1.21.1; loader(s): minecraft. Client-required resource pack, server unsupported; metadata loader minecraft is not a Forge/NeoForge compatibility promise. No source URL listed; do not classify as a code mod or infer source reuse. Newest listing supports Minecraft 1.21.8 only. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1, 1.21.1",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:iiESLHPz:collection:6484df8b81aee0be9833",
+      "entity_id": "modrinth:project:iiESLHPz",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iqx9mmIr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.8\",\"category\":\"Resource packs / item visuals\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.8\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/resourcepack/create-fresh-food/version/iqx9mmIr\",\"release_date\":\"2026-01-10T14:08:02.747222Z\",\"release_id\":\"iqx9mmIr\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.8; loader(s): minecraft. Client-required resource pack, server unsupported; metadata loader minecraft is not a Forge/NeoForge compatibility promise. No source URL listed; do not classify as a code mod or infer source reuse. Newest listing supports Minecraft 1.21.8 only. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.8",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:iiESLHPz:collection:8ea35f13aefbc50e8d35",
+      "entity_id": "modrinth:project:iiESLHPz",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eIBKjIar",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource packs / item visuals\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.1.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/resourcepack/create-fresh-food/version/eIBKjIar\",\"release_date\":\"2025-09-20T11:51:26.540444Z\",\"release_id\":\"eIBKjIar\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): minecraft. Client-required resource pack, server unsupported; metadata loader minecraft is not a Forge/NeoForge compatibility promise. No source URL listed; do not classify as a code mod or infer source reuse. Newest listing supports Minecraft 1.21.8 only. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ix2S0LbR:collection:3b08f43985b2c42e752b",
+      "entity_id": "modrinth:project:ix2S0LbR",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-rail-grinding",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Create addons\",\"caveat\":\"Requires both client and server per project metadata. Newest release is NeoForge 1.21.1 only; does not imply other loaders or Create versions. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":126734,\"followers\":119,\"license\":\"MIT\",\"modrinth_project_id\":\"ix2S0LbR\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/JuniKnytt/CreateRailGrinding\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Create add-on allowing players to grind train rails, inspired by action games and extreme sports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ix2S0LbR:collection:ffb47acc6ea10f66872f",
+      "entity_id": "modrinth:project:ix2S0LbR",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CXkzFrZ9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Create addons\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.2+mc1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/create-rail-grinding/version/CXkzFrZ9\",\"release_date\":\"2026-07-30T23:45:43.286706Z\",\"release_id\":\"CXkzFrZ9\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Requires both client and server per project metadata. Newest release is NeoForge 1.21.1 only; does not imply other loaders or Create versions. No listed Minecraft 26.4.1 release. Verify parent dependencies and exact game/loaders before use; runtime not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.2+mc1.21.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -15579,6 +16649,58 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.1, 26.1.1, 26.1.2, 26.2",
       "mod_version": "0.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nGFJD9cB:collection:338ad6a93c5cbe6d638c",
+      "entity_id": "modrinth:project:nGFJD9cB",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XoaVVde1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Combat compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.11.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/bettercombat-extension/version/XoaVVde1\",\"release_date\":\"2026-03-10T21:29:39.967097Z\",\"release_id\":\"XoaVVde1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric. Both sides required; public source URL, MIT. Listed latest Fabric1.21.1; no listed26.4.1. Listing metadata only; no runtime validation or user rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "2.11.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nGFJD9cB:collection:38c998a84c11a03cc3f7",
+      "entity_id": "modrinth:project:nGFJD9cB",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/bettercombat-extension",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat compatibility\",\"caveat\":\"Both sides required; public source URL, MIT. Listed latest Fabric1.21.1; no listed26.4.1. Listing metadata only; no runtime validation or user rating.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":92479,\"followers\":89,\"license\":\"MIT\",\"modrinth_project_id\":\"nGFJD9cB\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/TheRedBrain/bettercombat-extension\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Additional functionality for Better Combat.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nGFJD9cB:collection:6f1a4567ec71746dd6cd",
+      "entity_id": "modrinth:project:nGFJD9cB",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YP4U9QNo",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.11.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/bettercombat-extension/version/YP4U9QNo\",\"release_date\":\"2026-07-19T06:07:02.585162Z\",\"release_id\":\"YP4U9QNo\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Both sides required; public source URL, MIT. Listed latest Fabric1.21.1; no listed26.4.1. Listing metadata only; no runtime validation or user rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.11.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nGFJD9cB:collection:860310e60e9b026f4d5e",
+      "entity_id": "modrinth:project:nGFJD9cB",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6vi69uKj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Combat compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.4.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/bettercombat-extension/version/6vi69uKj\",\"release_date\":\"2024-12-17T16:57:49.929389Z\",\"release_id\":\"6vi69uKj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Both sides required; public source URL, MIT. Listed latest Fabric1.21.1; no listed26.4.1. Listing metadata only; no runtime validation or user rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.4.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -18365,6 +19487,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:vukREL4F:collection:2a5e55420f581a7a8c3c",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DDQtF40z",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.2-1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-wizards/version/DDQtF40z\",\"release_date\":\"2025-06-05T10:18:08.655780Z\",\"release_id\":\"DDQtF40z\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.21, 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0.2-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vukREL4F:collection:4da16b1426f6320dc3b4",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/48G7oF8p",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.2+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-wizards/version/48G7oF8p\",\"release_date\":\"2026-11-26T17:55:53.709877Z\",\"release_id\":\"48G7oF8p\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.2+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vukREL4F:collection:8b2e4c2c065d5f03b8d8",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/U73iERr4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.1+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-wizards/version/U73iERr4\",\"release_date\":\"2026-09-20T19:43:51.303514Z\",\"release_id\":\"U73iERr4\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.1+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vukREL4F:collection:b8327bf49be5fd3483ee",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/lne-wizards",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"RPG classes & progression\",\"caveat\":\"Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":142546,\"followers\":85,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"vukREL4F\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ProfessorFichte/LNE-Wizards-Add-On\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"An expansion for Loot & Explore adding wizard-themed RPG content, including structures and weapons.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vukREL4F:collection:c94f8f0a1046eb58b6af",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CGYUAAJK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.2+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-wizards/version/CGYUAAJK\",\"release_date\":\"2026-11-26T17:55:49.406755Z\",\"release_id\":\"CGYUAAJK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.2+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vukREL4F:collection:d783b28c9027bfc5adf1",
+      "entity_id": "modrinth:project:vukREL4F",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Nyf30Pqn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.2.1+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-wizards/version/Nyf30Pqn\",\"release_date\":\"2026-09-20T19:44:55.965934Z\",\"release_id\":\"Nyf30Pqn\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.1+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:wbWoo11W:collection:1261b92bacf4038870ee",
       "entity_id": "modrinth:project:wbWoo11W",
       "source_id": "manual-facts-api-modrinth-com",
@@ -18612,6 +19812,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:ysICqMga:collection:354c57e94b66ff3b3ac3",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JbuRZDHM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.2.2+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-paladins/version/JbuRZDHM\",\"release_date\":\"2026-09-20T19:44:58.561022Z\",\"release_id\":\"JbuRZDHM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ysICqMga:collection:6377060b39b4438bc78a",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/lne-paladins",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"RPG classes & progression\",\"caveat\":\"Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":134400,\"followers\":64,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"ysICqMga\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ProfessorFichte/LNE-Paladins-Add-On\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"An expansion for Loot & Explore adding paladins and priests-themed RPG content, including structures and weapons.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ysICqMga:collection:6a66cdd1baacb8e698bd",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ZC2CpZ4q",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.4-1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-paladins/version/ZC2CpZ4q\",\"release_date\":\"2025-06-05T09:38:44.931539Z\",\"release_id\":\"ZC2CpZ4q\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.21, 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0.4-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ysICqMga:collection:79ce51de8767868cfc63",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YCnJeJyA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.2+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-paladins/version/YCnJeJyA\",\"release_date\":\"2026-09-20T19:43:25.675497Z\",\"release_id\":\"YCnJeJyA\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ysICqMga:collection:b11728f1365dc6534620",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1uFKhG7x",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.1+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-paladins/version/1uFKhG7x\",\"release_date\":\"2026-11-26T17:37:21.387479Z\",\"release_id\":\"1uFKhG7x\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.1+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ysICqMga:collection:cb563bfd08e0ae9b5732",
+      "entity_id": "modrinth:project:ysICqMga",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UJgYSJ32",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"RPG classes & progression\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.1+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lne-paladins/version/UJgYSJ32\",\"release_date\":\"2026-11-26T17:39:47.850567Z\",\"release_id\":\"UJgYSJ32\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact listed game versions and loaders only; requires both client and server according to provider. Latest 1.21.1 stable variants are Fabric and NeoForge; 1.20.1 stable Forge-labelled variant explicitly lists Forge and NeoForge in provider metadata. Historical 1.21 compatibility is from a Fabric beta that also lists 1.21.1. No 26.x releases listed. All rights reserved; project links and factual metadata only; dependencies and runtime compatibility not tested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.1+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:zCh7omyG:collection:0b172c6094fe94701e9f",
       "entity_id": "modrinth:project:zCh7omyG",
       "source_id": "manual-facts-api-modrinth-com",
@@ -18712,6 +19990,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.20, 1.20.1",
       "mod_version": "1.2.1-1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:zOzXr9l5:collection:3d303640176a2767f779",
+      "entity_id": "modrinth:project:zOzXr9l5",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/better-combat-compat",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat compatibility\",\"caveat\":\"Project type mod but listed loader datapack; do not infer Fabric/Forge/NeoForge binaries from game version tags. Client optional/server required; ARR, no source URL. No listed26.4.1. Listing metadata only; no runtime validation or user rating.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":2013,\"followers\":4,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"zOzXr9l5\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Compatibility datapack for Better Combat and other mods.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:zOzXr9l5:collection:f20d65faf615c3cae3ce",
+      "entity_id": "modrinth:project:zOzXr9l5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TmUIoinJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16.5, 1.17.1, 1.18.2, 1.19.2, 1.20, 1.20.1, 1.21.1\",\"category\":\"Combat compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.16.5\",\"1.17.1\",\"1.18.2\",\"1.19.2\",\"1.20\",\"1.20.1\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"datapack\"],\"mod_version\":\"1.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/better-combat-compat/version/TmUIoinJ\",\"release_date\":\"2026-05-28T15:14:25.705690Z\",\"release_id\":\"TmUIoinJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.16.5, 1.17.1, 1.18.2, 1.19.2, 1.20, 1.20.1, 1.21.1; loader(s): datapack. Project type mod but listed loader datapack; do not infer Fabric/Forge/NeoForge binaries from game version tags. Client optional/server required; ARR, no source URL. No listed26.4.1. Listing metadata only; no runtime validation or user rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.16.5, 1.17.1, 1.18.2, 1.19.2, 1.20, 1.20.1, 1.21.1",
+      "mod_version": "1.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
