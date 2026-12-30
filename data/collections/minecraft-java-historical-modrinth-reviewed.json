@@ -14,6 +14,12 @@
   },
   "entities": [
     {
+      "id": "modrinth:project:1s5x833P",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Neruina - Ticking Entity Fixer"
+    },
+    {
       "id": "modrinth:project:2M01OLQq",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -44,10 +50,28 @@
       "name": "More Culling"
     },
     {
+      "id": "modrinth:project:5ZwdcRci",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "ImmediatelyFast"
+    },
+    {
       "id": "modrinth:project:9x4t8DlQ",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Container Indexer"
+    },
+    {
+      "id": "modrinth:project:AANobbMI",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sodium"
+    },
+    {
+      "id": "modrinth:project:Bh37bMuy",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Reese's Sodium Options"
     },
     {
       "id": "modrinth:project:DynYZEae",
@@ -68,10 +92,28 @@
       "name": "Stack to Nearby Chests"
     },
     {
+      "id": "modrinth:project:LFJf0Klb",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Chunky Extension"
+    },
+    {
+      "id": "modrinth:project:LKIcy5Yd",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "World Corruption Fixer"
+    },
+    {
       "id": "modrinth:project:LQ3K71Q1",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Dynamic FPS"
+    },
+    {
+      "id": "modrinth:project:M08ruV16",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Bobby"
     },
     {
       "id": "modrinth:project:NNAgCjsB",
@@ -90,6 +132,30 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Inventory Profiles Next"
+    },
+    {
+      "id": "modrinth:project:Orvt0mRa",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Indium"
+    },
+    {
+      "id": "modrinth:project:PtjYWJkn",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sodium Extra"
+    },
+    {
+      "id": "modrinth:project:SfMw2IZN",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Nvidium"
+    },
+    {
+      "id": "modrinth:project:TQTTVgYE",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Carpet"
     },
     {
       "id": "modrinth:project:TyCTlI4b",
@@ -116,6 +182,12 @@
       "name": "Tom's Simple Storage Mod"
     },
     {
+      "id": "modrinth:project:YL57xq9U",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Iris Shaders"
+    },
+    {
       "id": "modrinth:project:ZfQ3kTvR",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -140,16 +212,34 @@
       "name": "Storage Tracker"
     },
     {
+      "id": "modrinth:project:fALzjamp",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Chunky"
+    },
+    {
       "id": "modrinth:project:fQEb0iXm",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Krypton"
     },
     {
+      "id": "modrinth:project:g96Z4WVZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "BadOptimizations"
+    },
+    {
       "id": "modrinth:project:guitPqEi",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Storage Drawers"
+    },
+    {
+      "id": "modrinth:project:gvQqBUqZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Lithium"
     },
     {
       "id": "modrinth:project:hMlaZH8f",
@@ -164,10 +254,22 @@
       "name": "LazyDFU"
     },
     {
+      "id": "modrinth:project:l6YH9Als",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "spark"
+    },
+    {
       "id": "modrinth:project:l88Cqliw",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Craft From Chests"
+    },
+    {
+      "id": "modrinth:project:nvQ28o2i",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Datapack Load Error Fix"
     },
     {
       "id": "modrinth:project:qtRYFKf8",
@@ -182,6 +284,12 @@
       "name": "Alternate Current"
     },
     {
+      "id": "modrinth:project:uCdwusMi",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Distant Horizons"
+    },
+    {
       "id": "modrinth:project:uXXizFIs",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -189,6 +297,45 @@
     }
   ],
   "observations": [
+    {
+      "id": "modrinth:project:1s5x833P:collection:0de42089e7fff29d68ec",
+      "entity_id": "modrinth:project:1s5x833P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RlwxHw6E",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Compatibility, recovery & diagnostics\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.3.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/neruina/version/RlwxHw6E\",\"release_date\":\"2026-10-17T09:02:44.633048Z\",\"release_id\":\"RlwxHw6E\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Newest listed stable builds 3.3.5 target 26.3 Fabric and NeoForge; no 26.4.1 listed build found. Error containment is not comprehensive repair, and it may disable affected objects. Back up and test an isolated copy before use; no repair or runtime guarantees.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.3.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1s5x833P:collection:0e7a19baa40ea88e0713",
+      "entity_id": "modrinth:project:1s5x833P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/R4j8DpFN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Compatibility, recovery & diagnostics\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.3.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/neruina/version/R4j8DpFN\",\"release_date\":\"2026-10-17T09:02:43.042991Z\",\"release_id\":\"R4j8DpFN\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. Newest listed stable builds 3.3.5 target 26.3 Fabric and NeoForge; no 26.4.1 listed build found. Error containment is not comprehensive repair, and it may disable affected objects. Back up and test an isolated copy before use; no repair or runtime guarantees.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.3.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1s5x833P:collection:5c99c15d443f5b354762",
+      "entity_id": "modrinth:project:1s5x833P",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/neruina",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Compatibility, recovery & diagnostics\",\"caveat\":\"Newest listed stable builds 3.3.5 target 26.3 Fabric and NeoForge; no 26.4.1 listed build found. Error containment is not comprehensive repair, and it may disable affected objects. Back up and test an isolated copy before use; no repair or runtime guarantees.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":11535909,\"followers\":376,\"license\":\"MIT\",\"modrinth_project_id\":\"1s5x833P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/Benjamin-Norton/Neruina\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Handles ticking entity and related ticking failures to help a world remain loadable instead of repeatedly crashing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "modrinth:project:2M01OLQq:collection:45a44c3b9e87d2689c16",
       "entity_id": "modrinth:project:2M01OLQq",
@@ -372,6 +519,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:5ZwdcRci:collection:53c4929088cc3554e965",
+      "entity_id": "modrinth:project:5ZwdcRci",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DB76inz7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.18.1+26.4.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/immediatelyfast/version/DB76inz7\",\"release_date\":\"2026-12-24T14:13:06.276064Z\",\"release_id\":\"DB76inz7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.18.1+26.4.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5ZwdcRci:collection:77c3fba405e096d6199b",
+      "entity_id": "modrinth:project:5ZwdcRci",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/GtDsDnUe",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.15.5+26.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/immediatelyfast/version/GtDsDnUe\",\"release_date\":\"2026-12-27T23:56:40.729256Z\",\"release_id\":\"GtDsDnUe\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): neoforge. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.15.5+26.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:5ZwdcRci:collection:ba63c6b65dbeba7a14a8",
+      "entity_id": "modrinth:project:5ZwdcRci",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/immediatelyfast",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":149409418,\"followers\":12420,\"license\":\"LGPL-3.0-or-later\",\"modrinth_project_id\":\"5ZwdcRci\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client rendering optimizations focused on immediate-mode drawing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:9x4t8DlQ:collection:11a7a5f08a28ff0c7cf2",
       "entity_id": "modrinth:project:9x4t8DlQ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -394,6 +580,84 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AANobbMI:collection:2faa48c3adc7e7a9d650",
+      "entity_id": "modrinth:project:AANobbMI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/dlZOrj9H",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LicenseRef-Polyform-Shield-1.0.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.4-0.9.4-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sodium/version/dlZOrj9H\",\"release_date\":\"2026-12-08T17:00:48.267685Z\",\"release_id\":\"dlZOrj9H\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-0.9.4-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AANobbMI:collection:3e8126c01fe94fa93cd5",
+      "entity_id": "modrinth:project:AANobbMI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Q5eO2uNw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LicenseRef-Polyform-Shield-1.0.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.4-0.9.4-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sodium/version/Q5eO2uNw\",\"release_date\":\"2026-12-08T17:00:48.347208Z\",\"release_id\":\"Q5eO2uNw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-0.9.4-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:AANobbMI:collection:b9586d4aec68fef4f23f",
+      "entity_id": "modrinth:project:AANobbMI",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/sodium",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":271971707,\"followers\":44212,\"license\":\"LicenseRef-Polyform-Shield-1.0.0\",\"modrinth_project_id\":\"AANobbMI\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/CaffeineMC/sodium\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client rendering-engine optimization intended to improve framerate and reduce rendering overhead.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Bh37bMuy:collection:26dd29ea21b8bfa4f172",
+      "entity_id": "modrinth:project:Bh37bMuy",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jLDjAA5K",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.4-2.2.9+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/reeses-sodium-options/version/jLDjAA5K\",\"release_date\":\"2026-12-09T09:12:12.838332Z\",\"release_id\":\"jLDjAA5K\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-2.2.9+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Bh37bMuy:collection:4f4cf7fb54b44609a08b",
+      "entity_id": "modrinth:project:Bh37bMuy",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/reeses-sodium-options",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":94394427,\"followers\":9211,\"license\":\"MIT\",\"modrinth_project_id\":\"Bh37bMuy\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/FlashyReese/reeses-sodium-options\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Reorganizes Sodium’s video settings interface for more accessible configuration.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Bh37bMuy:collection:894b25d46bbb0a456e7e",
+      "entity_id": "modrinth:project:Bh37bMuy",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Yswi3f0r",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.4-2.2.9+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/reeses-sodium-options/version/Yswi3f0r\",\"release_date\":\"2026-12-09T09:12:20.641160Z\",\"release_id\":\"Yswi3f0r\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-2.2.9+fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -476,6 +740,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:LFJf0Klb:collection:0969891330bef077b6e4",
+      "entity_id": "modrinth:project:LFJf0Klb",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/KPyfMsUs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky-extension/version/KPyfMsUs\",\"release_date\":\"2026-06-13T07:02:49.418317Z\",\"release_id\":\"KPyfMsUs\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): fabric. Requires Chunky and CodxLib. Modrinth explicitly lists no 26.4.1 version; newest builds target 26.1 through 26.1.2 only. Source URL is null in project metadata; the linked issue tracker is not a verified source-code license. Admin controls run server-side; GUI is client-side per description despite provider client_side=unsupported. Do not infer zero lag or compatibility with every loader from project-level tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:LFJf0Klb:collection:11aa78239ad92cb3c58f",
+      "entity_id": "modrinth:project:LFJf0Klb",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/mL4irCqG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky-extension/version/mL4irCqG\",\"release_date\":\"2026-06-13T07:01:34.114694Z\",\"release_id\":\"mL4irCqG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): neoforge. Requires Chunky and CodxLib. Modrinth explicitly lists no 26.4.1 version; newest builds target 26.1 through 26.1.2 only. Source URL is null in project metadata; the linked issue tracker is not a verified source-code license. Admin controls run server-side; GUI is client-side per description despite provider client_side=unsupported. Do not infer zero lag or compatibility with every loader from project-level tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:LFJf0Klb:collection:14e5fb49b33ea11aa687",
+      "entity_id": "modrinth:project:LFJf0Klb",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/chunky-extension",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Requires Chunky and CodxLib. Modrinth explicitly lists no 26.4.1 version; newest builds target 26.1 through 26.1.2 only. Source URL is null in project metadata; the linked issue tracker is not a verified source-code license. Admin controls run server-side; GUI is client-side per description despite provider client_side=unsupported. Do not infer zero lag or compatibility with every loader from project-level tags.\",\"client_side\":\"unsupported\",\"completeness\":\"partial\",\"downloads\":47909,\"followers\":58,\"license\":\"MIT\",\"modrinth_project_id\":\"LFJf0Klb\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Server-side companion that pauses Chunky world pregeneration when players join and resumes it when the server empties; optional schedule and management interface.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:LFJf0Klb:collection:4c29f5ef5559eb3a05a6",
+      "entity_id": "modrinth:project:LFJf0Klb",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/22eMprsj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky-extension/version/22eMprsj\",\"release_date\":\"2026-06-13T07:02:22.740965Z\",\"release_id\":\"22eMprsj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): forge. Requires Chunky and CodxLib. Modrinth explicitly lists no 26.4.1 version; newest builds target 26.1 through 26.1.2 only. Source URL is null in project metadata; the linked issue tracker is not a verified source-code license. Admin controls run server-side; GUI is client-side per description despite provider client_side=unsupported. Do not infer zero lag or compatibility with every loader from project-level tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:LKIcy5Yd:collection:13c83eefe91f28648a93",
+      "entity_id": "modrinth:project:LKIcy5Yd",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/world-corruption-fixer",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Compatibility, recovery & diagnostics\",\"caveat\":\"Only one listed build: 0.1 for Forge 1.20.1, server required and client unsupported. No 26.4.1 listed build found; no public source URL and all rights reserved. No audit or runtime verification; never assume it can recover arbitrary damage. Back up and test an isolated copy.\",\"client_side\":\"unsupported\",\"completeness\":\"partial\",\"downloads\":1163,\"followers\":4,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"LKIcy5Yd\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Server-side utility intended to address selected damaged saves after missing mods or other issues.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:LKIcy5Yd:collection:6f452ff863e962ee5adc",
+      "entity_id": "modrinth:project:LKIcy5Yd",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/olVoQNd8",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Compatibility, recovery & diagnostics\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"0.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/world-corruption-fixer/version/olVoQNd8\",\"release_date\":\"2026-05-12T22:06:27.669708Z\",\"release_id\":\"olVoQNd8\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Only one listed build: 0.1 for Forge 1.20.1, server required and client unsupported. No 26.4.1 listed build found; no public source URL and all rights reserved. No audit or runtime verification; never assume it can recover arbitrary damage. Back up and test an isolated copy.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:LQ3K71Q1:collection:284d95dfa4b5af1a2eeb",
       "entity_id": "modrinth:project:LQ3K71Q1",
       "source_id": "manual-facts-modrinth-com",
@@ -498,6 +840,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.4, 26.4.1",
       "mod_version": "3.11.12",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:M08ruV16:collection:432404b913f720646615",
+      "entity_id": "modrinth:project:M08ruV16",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/bobby",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Normally only shows already-received chunks unless a local fallback world is configured; cached terrain need not be current server state. Latest release lists MC26.4 Fabric only; no 26.4.1 support implied. No runtime testing.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":22919089,\"followers\":5949,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"M08ruV16\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/Johni0702/bobby\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side persistent cache of previously server-supplied chunks, rendering them beyond the current multiplayer view distance.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:M08ruV16:collection:54d114a6949498f53487",
+      "entity_id": "modrinth:project:M08ruV16",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/GTkE8HNk",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"5.2.18+mc26.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/bobby/version/GTkE8HNk\",\"release_date\":\"2026-12-12T17:52:23.639911Z\",\"release_id\":\"GTkE8HNk\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4; loader(s): fabric. Normally only shows already-received chunks unless a local fallback world is configured; cached terrain need not be current server state. Latest release lists MC26.4 Fabric only; no 26.4.1 support implied. No runtime testing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "5.2.18+mc26.4",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1100,6 +1468,136 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:Orvt0mRa:collection:0c59872c5cf861bdf0b7",
+      "entity_id": "modrinth:project:Orvt0mRa",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nQHYSjxO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.20.5, 1.20.6\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.20.5\",\"1.20.6\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"1.0.36+mc1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/indium/version/nQHYSjxO\",\"release_date\":\"2025-02-25T22:48:55.052967Z\",\"release_id\":\"nQHYSjxO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1, 1.20.5, 1.20.6; loader(s): fabric, quilt. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated. No listed version for Minecraft 26.4.1. Historically required for Fabric Rendering API compatibility with Sodium below 0.6, not needed by newer Sodium releases with rendering API support; do not install blindly.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1, 1.20.5, 1.20.6",
+      "mod_version": "1.0.36+mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:Orvt0mRa:collection:6ff54fe1bb6693bfd8eb",
+      "entity_id": "modrinth:project:Orvt0mRa",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/indium",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated. No listed version for Minecraft 26.4.1. Historically required for Fabric Rendering API compatibility with Sodium below 0.6, not needed by newer Sodium releases with rendering API support; do not install blindly.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":46956464,\"followers\":8882,\"license\":\"Apache-2.0\",\"modrinth_project_id\":\"Orvt0mRa\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Fabric Rendering API support for older Sodium releases.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:PtjYWJkn:collection:6735ca1427c366e3101a",
+      "entity_id": "modrinth:project:PtjYWJkn",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/sodium-extra",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":115511925,\"followers\":14237,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"PtjYWJkn\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/FlashyReese/sodium-extra-fabric\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Extends Sodium with additional rendering, graphics and quality-of-life options.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:PtjYWJkn:collection:700bd0a6de9ea87ba6a0",
+      "entity_id": "modrinth:project:PtjYWJkn",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tYzJ2H4y",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.4.1-0.9.10+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sodium-extra/version/tYzJ2H4y\",\"release_date\":\"2026-12-18T01:57:57.594028Z\",\"release_id\":\"tYzJ2H4y\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): fabric. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "mc26.4.1-0.9.10+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:PtjYWJkn:collection:f13592f88b2592529a4b",
+      "entity_id": "modrinth:project:PtjYWJkn",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OBGq7grV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.4.1-0.9.10+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sodium-extra/version/OBGq7grV\",\"release_date\":\"2026-12-18T01:57:51.052109Z\",\"release_id\":\"OBGq7grV\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. Client/server and exact loader/game version compatibility must follow the project and version API. Minecraft 26.4.1 listed builds were found; distinguish prerelease from stable. No runtime, FPS or compatibility beyond publisher metadata verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "mc26.4.1-0.9.10+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SfMw2IZN:collection:257b8a5568491952e557",
+      "entity_id": "modrinth:project:SfMw2IZN",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qDDFeBv2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.4.4-beta9-26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/nvidium/version/qDDFeBv2\",\"release_date\":\"2026-12-23T17:17:36.949836Z\",\"release_id\":\"qDDFeBv2\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 26.3; loader(s): fabric. Requires compatible NVIDIA Turing-or-newer GPU and Sodium; disables on non-NVIDIA hardware or when Iris shaders are active. Latest 26.3 build is beta, stable release targets 1.21/1.21.1. Uncommon shader extensions can lead to crashes; no runtime test or FPS claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "0.4.4-beta9-26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SfMw2IZN:collection:3c54dd7f401d3bf2d6f3",
+      "entity_id": "modrinth:project:SfMw2IZN",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/3L83QwKZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/nvidium/version/3L83QwKZ\",\"release_date\":\"2024-09-03T14:46:04.720980Z\",\"release_id\":\"3L83QwKZ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric, quilt. Requires compatible NVIDIA Turing-or-newer GPU and Sodium; disables on non-NVIDIA hardware or when Iris shaders are active. Latest 26.3 build is beta, stable release targets 1.21/1.21.1. Uncommon shader extensions can lead to crashes; no runtime test or FPS claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SfMw2IZN:collection:e694d906a930dd34cd59",
+      "entity_id": "modrinth:project:SfMw2IZN",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/nvidium",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Requires compatible NVIDIA Turing-or-newer GPU and Sodium; disables on non-NVIDIA hardware or when Iris shaders are active. Latest 26.3 build is beta, stable release targets 1.21/1.21.1. Uncommon shader extensions can lead to crashes; no runtime test or FPS claim.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":7798760,\"followers\":5714,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"SfMw2IZN\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/MCRcortex/nvidium\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Alternative Sodium rendering backend that uses NVIDIA mesh shaders for GPU-driven terrain visibility and geometry rendering.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TQTTVgYE:collection:ce364f952ba81327d7bd",
+      "entity_id": "modrinth:project:TQTTVgYE",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/carpet",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Fabric only in project and exact newest release metadata. Optional gameplay rules intentionally change vanilla mechanics; do not classify as a behavior-neutral or universally faster optimization. Server required, client optional; no runtime test performed.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":12504269,\"followers\":2810,\"license\":\"MIT\",\"modrinth_project_id\":\"TQTTVgYE\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/gnembon/fabric-carpet\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Technical Minecraft Java toolkit for tick control, farm measurement, live server metrics, configurable game mechanics and Scarpet scripting.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TQTTVgYE:collection:e5454168863eeed3ffd4",
+      "entity_id": "modrinth:project:TQTTVgYE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/3vL3AIxh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/carpet/version/3vL3AIxh\",\"release_date\":\"2026-12-19T17:10:53.188744Z\",\"release_id\":\"3vL3AIxh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric. Fabric only in project and exact newest release metadata. Optional gameplay rules intentionally change vanilla mechanics; do not classify as a behavior-neutral or universally faster optimization. Server required, client optional; no runtime test performed.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:TyCTlI4b:collection:27255cf5d11bd0ce0acc",
       "entity_id": "modrinth:project:TyCTlI4b",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1256,6 +1754,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:YL57xq9U:collection:2d94e83dee5d3933cf3c",
+      "entity_id": "modrinth:project:YL57xq9U",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/iris",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":207227278,\"followers\":31776,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"YL57xq9U\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Shader rendering support for Minecraft Java, designed for compatibility with the Sodium optimization mod.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:YL57xq9U:collection:c2f88da232d9e377b7eb",
+      "entity_id": "modrinth:project:YL57xq9U",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/dTgx1HLS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.12.5+26.4.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/iris/version/dTgx1HLS\",\"release_date\":\"2026-12-17T20:42:59.637358Z\",\"release_id\":\"dTgx1HLS\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; metadata only, not runtime validated.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.12.5+26.4.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:ZfQ3kTvR:collection:9f18b93102d2cb031838",
       "entity_id": "modrinth:project:ZfQ3kTvR",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1386,6 +1910,97 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:fALzjamp:collection:18e3a0ceae4685df08bc",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/chunky",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":22060791,\"followers\":6845,\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"fALzjamp\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/pop4959/Chunky\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Pre-generates selected world regions ahead of exploration; multiple concurrent tasks, resumable progress and configurable region shapes. Supports modded hosts and server-plugin platforms.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:45905f5d6afcacfa7183",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OHR5NWjD",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\",\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"folia\",\"paper\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/OHR5NWjD\",\"release_date\":\"2026-12-18T23:24:53.602969Z\",\"release_id\":\"OHR5NWjD\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1; loader(s): folia, paper. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:561968fa14c0bc9c97ae",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/3RAgpnFf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/3RAgpnFf\",\"release_date\":\"2026-12-18T23:24:55.285806Z\",\"release_id\":\"3RAgpnFf\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:63027796ac1e6471fcdb",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jtCvQEKO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"1.21.10\",\"1.21.11\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\",\"26.4\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"sponge\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/jtCvQEKO\",\"release_date\":\"2026-12-18T23:24:52.343113Z\",\"release_id\":\"jtCvQEKO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4; loader(s): sponge. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:a32a51cb3d2621650219",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/bxJB76HB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/bxJB76HB\",\"release_date\":\"2026-12-18T23:24:56.031868Z\",\"release_id\":\"bxJB76HB\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:dd234d939348c5e60d55",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/WdqKNJqZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/WdqKNJqZ\",\"release_date\":\"2026-12-18T23:24:54.508401Z\",\"release_id\":\"WdqKNJqZ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): forge. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fALzjamp:collection:e1725d298b1d05d696b9",
+      "entity_id": "modrinth:project:fALzjamp",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/5DNJikGG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\",\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"bukkit\",\"spigot\"],\"mod_version\":\"1.5.123\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chunky/version/5DNJikGG\",\"release_date\":\"2026-12-18T23:24:53.077773Z\",\"release_id\":\"5DNJikGG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1; loader(s): bukkit, spigot. Pre-generation moves the cost of terrain creation to a preparatory task; it consumes CPU/disk and can temporarily affect TPS. Estimate disk usage and back up worlds; admin permission needed on dedicated servers, and trim deletes chunks. Latest Sponge artifact tags only through 26.4, not 26.4.1; other listed platform artifacts explicitly include 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1",
+      "mod_version": "1.5.123",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:fQEb0iXm:collection:6972f9239cdd3de0d6d1",
       "entity_id": "modrinth:project:fQEb0iXm",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1405,6 +2020,32 @@
       "source_url": "https://modrinth.com/mod/krypton",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Feature-stable, best-effort maintenance; tuned for Linux, not a generic FPS optimizer and no cross-mod compatibility or benchmark guarantee. Verify platform, game build and exact mod combination.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":48223434,\"followers\":5969,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"fQEb0iXm\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/astei/krypton\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Fabric networking optimization layer derived from Velocity and Tuinity; tuned Netty handlers, packet serialization and flush consolidation can reduce network-related CPU/memory overhead.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:a8fdab43383369d1d2c4",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Yvs8Kmgr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\",\"26.4\",\"26.4.1\"],\"license\":\"ISC\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.0.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/badoptimizations/version/Yvs8Kmgr\",\"release_date\":\"2026-12-08T22:36:57.097604Z\",\"release_id\":\"Yvs8Kmgr\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1; loader(s): fabric, neoforge. Not a server mod or broad rendering replacement. The author reports modest FPS improvement on an i7-12700/RTX3060/4 GB allocation with Fabulously Optimized, not a universal result. Latest 3.0.3 fixes Puzzles Lib compatibility but its current-build artifact lists 26.4 rather than 26.4.1. Exact 26.4.1 tagged stable artifact is 3.0.2 (Fabric/NeoForge).\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4, 26.4.1",
+      "mod_version": "3.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:g96Z4WVZ:collection:f15fc43aa997022ce8d5",
+      "entity_id": "modrinth:project:g96Z4WVZ",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/badoptimizations",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Not a server mod or broad rendering replacement. The author reports modest FPS improvement on an i7-12700/RTX3060/4 GB allocation with Fabulously Optimized, not a universal result. Latest 3.0.3 fixes Puzzles Lib compatibility but its current-build artifact lists 26.4 rather than 26.4.1. Exact 26.4.1 tagged stable artifact is 3.0.2 (Fabric/NeoForge).\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":52444403,\"followers\":3717,\"license\":\"ISC\",\"modrinth_project_id\":\"g96Z4WVZ\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/imthosea/BadOptimizations/\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side collection of configurable micro-optimizations for game logic, including cached lightmap updates and conditional debug processing; older game builds also benefit from sky-color caching.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -1434,6 +2075,45 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:gvQqBUqZ:collection:0301fa1c54ae31a06d0d",
+      "entity_id": "modrinth:project:gvQqBUqZ",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/lithium",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Use exact version/loader builds; latest Fabric-tagged artifact also explicitly lists Quilt, and NeoForge is separate. Patch options can disable incompatible transformations; no real-world benchmark or universal compatibility was verified here.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":156538786,\"followers\":24984,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"gvQqBUqZ\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/caffeinemc/lithium-fabric\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"General Minecraft game-logic optimizer for physics, mob AI and block ticking, designed to retain vanilla gameplay. Helps integrated singleplayer and dedicated servers, independent client/server installation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:gvQqBUqZ:collection:69ce946db471f4fff7f0",
+      "entity_id": "modrinth:project:gvQqBUqZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8yeb3Imo",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"mc26.4-0.27.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lithium/version/8yeb3Imo\",\"release_date\":\"2026-12-17T17:37:09.070141Z\",\"release_id\":\"8yeb3Imo\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric, quilt. Use exact version/loader builds; latest Fabric-tagged artifact also explicitly lists Quilt, and NeoForge is separate. Patch options can disable incompatible transformations; no real-world benchmark or universal compatibility was verified here.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-0.27.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:gvQqBUqZ:collection:d7d1093c99f5fe7826b0",
+      "entity_id": "modrinth:project:gvQqBUqZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pdf2OfgE",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.4-0.27.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/lithium/version/pdf2OfgE\",\"release_date\":\"2026-12-17T17:37:09.070983Z\",\"release_id\":\"pdf2OfgE\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Use exact version/loader builds; latest Fabric-tagged artifact also explicitly lists Quilt, and NeoForge is separate. Patch options can disable incompatible transformations; no real-world benchmark or universal compatibility was verified here.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "mc26.4-0.27.1-neoforge",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1516,6 +2196,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:l6YH9Als:collection:09347618aa4d10873e2c",
+      "entity_id": "modrinth:project:l6YH9Als",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1bRKZYj3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.10.203-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/spark/version/1bRKZYj3\",\"release_date\":\"2026-12-23T21:05:11.868178Z\",\"release_id\":\"1bRKZYj3\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. A diagnostic profiler, not an automatic FPS or TPS optimization. Online viewer reports and heap dumps may contain sensitive runtime information; only share intentionally. The 26.4.1 artifacts are NeoForge, Fabric and Forge; Quilt appears in overall project platform history but not current-release tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "1.10.203-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:l6YH9Als:collection:37cc4f4e8df4174aad60",
+      "entity_id": "modrinth:project:l6YH9Als",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/egALR6IK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.10.203-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/spark/version/egALR6IK\",\"release_date\":\"2026-12-23T21:04:41.008699Z\",\"release_id\":\"egALR6IK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): forge. A diagnostic profiler, not an automatic FPS or TPS optimization. Online viewer reports and heap dumps may contain sensitive runtime information; only share intentionally. The 26.4.1 artifacts are NeoForge, Fabric and Forge; Quilt appears in overall project platform history but not current-release tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.10.203-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:l6YH9Als:collection:6a3cffecb8a215665039",
+      "entity_id": "modrinth:project:l6YH9Als",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/spark",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"A diagnostic profiler, not an automatic FPS or TPS optimization. Online viewer reports and heap dumps may contain sensitive runtime information; only share intentionally. The 26.4.1 artifacts are NeoForge, Fabric and Forge; Quilt appears in overall project platform history but not current-release tags.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":26131402,\"followers\":2281,\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"l6YH9Als\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/lucko/spark\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Sampling profiler, heap inspection and garbage-collection monitoring plus tick, CPU and memory health reporting for diagnosing client and server performance.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:l6YH9Als:collection:f87fa595dc81fb77d681",
+      "entity_id": "modrinth:project:l6YH9Als",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/oFdLOql0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.10.203-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/spark/version/oFdLOql0\",\"release_date\":\"2026-12-23T21:04:56.172299Z\",\"release_id\":\"oFdLOql0\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. A diagnostic profiler, not an automatic FPS or TPS optimization. Online viewer reports and heap dumps may contain sensitive runtime information; only share intentionally. The 26.4.1 artifacts are NeoForge, Fabric and Forge; Quilt appears in overall project platform history but not current-release tags.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.10.203-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:l88Cqliw:collection:972186122cd95f274529",
       "entity_id": "modrinth:project:l88Cqliw",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1535,6 +2267,32 @@
       "source_url": "https://modrinth.com/mod/craft-from-chests",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Both client and server required; manual grid crafting unchanged; listed versions 1.21.1–1.21.11 despite description naming 1.21.1; no source URL; All Rights Reserved; no runtime test. Metadata and links only; not asset or source reuse.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":2036,\"followers\":7,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"l88Cqliw\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Fabric mod that lets a crafting table recipe book consume ingredients from nearby inventories, including chests, barrels and placed shulker boxes. Author lists ±15 horizontal blocks and ±5 vertical.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nvQ28o2i:collection:0ca2515ed06778ab95f8",
+      "entity_id": "modrinth:project:nvQ28o2i",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ySOaoEWb",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.6, 1.21.7\",\"category\":\"Compatibility, recovery & diagnostics\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.6\",\"1.21.7\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/datapack-load-error-fix/version/ySOaoEWb\",\"release_date\":\"2026-02-15T15:33:31.638391Z\",\"release_id\":\"ySOaoEWb\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.6, 1.21.7; loader(s): forge. Client required and server unsupported in project metadata. Latest listed stable 2.0.1 targets Forge versions through 1.21.7; no 26.4.1 listed build found. Back up and test an isolated copy; recovering missing content or all save errors is not guaranteed. No runtime verification.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.6, 1.21.7",
+      "mod_version": "2.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nvQ28o2i:collection:cf2096f4018bcc3d5ae6",
+      "entity_id": "modrinth:project:nvQ28o2i",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/datapack-load-error-fix",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Compatibility, recovery & diagnostics\",\"caveat\":\"Client required and server unsupported in project metadata. Latest listed stable 2.0.1 targets Forge versions through 1.21.7; no 26.4.1 listed build found. Back up and test an isolated copy; recovering missing content or all save errors is not guaranteed. No runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":424547,\"followers\":25,\"license\":\"MIT\",\"modrinth_project_id\":\"nvQ28o2i\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/dreamforSh/datapackloaderrorfix\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Utility targeting selected world-load failures following removal of mods or data packs.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -1590,6 +2348,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.4.1, 26.4",
       "mod_version": "neoforge-mc26.4-1.9.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:uCdwusMi:collection:0e7633a9be45652b260b",
+      "entity_id": "modrinth:project:uCdwusMi",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/distanthorizons",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Shader packs require explicit compatibility, and distant generation can incur CPU, RAM and storage cost; no universal no-performance-cost claim. Latest exact release supports 26.4/26.4.1 Fabric and NeoForge; no runtime QA.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":40615807,\"followers\":15218,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"uCdwusMi\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Extends visible world distance using reduced-detail terrain beyond normal chunk render distance; supports client caching and optional shared server LOD data.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:uCdwusMi:collection:76812bd0bb6c22a373f2",
+      "entity_id": "modrinth:project:uCdwusMi",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/uKIztHql",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Performance & optimization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"3.5.0-26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/distanthorizons/version/uKIztHql\",\"release_date\":\"2026-12-24T04:53:40.354362Z\",\"release_id\":\"uKIztHql\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric, neoforge. Shader packs require explicit compatibility, and distant generation can incur CPU, RAM and storage cost; no universal no-performance-cost claim. Latest exact release supports 26.4/26.4.1 Fabric and NeoForge; no runtime QA.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "3.5.0-26.4.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
