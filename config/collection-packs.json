@@ -290,7 +290,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "95d91303f56571583c1e76f81ec43114b59c3c6439ae762bbcb137903ad0b1da",
+      "sha256_lf": "00bd9a1a7f67f559b58250c3abc3db674d03753bcce8b0c6c788a578056a66b8",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -608,7 +608,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "0e44fd7ffa317e41176a69817878cc015dc36c3d9357448adf803ee8ddcf38a0",
+      "sha256_lf": "20963e0220e9287b4bde2c3c4d041dc614b36113471d88dd9f6468e8efeb27b8",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

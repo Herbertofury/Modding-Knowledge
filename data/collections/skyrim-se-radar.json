@@ -1,6 +1,6 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Reviewed public daily Skyrim release and page-level factual observations; UTC cutoff explicitly distinguished, no game-tested claims.",
+  "scope": "Reviewed public per-game release facts, exact compatible labels and dated source evidence.",
   "games": {
     "skyrim-se": "Skyrim Special Edition"
   },
@@ -82,6 +82,12 @@
       "name": "Conjuration Limit Fix"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:142993",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Become High King of Skyrim TNG"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:148123",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -104,6 +110,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Disabled Reference Integrity Fix (SKSE)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:179371",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "HDR - Community Shaders"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:182536",
@@ -140,6 +152,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Khajiit Ears HDT SMP"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:199801",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Open World"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:200726",
@@ -272,6 +290,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "FSMP - Faster HDT-SMP"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:91192",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Perk Entry Point Extender"
     }
   ],
   "observations": [
@@ -445,6 +469,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:142993:collection:768d69b86db0dbfa8160",
+      "entity_id": "nexus:skyrimspecialedition:mod:142993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/142993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay / quests and world\",\"caveat\":\"Official Nexus main display Dec30 10:28AM, patch10:29AM timezone unconfirmed. V2 author save-safe;1.5 users need new save; SKSE64 and SkyUI required, Magelight only for custom UI; optional Backported Extended ESL Support for prior 1.6.1130 if missing Argonian. Exact runtime not confirmed.\",\"completeness\":\"partial\",\"mod_version\":\"2.3.3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official Nexus Files displayed date/time; timezone not verified\",\"release_id\":\"871972\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Main file871972 2.9GB and incremental871973 2.6MB for existing 2.3.2 only. Corrects weekly mine income after hiring overseer (excludes fourth miner, zero MCM/treasury income, existing-save initialization) and six Thane AI packages destinations/one sleep schedule; restores missing Magelight folder.\",\"update_release_id\":\"871973\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.3.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:148123:collection:112aee1f688dd1d8eed7",
       "entity_id": "nexus:skyrimspecialedition:mod:148123",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -506,6 +543,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "1.7.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:179371:collection:0b8203b27015e399620a",
+      "entity_id": "nexus:skyrimspecialedition:mod:179371",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/179371",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics / Community Shaders\",\"caveat\":\"Official main file871859 5KB Dec30 8:50AM display timezone not verified. Module needs matching Community Shaders core; exact runtime and FPS untested. Core tagged2.2.1 previously lists HDR1.3.2; verify matching core before update.\",\"completeness\":\"partial\",\"mod_version\":\"1.3.3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/community-shaders/skyrim-community-shaders/pull/3681\"],\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official Nexus Files displayed date/time; timezone not verified\",\"release_id\":\"871859\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Fixes halos in magic-menu previews (upstream #3681).\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -575,6 +625,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:197945:collection:72a8b8ddbe586bf554ac",
+      "entity_id": "nexus:skyrimspecialedition:mod:197945",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/197945",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Animation / behavior integration\",\"caveat\":\"Official main file871783 1.9MB Dec30 8:10AM display timezone unconfirmed. Earlier public developer post requires SKSE64, matching Address Library, tested1.6.1170, no VR; 1.2.6 precise runtime not independently retested.\",\"completeness\":\"partial\",\"mod_version\":\"1.2.6\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/skypia0147-dev/Animation-Injector\",\"https://www.patreon.com/SmoothAanimation/posts/animation-174411908\"],\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official Nexus Files displayed date/time; timezone not verified\",\"release_id\":\"871783\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Adds input triggers for charged attacks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:197945:collection:a7c730480400380ba5aa",
       "entity_id": "nexus:skyrimspecialedition:mod:197945",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -597,6 +660,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:199801:collection:7ff2f0319ddf7477296c",
+      "entity_id": "nexus:skyrimspecialedition:mod:199801",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/199801",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Immersion / seamless interiors\",\"caveat\":\"Official main871812 49.7MB Dec30 8:39AM displayed timezone not verified. Author supports 1.5.97+ GOG/Steam; Address Library required; Faster Objects recommended, SKSE Menu Framework optional; exact CS1.9.1/2.1.5, Bottled2.0.19, Open Shaders2.29.0 replacements only, Vanilla/ENB. Author source perf sample not release attribution, no independent runtime or whole-FPS proof.\",\"completeness\":\"partial\",\"mod_version\":\"0.21.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/OneManMonkeySquad/SeamlessSkyrim/blob/main/CHANGELOG.md\"],\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official Nexus Files displayed date/time; timezone not verified\",\"release_id\":\"871812\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Fixes flooded-room pursuit, floor-height transitions, three climbed entrances retain load screens and Fort Sungard exterior entry; CS2.1.5 haze viewed indoors, ambient river/fire sounds across doors, distant assets/shadow lamps and manually closable open doors.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.21.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -987,6 +1063,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "4.2.0-beta.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:91192:collection:96ea520a5aec253b8488",
+      "entity_id": "nexus:skyrimspecialedition:mod:91192",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/91192",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"SKSE / perk framework\",\"caveat\":\"Official main871934 8.7MB Dec30 9:54AM displayed timezone not verified; SKSE64 + Address Library required, Actor Value Generator/Lexicon optional for EPValue features, ApplyXSpell Scrambled Bugs multiple-return caveat. Exact DLL runtime matrix not established; older Aug30 source fixed1.5.97 CTD, no attribution to latest.\",\"completeness\":\"partial\",\"mod_version\":\"2.3.7.2\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official Nexus Files displayed date/time; timezone not verified\",\"release_id\":\"871934\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Updates CommonLib to correct Papyrus registration and recompiles for the new Lexicon interface.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.3.7.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
