@@ -218,6 +218,12 @@
       "name": "Enhanced Celestials 2: Default Lunar Events"
     },
     {
+      "id": "modrinth:project:1BHIIm4m",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Archers Expansion (RPG Series Plus)"
+    },
+    {
       "id": "modrinth:project:1DWmBJVA",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -278,6 +284,12 @@
       "name": "Ksyxis"
     },
     {
+      "id": "modrinth:project:2ocGk7mG",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Celestisynth"
+    },
+    {
       "id": "modrinth:project:2qHcm09P",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -288,6 +300,18 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Enhanced Celestials"
+    },
+    {
+      "id": "modrinth:project:2w0WhrXg",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Black Moon 2"
+    },
+    {
+      "id": "modrinth:project:345m3fxN",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Chaos Moon 2"
     },
     {
       "id": "modrinth:project:3BeIrqZR",
@@ -512,6 +536,12 @@
       "name": "Inventory Essentials"
     },
     {
+      "id": "modrinth:project:BpfiXMaS",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Biomantic Delight"
+    },
+    {
       "id": "modrinth:project:C1MoWQlb",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -522,6 +552,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Paxi"
+    },
+    {
+      "id": "modrinth:project:DDABG1SW",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Menagerie: Earth Mob Variants and More!"
     },
     {
       "id": "modrinth:project:DfxVkOAO",
@@ -618,6 +654,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Paladins & Priests (RPG Series)"
+    },
+    {
+      "id": "modrinth:project:GaNoWOiY",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Beyond Parity"
     },
     {
       "id": "modrinth:project:GcWjdA9I",
@@ -722,6 +764,12 @@
       "name": "Delightful"
     },
     {
+      "id": "modrinth:project:K0AkAin6",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Client Sort"
+    },
+    {
       "id": "modrinth:project:K3yHebFL",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -792,6 +840,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Axiom"
+    },
+    {
+      "id": "modrinth:project:NFH3IgXC",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Biome Cows"
     },
     {
       "id": "modrinth:project:NNAgCjsB",
@@ -902,6 +956,24 @@
       "name": "Archers (RPG Series)"
     },
     {
+      "id": "modrinth:project:QrVtl1dM",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Nice Mob Variants"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Core Companion - AI Player"
+    },
+    {
+      "id": "modrinth:project:S1u5j9dB",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Acolyte"
+    },
+    {
       "id": "modrinth:project:Sb5mtr2w",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -912,6 +984,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Nvidium"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Craft Spawn Eggs"
     },
     {
       "id": "modrinth:project:TKB6INcv",
@@ -944,6 +1022,12 @@
       "name": "MiniHUD"
     },
     {
+      "id": "modrinth:project:UPHTQ3on",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "ModelApplier"
+    },
+    {
       "id": "modrinth:project:UoLAbzII",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -966,6 +1050,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Inventory Tabs"
+    },
+    {
+      "id": "modrinth:project:VEFhu3Ox",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Baby Horde Moon 2"
     },
     {
       "id": "modrinth:project:VIWS5Sb5",
@@ -1040,6 +1130,12 @@
       "name": "Spell Engine"
     },
     {
+      "id": "modrinth:project:XxFP0BZI",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Mob Tweaks"
+    },
+    {
       "id": "modrinth:project:YL57xq9U",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1056,6 +1152,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Proximity Crafting"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Craftable Creatures Evolution"
     },
     {
       "id": "modrinth:project:ZbFzEauY",
@@ -1196,6 +1298,12 @@
       "name": "Tide 2"
     },
     {
+      "id": "modrinth:project:doNucsNZ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Earth Animals"
+    },
+    {
       "id": "modrinth:project:ebWKQV3p",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1224,6 +1332,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Amethyst Imbuement"
+    },
+    {
+      "id": "modrinth:project:fZ324GMc",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Ars Creo"
     },
     {
       "id": "modrinth:project:fnAffV0n",
@@ -1374,6 +1488,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Alex's Mobs Continued"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Cobblemon Quests"
     },
     {
       "id": "modrinth:project:l6YH9Als",
@@ -1580,6 +1700,12 @@
       "name": "Placebo"
     },
     {
+      "id": "modrinth:project:tGfovP6L",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Absolute Order: Custom Chest Auto-Sorter"
+    },
+    {
       "id": "modrinth:project:taG5zlGt",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1652,6 +1778,12 @@
       "name": "AE2 Things"
     },
     {
+      "id": "modrinth:project:vj1HfksH",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Mineable Spawner"
+    },
+    {
       "id": "modrinth:project:vjqVl3RU",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1686,6 +1818,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Chunk Editor - MCA-Selector"
+    },
+    {
+      "id": "modrinth:project:y1dyDSfY",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Cravings!"
     },
     {
       "id": "modrinth:project:y9vDr4Th",
@@ -5256,6 +5394,71 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:1BHIIm4m:collection:27738c3c9eb72e9ca249",
+      "entity_id": "modrinth:project:1BHIIm4m",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/olDRpZqF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.2.3+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/archers-expansion/version/olDRpZqF\",\"release_date\":\"2026-12-25T07:15:22.034360Z\",\"release_id\":\"olDRpZqF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Requires Spell Engine and other version-specific dependencies; 1.20.1 file with Forge in its name explicitly lists Forge and NeoForge, while separately listed Fabric builds exist. No 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.2.3+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1BHIIm4m:collection:3df499e51eba6dfa613e",
+      "entity_id": "modrinth:project:1BHIIm4m",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/M7hkm8sl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.2.3+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/archers-expansion/version/M7hkm8sl\",\"release_date\":\"2026-12-25T07:17:58.371776Z\",\"release_id\":\"M7hkm8sl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Requires Spell Engine and other version-specific dependencies; 1.20.1 file with Forge in its name explicitly lists Forge and NeoForge, while separately listed Fabric builds exist. No 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.2.3+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1BHIIm4m:collection:56f3dcc7c82a3c503d72",
+      "entity_id": "modrinth:project:1BHIIm4m",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/archers-expansion",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure, equipment & magic\",\"caveat\":\"Requires Spell Engine and other version-specific dependencies; 1.20.1 file with Forge in its name explicitly lists Forge and NeoForge, while separately listed Fabric builds exist. No 26.4.1/26.3/26.1.2 target selected.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1856662,\"followers\":181,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"1BHIIm4m\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ProfessorFichte/Archers-Expansion\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Expands the Archers RPG Series with additional archery subclasses, abilities and equipment.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1BHIIm4m:collection:8c577aab87de06ba30ed",
+      "entity_id": "modrinth:project:1BHIIm4m",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cOu9IDem",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/archers-expansion/version/cOu9IDem\",\"release_date\":\"2026-09-20T19:02:21.798190Z\",\"release_id\":\"cOu9IDem\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Requires Spell Engine and other version-specific dependencies; 1.20.1 file with Forge in its name explicitly lists Forge and NeoForge, while separately listed Fabric builds exist. No 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.0.0+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:1BHIIm4m:collection:d1fd9ae7c331a0755647",
+      "entity_id": "modrinth:project:1BHIIm4m",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tHRIDXen",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"3.0.0+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/archers-expansion/version/tHRIDXen\",\"release_date\":\"2026-09-20T19:03:00.239145Z\",\"release_id\":\"tHRIDXen\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Requires Spell Engine and other version-specific dependencies; 1.20.1 file with Forge in its name explicitly lists Forge and NeoForge, while separately listed Fabric builds exist. No 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.0.0+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:1DWmBJVA:collection:0011c0bdb87fb21c8a63",
       "entity_id": "modrinth:project:1DWmBJVA",
       "source_id": "manual-facts-api-modrinth-com",
@@ -6049,6 +6252,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:2ocGk7mG:collection:32915cc3906b29085a22",
+      "entity_id": "modrinth:project:2ocGk7mG",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/33ckEfkl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.20.1-1.3.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/celestisynth/version/33ckEfkl\",\"release_date\":\"2026-02-27T14:14:59.154390Z\",\"release_id\":\"33ckEfkl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): forge. Only listed target 1.20.1 Forge; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.20.1-1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2ocGk7mG:collection:9fcc8d56fd81c86b7e1c",
+      "entity_id": "modrinth:project:2ocGk7mG",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/celestisynth",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat & client inventory\",\"caveat\":\"Only listed target 1.20.1 Forge; no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":897086,\"followers\":337,\"license\":\"MIT\",\"modrinth_project_id\":\"2ocGk7mG\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/AquexTheSeal/Celestisynth\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Celestial-themed equipment and visual combat effects.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:2qHcm09P:collection:15ec9b42a971986dadf8",
       "entity_id": "modrinth:project:2qHcm09P",
       "source_id": "manual-facts-api-modrinth-com",
@@ -6240,6 +6469,58 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.19.2",
       "mod_version": "1.19.2-2.1.0.6-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2w0WhrXg:collection:5aa81dfa7278383a2995",
+      "entity_id": "modrinth:project:2w0WhrXg",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YzX5iq90",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife, lunar events & food\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/black-moon-2/version/YzX5iq90\",\"release_date\":\"2026-08-15T21:27:18.979672Z\",\"release_id\":\"YzX5iq90\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric, neoforge. Only exact listed 1.21.1 with Fabric and NeoForge among targets. Requires client and server per project metadata; no runtime test or reuse inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2w0WhrXg:collection:f9853c83a3e71dd81d37",
+      "entity_id": "modrinth:project:2w0WhrXg",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/black-moon-2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife, lunar events & food\",\"caveat\":\"Only exact listed 1.21.1 with Fabric and NeoForge among targets. Requires client and server per project metadata; no runtime test or reuse inferred.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1760,\"followers\":1,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"2w0WhrXg\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds a rare lunar event that applies blindness overnight to Enhanced Celestials 2.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:345m3fxN:collection:1f19008124be4b5c1b45",
+      "entity_id": "modrinth:project:345m3fxN",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/chaos-moon-2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat & client inventory\",\"caveat\":\"Single listed 1.21.1 NeoForge, dependencies untested, no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1463,\"followers\":0,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"345m3fxN\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds an Enhanced Celestials 2 moon that strengthens Born in Chaos creatures.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:345m3fxN:collection:e4c82e177d3855437556",
+      "entity_id": "modrinth:project:345m3fxN",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/m4jLYioP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/chaos-moon-2/version/m4jLYioP\",\"release_date\":\"2026-09-01T20:34:49.539776Z\",\"release_id\":\"m4jLYioP\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Single listed 1.21.1 NeoForge, dependencies untested, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -9442,6 +9723,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:BpfiXMaS:collection:41a8ae603741ded552d3",
+      "entity_id": "modrinth:project:BpfiXMaS",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/bio-delight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife, lunar events & food\",\"caveat\":\"Only exact listed Forge 1.20.1 among target builds. Requires client and server per project metadata; source URL not listed; no runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":95653,\"followers\":57,\"license\":\"MIT\",\"modrinth_project_id\":\"BpfiXMaS\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Integrates Farmer’s Delight with Biomancy by adding meals and recipes that use Biomancy materials.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:BpfiXMaS:collection:cdb29a218ff0c8d72c1d",
+      "entity_id": "modrinth:project:BpfiXMaS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8QU0FZix",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife, lunar events & food\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/bio-delight/version/8QU0FZix\",\"release_date\":\"2024-09-13T23:12:44.075755Z\",\"release_id\":\"8QU0FZix\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Only exact listed Forge 1.20.1 among target builds. Requires client and server per project metadata; source URL not listed; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:C1MoWQlb:collection:093ea22225ecd70d8f33",
       "entity_id": "modrinth:project:C1MoWQlb",
       "source_id": "manual-facts-api-modrinth-com",
@@ -9776,6 +10083,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.1.1, 26.1.2",
       "mod_version": "26.1.2-Fabric-6.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:DDABG1SW:collection:8c95a9dea8cae9548357",
+      "entity_id": "modrinth:project:DDABG1SW",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/menagerie",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / gameplay and wildlife\",\"caveat\":\"Same file must be loaded as datapack and resource pack; 1.21.5–1.21.10 only; no target versions found; assets not copied.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":868,\"followers\":14,\"license\":\"CC-BY-NC-4.0\",\"modrinth_project_id\":\"DDABG1SW\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds animal variants and alters selected biome spawns.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -11288,6 +11608,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:GaNoWOiY:collection:9c2f7da673e3ae0112bd",
+      "entity_id": "modrinth:project:GaNoWOiY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HntmEnJA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-Custom\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.21.1-1.0.0-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/aether-beyond-parity/version/HntmEnJA\",\"release_date\":\"2025-10-03T17:01:00.843739Z\",\"release_id\":\"HntmEnJA\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Selected exact 1.21.1 NeoForge release requires Aether dependency YhmgMVyu at version K5X5qMwG. Author documents LGPL-3.0 code and reserved assets; API license is custom. No other requested target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-1.0.0-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:GaNoWOiY:collection:b93aca5d3b78abd72d76",
+      "entity_id": "modrinth:project:GaNoWOiY",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/aether-beyond-parity",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure, equipment & magic\",\"caveat\":\"Selected exact 1.21.1 NeoForge release requires Aether dependency YhmgMVyu at version K5X5qMwG. Author documents LGPL-3.0 code and reserved assets; API license is custom. No other requested target selected.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":7594,\"followers\":13,\"license\":\"LicenseRef-Custom\",\"modrinth_project_id\":\"GaNoWOiY\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/The-Aether-Team/Beyond-Parity\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Extends Aether content with decorative and utility variants.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:GcWjdA9I:collection:0dd5cfa43b0b73c1311e",
       "entity_id": "modrinth:project:GcWjdA9I",
       "source_id": "manual-facts-api-modrinth-com",
@@ -12159,6 +12505,162 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:K0AkAin6:collection:138f10167ed58725456b",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/7LsVzb8n",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.102.8+26.1.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/7LsVzb8n\",\"release_date\":\"2026-09-26T07:44:14.011395Z\",\"release_id\":\"7LsVzb8n\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): fabric. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "3.102.8+26.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:6600e6290ecf59f23edd",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/waYK8gaA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.82.2+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/waYK8gaA\",\"release_date\":\"2026-09-26T07:41:21.271770Z\",\"release_id\":\"waYK8gaA\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): fabric. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "3.82.2+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:7f07f419e057903bc118",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/QPYhscAG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"forge\"],\"mod_version\":\"3.82.2+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/QPYhscAG\",\"release_date\":\"2026-09-26T07:41:21.271926Z\",\"release_id\":\"QPYhscAG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.82.2+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:94ba703d96b8cb648fd2",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2c4hM8Ut",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.89.2+1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/2c4hM8Ut\",\"release_date\":\"2026-09-26T07:42:12.946337Z\",\"release_id\":\"2c4hM8Ut\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.89.2+1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:9e0cce07cdbbd171f274",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XNG9jjKL",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.106.0+26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/XNG9jjKL\",\"release_date\":\"2026-12-17T22:45:28.321143Z\",\"release_id\":\"XNG9jjKL\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "3.106.0+26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:a40f9cb6720a4b0e6035",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/b9MDdbZk",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"Apache-2.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.102.8+26.1.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/b9MDdbZk\",\"release_date\":\"2026-09-26T07:44:14.059287Z\",\"release_id\":\"b9MDdbZk\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): neoforge. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "3.102.8+26.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:a46be4b23cdfb763827f",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2gcFaqQd",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.89.2+1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/2gcFaqQd\",\"release_date\":\"2026-09-26T07:42:14.678444Z\",\"release_id\":\"2gcFaqQd\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "3.89.2+1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:afa68bf8d0dc70e428af",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UWMryUad",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.104.1+26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/UWMryUad\",\"release_date\":\"2026-09-26T07:47:55.092334Z\",\"release_id\":\"UWMryUad\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.104.1+26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:d510ba3740b54309df23",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LaH60GTz",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"0.9.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/LaH60GTz\",\"release_date\":\"2024-09-05T01:04:14.008543Z\",\"release_id\":\"LaH60GTz\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.21, 1.21.1; loader(s): fabric, quilt. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "0.9.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:f4a104bdeb5fed4a1ae4",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/R35Jq5H3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.106.0+26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/R35Jq5H3\",\"release_date\":\"2026-12-17T22:45:28.321075Z\",\"release_id\":\"R35Jq5H3\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "3.106.0+26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:f51c7cda2149d2a260ff",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OOw4C9c1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Combat & client inventory\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"Apache-2.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.104.1+26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/clientsort/version/OOw4C9c1\",\"release_date\":\"2026-09-26T07:47:55.146229Z\",\"release_id\":\"OOw4C9c1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.104.1+26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:K0AkAin6:collection:f64863314eee0bb1f100",
+      "entity_id": "modrinth:project:K0AkAin6",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/clientsort",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Combat & client inventory\",\"caveat\":\"Stable Fabric+NeoForge four target lines; 1.20.1 Fabric+Forge; 1.21.1 Quilt beta only. No runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":7086741,\"followers\":1508,\"license\":\"Apache-2.0\",\"modrinth_project_id\":\"K0AkAin6\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/TerminalMC/ClientSort\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client inventory organization and sorting.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:K3yHebFL:collection:072875464af2f2c84afd",
       "entity_id": "modrinth:project:K3yHebFL",
       "source_id": "manual-facts-api-modrinth-com",
@@ -12883,6 +13385,45 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.20, 1.20.1",
       "mod_version": "6.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NFH3IgXC:collection:b34af694df077488f6f6",
+      "entity_id": "modrinth:project:NFH3IgXC",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/biome-cows",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife, lunar events & food\",\"caveat\":\"Exact listed NeoForge 1.21.1 and Forge 1.20.1 only among target builds; no 26.x release. Requires client and server per metadata; no runtime test or reuse inferred.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4853,\"followers\":13,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"NFH3IgXC\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds biome-adapted cow variants with distinct visuals and biome-specific material drops.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NFH3IgXC:collection:c74491911b8782255f91",
+      "entity_id": "modrinth:project:NFH3IgXC",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OYedaCZn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1, 1.21.2, 1.21.3, 1.21.4\",\"category\":\"Wildlife, lunar events & food\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.2.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/biome-cows/version/OYedaCZn\",\"release_date\":\"2025-03-16T17:17:37.574053Z\",\"release_id\":\"OYedaCZn\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1, 1.21.2, 1.21.3, 1.21.4; loader(s): neoforge. Exact listed NeoForge 1.21.1 and Forge 1.20.1 only among target builds; no 26.x release. Requires client and server per metadata; no runtime test or reuse inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1, 1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "2.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NFH3IgXC:collection:e0226722f526711cd046",
+      "entity_id": "modrinth:project:NFH3IgXC",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rfkz0fqO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Wildlife, lunar events & food\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"2.2.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/biome-cows/version/rfkz0fqO\",\"release_date\":\"2025-04-12T04:31:41.287809Z\",\"release_id\":\"rfkz0fqO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact listed NeoForge 1.21.1 and Forge 1.20.1 only among target builds; no 26.x release. Requires client and server per metadata; no runtime test or reuse inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.2.4",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -14746,6 +15287,214 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:QrVtl1dM:collection:0a810b7053467bf17053",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/QSfoxwIj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"2.8-mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/QSfoxwIj\",\"release_date\":\"2026-12-09T10:51:28.555692Z\",\"release_id\":\"QSfoxwIj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric, forge, neoforge, quilt. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "2.8-mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:1b68e7bd35442d0f44e1",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iqe0r3Kz",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"2.7\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/iqe0r3Kz\",\"release_date\":\"2026-10-16T18:38:50.885186Z\",\"release_id\":\"iqe0r3Kz\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): datapack. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:71e69f80e9d8b9caf7a5",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/nice-mob-variants",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / transformations and organization\",\"caveat\":\"Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":11382,\"followers\":47,\"license\":\"GPL-3.0-or-later\",\"modrinth_project_id\":\"QrVtl1dM\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Explorers-Eden/Nice-Mob-Variants\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds new visual and other mob variants.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:9dc4e7005a0248452b31",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/zQPkt5gV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"2.7-mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/zQPkt5gV\",\"release_date\":\"2026-10-16T18:38:51.763593Z\",\"release_id\":\"zQPkt5gV\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric, forge, neoforge, quilt. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.7-mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:a65bbf20caf6fe359248",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Rribi9U8",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"1.7\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/Rribi9U8\",\"release_date\":\"2026-05-12T17:18:37.129681Z\",\"release_id\":\"Rribi9U8\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): datapack. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:c77cecb130875839a98e",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Xc2qqCRg",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"1.7-mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/Xc2qqCRg\",\"release_date\":\"2026-05-12T17:18:38.087236Z\",\"release_id\":\"Xc2qqCRg\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): fabric, forge, neoforge, quilt. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "1.7-mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QrVtl1dM:collection:e4e458338cf199872d60",
+      "entity_id": "modrinth:project:QrVtl1dM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ZhFBF7Lc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"GPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"2.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/nice-mob-variants/version/ZhFBF7Lc\",\"release_date\":\"2026-12-09T10:51:27.988192Z\",\"release_id\":\"ZhFBF7Lc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): datapack. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "2.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:069d7d33741859140c3f",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/vxP29rMl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/vxP29rMl\",\"release_date\":\"2026-12-27T19:50:40.845633Z\",\"release_id\":\"vxP29rMl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:1cca6d216fc69044e778",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LuC33KW7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/LuC33KW7\",\"release_date\":\"2026-12-27T19:53:13.881463Z\",\"release_id\":\"LuC33KW7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1.2; loader(s): neoforge. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:211863445f69f5214f83",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/core-companion",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Quests, companions & crafting\",\"caveat\":\"No 26.4.1 target. External AI, privacy and runtime behavior unverified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":14587,\"followers\":39,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"RGZDEU0f\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"AI-controlled companion with conversations, memory and gathering/building/exploration capabilities.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:4866110c598cd78ab3c7",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Po4cgPcF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/Po4cgPcF\",\"release_date\":\"2026-12-27T19:47:57.490920Z\",\"release_id\":\"Po4cgPcF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:6d0a18ff6a5aff0c701a",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/plTolddh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/plTolddh\",\"release_date\":\"2026-12-27T19:53:13.513804Z\",\"release_id\":\"plTolddh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:a406231ce90292b13cdb",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CNhsNxR4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/CNhsNxR4\",\"release_date\":\"2026-12-27T19:53:23.907322Z\",\"release_id\":\"CNhsNxR4\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:RGZDEU0f:collection:d65c0d5b72a29763908f",
+      "entity_id": "modrinth:project:RGZDEU0f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CsnpF5gS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.7.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/core-companion/version/CsnpF5gS\",\"release_date\":\"2026-12-27T19:53:13.856776Z\",\"release_id\":\"CsnpF5gS\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. No 26.4.1 target. External AI, privacy and runtime behavior unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.7.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:S1u5j9dB:collection:8566bb986ef9bdc3f725",
+      "entity_id": "modrinth:project:S1u5j9dB",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/r0BSsxdc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/acolyte/version/r0BSsxdc\",\"release_date\":\"2026-05-16T12:04:55.989778Z\",\"release_id\":\"r0BSsxdc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): neoforge. Requires Iron’s Spells ’n Spellbooks (s4OWxYQQ). Exact target selection is 1.21.1 NeoForge only; no 26.4.1/26.3/26.1.2/1.20.1 listed selection.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:S1u5j9dB:collection:ef8e7955d2f4510e74ee",
+      "entity_id": "modrinth:project:S1u5j9dB",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/acolyte",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure, equipment & magic\",\"caveat\":\"Requires Iron’s Spells ’n Spellbooks (s4OWxYQQ). Exact target selection is 1.21.1 NeoForge only; no 26.4.1/26.3/26.1.2/1.20.1 listed selection.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":5094,\"followers\":14,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"S1u5j9dB\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds hostile and hireable magic-themed NPCs, new structures and a recruitment system for players using Iron’s Spells ’n Spellbooks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:Sb5mtr2w:collection:a1603f0bbf848853e478",
       "entity_id": "modrinth:project:Sb5mtr2w",
       "source_id": "manual-facts-api-modrinth-com",
@@ -14807,6 +15556,110 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:25f22f355a19f9d351b2",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JRZYnOas",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v1.0.0+mc1.20.1+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/JRZYnOas\",\"release_date\":\"2026-12-03T20:00:14.041435Z\",\"release_id\":\"JRZYnOas\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric, forge, neoforge, quilt. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "v1.0.0+mc1.20.1+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:39fa3557660ded35e138",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xiTinfHM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v1.0.0+mc1.21.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/xiTinfHM\",\"release_date\":\"2026-12-03T19:55:01.464203Z\",\"release_id\":\"xiTinfHM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): datapack. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "v1.0.0+mc1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:56dff997b0006db7ec9f",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/craft-spawn-eggs",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / gameplay and wildlife\",\"caveat\":\"Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":78379,\"followers\":184,\"license\":\"MIT\",\"modrinth_project_id\":\"SxtZ1PPE\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds spawn-egg recipes with configurable enablement.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:8571d93e4e2fc0096ab8",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gFSZZUvg",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v1.0.0+mc1.21.1+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/gFSZZUvg\",\"release_date\":\"2026-12-03T19:55:09.859143Z\",\"release_id\":\"gFSZZUvg\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric, forge, neoforge, quilt. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "v1.0.0+mc1.21.1+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:c704aa33d6cf48b1d919",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UWfXLbKx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"paper\",\"purpur\"],\"mod_version\":\"v2.5.1+plugin\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/UWfXLbKx\",\"release_date\":\"2026-12-10T15:34:05.733247Z\",\"release_id\":\"UWfXLbKx\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): paper, purpur. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.5.1+plugin",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:d3ac3f969f54019ee58e",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lAMb1y75",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v2.5.1+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/lAMb1y75\",\"release_date\":\"2026-12-10T15:33:57.306239Z\",\"release_id\":\"lAMb1y75\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): fabric, forge, neoforge, quilt. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.5.1+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:e31fff882b82053452e4",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1hkx8nud",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v1.0.0+mc1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/1hkx8nud\",\"release_date\":\"2026-12-03T20:00:00.985053Z\",\"release_id\":\"1hkx8nud\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): datapack. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "v1.0.0+mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:SxtZ1PPE:collection:f3f3817750100a27fd2f",
+      "entity_id": "modrinth:project:SxtZ1PPE",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/aAlBlacX",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v2.5.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/craft-spawn-eggs/version/aAlBlacX\",\"release_date\":\"2026-12-10T15:33:47.987357Z\",\"release_id\":\"aAlBlacX\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): datapack. Limited crafting gamerule must be enabled for recipe disabling to take effect; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.5.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -15123,6 +15976,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:UPHTQ3on:collection:3a46a15e7aab5bd0790f",
+      "entity_id": "modrinth:project:UPHTQ3on",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/modelapplier",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / transformations and organization\",\"caveat\":\"Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":12309,\"followers\":67,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"UPHTQ3on\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ewanhowell5195/ModelApplier\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Survival-mode datapack for changing item display models.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:UPHTQ3on:collection:81e57b9721924bd6c3af",
+      "entity_id": "modrinth:project:UPHTQ3on",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JUw5EUWS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.10, 1.21.11, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.10\",\"1.21.11\",\"1.21.9\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"datapack\"],\"mod_version\":\"1.7.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/modelapplier/version/JUw5EUWS\",\"release_date\":\"2026-09-16T21:46:31.678222Z\",\"release_id\":\"JUw5EUWS\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.10, 1.21.11, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3; loader(s): datapack. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.10, 1.21.11, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3",
+      "mod_version": "1.7.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:UoLAbzII:collection:e3fa851050cea3970e91",
       "entity_id": "modrinth:project:UoLAbzII",
       "source_id": "manual-facts-modrinth-com",
@@ -15392,6 +16271,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.21, 1.21.1",
       "mod_version": "1.4.4+1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:VEFhu3Ox:collection:368ac3acb4fe3148fbd8",
+      "entity_id": "modrinth:project:VEFhu3Ox",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RcDdrDI4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Wildlife, lunar events & food\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/baby-horde-moon-2/version/RcDdrDI4\",\"release_date\":\"2026-09-01T20:28:25.085430Z\",\"release_id\":\"RcDdrDI4\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Only exact listed NeoForge 1.21.1 among target builds. Requires client and server per project metadata; no runtime test or reuse inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:VEFhu3Ox:collection:93765a0ab545e8c06b88",
+      "entity_id": "modrinth:project:VEFhu3Ox",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/baby-horde-moon-2",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Wildlife, lunar events & food\",\"caveat\":\"Only exact listed NeoForge 1.21.1 among target builds. Requires client and server per project metadata; no runtime test or reuse inferred.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":452,\"followers\":0,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"VEFhu3Ox\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds Enhanced Celestials 2 lunar events featuring baby zombie hordes and buffed baby zombies.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -16215,6 +17120,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:XxFP0BZI:collection:2cd6ac752b82019f1353",
+      "entity_id": "modrinth:project:XxFP0BZI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/zIF3Lhmu",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"datapack\"],\"mod_version\":\"1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mobtweaks/version/zIF3Lhmu\",\"release_date\":\"2024-06-24T06:37:35.074820Z\",\"release_id\":\"zIF3Lhmu\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): datapack. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:XxFP0BZI:collection:6e07a158c985e609b10b",
+      "entity_id": "modrinth:project:XxFP0BZI",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/mobtweaks",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / transformations and organization\",\"caveat\":\"Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":10792,\"followers\":88,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"XxFP0BZI\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Mob behavior and spawn variants, including survival Illusioners and new mob-related items.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:XxFP0BZI:collection:e7460f5faf09a8e71d2e",
+      "entity_id": "modrinth:project:XxFP0BZI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/feIr9IPH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\",\"forge\",\"quilt\"],\"mod_version\":\"1.0+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mobtweaks/version/feIr9IPH\",\"release_date\":\"2024-06-24T06:50:57.017760Z\",\"release_id\":\"feIr9IPH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric, forge, quilt. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.0+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:YL57xq9U:collection:2d94e83dee5d3933cf3c",
       "entity_id": "modrinth:project:YL57xq9U",
       "source_id": "manual-facts-modrinth-com",
@@ -16289,6 +17233,97 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:02534f742c7b5c745017",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RqIKuyTh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"19.131.9\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/RqIKuyTh\",\"release_date\":\"2026-05-12T16:27:38.401694Z\",\"release_id\":\"RqIKuyTh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "19.131.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:2b0e9c47e3ce068ca94b",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lU5bqUmG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"19.131.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/lU5bqUmG\",\"release_date\":\"2026-05-12T16:26:30.060877Z\",\"release_id\":\"lU5bqUmG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "19.131.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:3304aefc780fd4ae9adf",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/MKxJCWWH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"19.131.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/MKxJCWWH\",\"release_date\":\"2026-05-12T16:26:41.863153Z\",\"release_id\":\"MKxJCWWH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "19.131.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:695b24f06ab9e12b7dff",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ZEN216p1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"19.131.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/ZEN216p1\",\"release_date\":\"2026-05-12T16:27:52.832831Z\",\"release_id\":\"ZEN216p1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1.2; loader(s): fabric. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "19.131.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:d073a8b6911de34407e5",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jFZbPOe6",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"19.131.9\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/jFZbPOe6\",\"release_date\":\"2026-05-12T16:27:20.389834Z\",\"release_id\":\"jFZbPOe6\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "19.131.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:d2769f66b94d83996e76",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/craft-spawn-eggs-spawners",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Quests, companions & crafting\",\"caveat\":\"No 26.4.1/26.3 target listed, no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":5348,\"followers\":5,\"license\":\"MIT\",\"modrinth_project_id\":\"ZZlLIcJY\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/SmartStreamLabs/Craftable-Creatures-Evolution\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds crafting options for creature-spawning items and spawners.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZZlLIcJY:collection:f0b3204c769946ee23f5",
+      "entity_id": "modrinth:project:ZZlLIcJY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/4KgzyK4R",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"19.131.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-spawn-eggs-spawners/version/4KgzyK4R\",\"release_date\":\"2026-05-12T16:28:16.409288Z\",\"release_id\":\"4KgzyK4R\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1.2; loader(s): neoforge. No 26.4.1/26.3 target listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "19.131.8",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -19283,6 +20318,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:doNucsNZ:collection:107931b104ec9b98689f",
+      "entity_id": "modrinth:project:doNucsNZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1e9oVZ7u",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"v1.2.0-mc-26.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/earth-animals/version/1e9oVZ7u\",\"release_date\":\"2026-03-23T13:02:30.798855Z\",\"release_id\":\"1e9oVZ7u\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): datapack. Extra drops need separate pack; author notes Mushroom Fields change may overlap worldgen packs; no 1.21.1/1.20.1 listed; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "v1.2.0-mc-26.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:doNucsNZ:collection:1b94bef94ee9044d226b",
+      "entity_id": "modrinth:project:doNucsNZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/W5M5vXna",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"v1.3.1-mc-26.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/earth-animals/version/W5M5vXna\",\"release_date\":\"2026-12-07T14:00:33.095231Z\",\"release_id\":\"W5M5vXna\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): datapack. Extra drops need separate pack; author notes Mushroom Fields change may overlap worldgen packs; no 1.21.1/1.20.1 listed; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "v1.3.1-mc-26.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:doNucsNZ:collection:60f06c48f001f0cf5cb1",
+      "entity_id": "modrinth:project:doNucsNZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iUc8r3xz",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"datapack\"],\"mod_version\":\"v1.3.0-mc-26.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/earth-animals/version/iUc8r3xz\",\"release_date\":\"2026-09-14T18:32:22.438618Z\",\"release_id\":\"iUc8r3xz\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): datapack. Extra drops need separate pack; author notes Mushroom Fields change may overlap worldgen packs; no 1.21.1/1.20.1 listed; no runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "v1.3.0-mc-26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:doNucsNZ:collection:755c44960dcdf09385ba",
+      "entity_id": "modrinth:project:doNucsNZ",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/earth-animals",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / gameplay and wildlife\",\"caveat\":\"Extra drops need separate pack; author notes Mushroom Fields change may overlap worldgen packs; no 1.21.1/1.20.1 listed; no runtime test.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":6977,\"followers\":36,\"license\":\"LGPL-3.0-or-later\",\"modrinth_project_id\":\"doNucsNZ\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Restores Minecraft Earth variants of selected passive animals, including baby textures.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:ebWKQV3p:collection:59c85516a0507ceff5fe",
       "entity_id": "modrinth:project:ebWKQV3p",
       "source_id": "manual-facts-modrinth-com",
@@ -19565,6 +20652,58 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.19, 1.19.1, 1.19.2",
       "mod_version": "1.19-41",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fZ324GMc:collection:75ed8427470aeb2f1d0e",
+      "entity_id": "modrinth:project:fZ324GMc",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/ars-creo",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Adventure, equipment & magic\",\"caveat\":\"Author states Ars Nouveau and Create are required (latest Forge 4.3.0 API has empty dependency list; do not infer dependency-free). Exact target selections 1.21.1 NeoForge, 1.20.1 Forge and older explicitly listed NeoForge/FORGE shared artifact; no 26.4.1/26.3/26.1.2 target selected.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":389967,\"followers\":140,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"fZ324GMc\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/baileyholl/Ars-Creo\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Integrates Ars Nouveau components with Create contraptions, including rotating power generation and spell turrets.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fZ324GMc:collection:9d8bbb069f1130c7a254",
+      "entity_id": "modrinth:project:fZ324GMc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/bLLhDnY2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"4.3.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/ars-creo/version/bLLhDnY2\",\"release_date\":\"2026-01-26T05:17:38.995336Z\",\"release_id\":\"bLLhDnY2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Author states Ars Nouveau and Create are required (latest Forge 4.3.0 API has empty dependency list; do not infer dependency-free). Exact target selections 1.21.1 NeoForge, 1.20.1 Forge and older explicitly listed NeoForge/FORGE shared artifact; no 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "4.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fZ324GMc:collection:aae8dd3fca1c8d295d1f",
+      "entity_id": "modrinth:project:fZ324GMc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IBTmGXNV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"4.0.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/ars-creo/version/IBTmGXNV\",\"release_date\":\"2023-08-21T21:05:33.621405Z\",\"release_id\":\"IBTmGXNV\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Author states Ars Nouveau and Create are required (latest Forge 4.3.0 API has empty dependency list; do not infer dependency-free). Exact target selections 1.21.1 NeoForge, 1.20.1 Forge and older explicitly listed NeoForge/FORGE shared artifact; no 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "4.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fZ324GMc:collection:e882a945b5240db65a43",
+      "entity_id": "modrinth:project:fZ324GMc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LqOllHms",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Adventure, equipment & magic\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"5.4.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/ars-creo/version/LqOllHms\",\"release_date\":\"2026-05-24T17:22:00.935775Z\",\"release_id\":\"LqOllHms\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): neoforge. Author states Ars Nouveau and Create are required (latest Forge 4.3.0 API has empty dependency list; do not infer dependency-free). Exact target selections 1.21.1 NeoForge, 1.20.1 Forge and older explicitly listed NeoForge/FORGE shared artifact; no 26.4.1/26.3/26.1.2 target selected.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "5.4.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -21551,6 +22690,71 @@
       "source_url": "https://modrinth.com/mod/alexs-mobs-continued",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Creatures & caves\",\"caveat\":\"Distinct continuation; selected exact listed variants; no 26.4.1, no runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":476145,\"followers\":282,\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"kYIaHHfw\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Codx-org/AlexsMobsContinued\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Continued update of original creature mod.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R:collection:5db0ec6ff7a39f407299",
+      "entity_id": "modrinth:project:kZgRPg5R",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cZ8toB2d",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cobblemon-quests/version/cZ8toB2d\",\"release_date\":\"2025-11-24T12:09:58.104107Z\",\"release_id\":\"cZ8toB2d\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. No 26.4.1/26.3/26.1.2 target listed; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R:collection:78d7c711e481b404ba42",
+      "entity_id": "modrinth:project:kZgRPg5R",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/oAjRwZk7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"forge\"],\"mod_version\":\"1.1.11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cobblemon-quests/version/oAjRwZk7\",\"release_date\":\"2024-08-16T12:13:10.845880Z\",\"release_id\":\"oAjRwZk7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. No 26.4.1/26.3/26.1.2 target listed; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R:collection:7a51091f8e91e5c39279",
+      "entity_id": "modrinth:project:kZgRPg5R",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ARivj5ii",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.1.11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cobblemon-quests/version/ARivj5ii\",\"release_date\":\"2024-08-16T12:30:21.209181Z\",\"release_id\":\"ARivj5ii\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. No 26.4.1/26.3/26.1.2 target listed; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R:collection:bcded702ac0664a4d6c4",
+      "entity_id": "modrinth:project:kZgRPg5R",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8KeptEg2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cobblemon-quests/version/8KeptEg2\",\"release_date\":\"2025-11-24T12:12:02.047868Z\",\"release_id\":\"8KeptEg2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. No 26.4.1/26.3/26.1.2 target listed; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:kZgRPg5R:collection:ccd8f4c4a0208aaa3ad5",
+      "entity_id": "modrinth:project:kZgRPg5R",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/cobblemon-quests",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Quests, companions & crafting\",\"caveat\":\"No 26.4.1/26.3/26.1.2 target listed; no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1263166,\"followers\":112,\"license\":\"CC-BY-NC-4.0\",\"modrinth_project_id\":\"kZgRPg5R\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/WinterWolfSV/Cobblemon_Quests\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Integrates Cobblemon activities into FTB Quests.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -24522,6 +25726,136 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:tGfovP6L:collection:139dcbd53d82f4ad8ac4",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/absolute-order",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / transformations and organization\",\"caveat\":\"Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":28582,\"followers\":148,\"license\":\"MIT\",\"modrinth_project_id\":\"tGfovP6L\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/marcsanz-dev/Chest-Separators-Mod\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side customized chest sorting and automatic item deposit.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:85d3c09690fa245535e9",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LrZmCfic",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/LrZmCfic\",\"release_date\":\"2026-08-29T07:50:14.133664Z\",\"release_id\":\"LrZmCfic\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): neoforge. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:9293cc64a8918681f1f3",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/l2xL7hCl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/l2xL7hCl\",\"release_date\":\"2026-08-29T07:44:57.122620Z\",\"release_id\":\"l2xL7hCl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:9be529d5da37f3796c0e",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RvHghWxS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/RvHghWxS\",\"release_date\":\"2026-08-29T07:50:36.541477Z\",\"release_id\":\"RvHghWxS\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:a14104626bb4fee47431",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/V8ZyP415",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/V8ZyP415\",\"release_date\":\"2026-11-09T21:21:50.807479Z\",\"release_id\":\"V8ZyP415\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): forge. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:bbacfb593e00e2d5eb18",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1WnzTFuc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/1WnzTFuc\",\"release_date\":\"2026-09-22T07:33:17.023008Z\",\"release_id\":\"1WnzTFuc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:c9d996bf5468c4c92188",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DV9vEDtC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/DV9vEDtC\",\"release_date\":\"2026-08-29T07:47:09.148652Z\",\"release_id\":\"DV9vEDtC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:d002dd6d789c9fae2621",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/hRai0Wc1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/hRai0Wc1\",\"release_date\":\"2026-08-29T07:44:08.640864Z\",\"release_id\":\"hRai0Wc1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): fabric. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:d3e8a607dd63b75ac80c",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cSSjVOXo",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/cSSjVOXo\",\"release_date\":\"2026-08-29T07:45:16.494927Z\",\"release_id\":\"cSSjVOXo\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:tGfovP6L:collection:ff855a19676c5b36fda4",
+      "entity_id": "modrinth:project:tGfovP6L",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/9wiwB4g9",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Datapacks / transformations and organization\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/absolute-order/version/9wiwB4g9\",\"release_date\":\"2026-09-22T07:33:34.125892Z\",\"release_id\":\"9wiwB4g9\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric. Provider project_type is mod; exact listed loaders distinguish datapack and mod builds. Only requested target builds are considered; no runtime verification or rating.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:taG5zlGt:collection:228ca7b2a49b45baa7b1",
       "entity_id": "modrinth:project:taG5zlGt",
       "source_id": "manual-facts-api-modrinth-com",
@@ -25926,6 +27260,110 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:vj1HfksH:collection:02b6da811c10a86b9cc5",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/A0L69340",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.16\",\"1.16.1\",\"1.16.2\",\"1.16.3\",\"1.16.4\",\"1.16.5\",\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v2.4.2+1.16-1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/A0L69340\",\"release_date\":\"2026-10-14T21:16:05.234493Z\",\"release_id\":\"A0L69340\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1; loader(s): datapack. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1",
+      "mod_version": "v2.4.2+1.16-1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:1c4bde5009688910c220",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/vGOGz3dN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v2.4.4+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/vGOGz3dN\",\"release_date\":\"2026-12-08T20:02:18.110910Z\",\"release_id\":\"vGOGz3dN\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): fabric, forge, neoforge, quilt. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.4.4+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:543efae87907b5e74a33",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CxLEIx1E",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"paper\",\"purpur\"],\"mod_version\":\"v2.4.4+plugin\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/CxLEIx1E\",\"release_date\":\"2026-12-08T20:02:23.498008Z\",\"release_id\":\"CxLEIx1E\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): paper, purpur. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.4.4+plugin",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:7582df9c65bf31eee835",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Z4fiqHoP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v2.4.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/Z4fiqHoP\",\"release_date\":\"2026-12-08T20:02:08.785835Z\",\"release_id\":\"Z4fiqHoP\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1; loader(s): datapack. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 26.4.1",
+      "mod_version": "v2.4.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:908bf98dcdb0d8a26f63",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YBQNaAUJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.16\",\"1.16.1\",\"1.16.2\",\"1.16.3\",\"1.16.4\",\"1.16.5\",\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v2.4.2+1.16-1.20.1+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/YBQNaAUJ\",\"release_date\":\"2026-10-14T21:16:11.858863Z\",\"release_id\":\"YBQNaAUJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1; loader(s): fabric, forge, neoforge, quilt. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1",
+      "mod_version": "v2.4.2+1.16-1.20.1+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:b77e9edbbe6a06bc8af7",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/datapack/mineable-spawner",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Datapacks / gameplay and wildlife\",\"caveat\":\"No runtime test.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":140166,\"followers\":235,\"license\":\"MIT\",\"modrinth_project_id\":\"vj1HfksH\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Enables recovery of spawners and their spawn eggs, with configurable Silk Touch and XP rules.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:d0c727741c3bfb7f2aac",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1ISJ6axE",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.8\",\"1.21.7\",\"1.21.6\",\"1.21.5\",\"1.21.4\",\"1.21.3\",\"1.21.2\",\"1.21.1\",\"1.21\",\"1.20.6\",\"1.20.5\",\"1.20.4\",\"1.20.3\",\"1.20.2\"],\"license\":\"MIT\",\"loaders\":[\"datapack\"],\"mod_version\":\"v2.4.3+1.20.2-1.21.8\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/1ISJ6axE\",\"release_date\":\"2026-12-27T09:47:38.973064Z\",\"release_id\":\"1ISJ6axE\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2; loader(s): datapack. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2",
+      "mod_version": "v2.4.3+1.20.2-1.21.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vj1HfksH:collection:ee4667df55730a375779",
+      "entity_id": "modrinth:project:vj1HfksH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/uvHxXwmA",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2\",\"category\":\"Datapacks / gameplay and wildlife\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.8\",\"1.21.7\",\"1.21.6\",\"1.21.5\",\"1.21.4\",\"1.21.3\",\"1.21.2\",\"1.21.1\",\"1.21\",\"1.20.6\",\"1.20.5\",\"1.20.4\",\"1.20.3\",\"1.20.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\",\"quilt\"],\"mod_version\":\"v2.4.3+1.20.2-1.21.8+mod\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/datapack/mineable-spawner/version/uvHxXwmA\",\"release_date\":\"2026-12-27T09:47:45.314934Z\",\"release_id\":\"uvHxXwmA\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2; loader(s): fabric, forge, neoforge, quilt. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21, 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2",
+      "mod_version": "v2.4.3+1.20.2-1.21.8+mod",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:vjqVl3RU:collection:1161bdc66086c716765f",
       "entity_id": "modrinth:project:vjqVl3RU",
       "source_id": "manual-facts-api-modrinth-com",
@@ -26374,6 +27812,32 @@
       "source_url": "https://modrinth.com/mod/mca-selector",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Travel, interface & world editing\",\"caveat\":\"This is MiraculixxT Worlds Editor, distinct from standalone MCA Selector; exact 26.4 only, official 26.4.1 query returned no listed variant. Back up world before editing; no runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":10170,\"followers\":38,\"license\":\"AGPL-3.0-only\",\"modrinth_project_id\":\"xO4qs4xy\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/MiraculixxT/Worlds/tree/main/worlds-editor\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"In-game tool for selecting, exporting or deleting chunks using manual or rule-based selection.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:y1dyDSfY:collection:f62b71f43797735c18b3",
+      "entity_id": "modrinth:project:y1dyDSfY",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/d86F8IBx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Quests, companions & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"forge\"],\"mod_version\":\"1.2.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cravings-dyrohc/version/d86F8IBx\",\"release_date\":\"2025-12-06T17:54:07.478080Z\",\"release_id\":\"d86F8IBx\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Only target 1.20.1 Forge listed, no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:y1dyDSfY:collection:fc76d53848d24a476b4f",
+      "entity_id": "modrinth:project:y1dyDSfY",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/cravings-dyrohc",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Quests, companions & crafting\",\"caveat\":\"Only target 1.20.1 Forge listed, no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":2608,\"followers\":63,\"license\":\"Apache-2.0\",\"modrinth_project_id\":\"y1dyDSfY\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Food cravings provide bonuses when fulfilled.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
