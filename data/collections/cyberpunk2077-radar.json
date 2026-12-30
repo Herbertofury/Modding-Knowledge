@@ -1,16 +1,60 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "scope": "Reviewed public Cyberpunk 2077 source facts; verified releases and time-ambiguous/file/project status separated.",
   "games": {
     "cyberpunk2077": "Cyberpunk 2077"
   },
   "sources": {
-    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/"
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
   },
   "source_policy_revisions": {
-    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "github:repository:0utkast/cyberpunk2077-project-icarus",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Project Icarus"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-tweak-xl",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "TweakXL"
+    },
+    {
+      "id": "github:repository:rpcu/tandem",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Tandem"
+    },
+    {
+      "id": "github:repository:wolvenkit/wolvenkit-nightly-releases",
+      "game_id": "cyberpunk2077",
+      "kind": "tool",
+      "name": "WolvenKit Nightly"
+    },
+    {
+      "id": "github:repository:yakuda-stack/vr-rearview",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "VR-RearView"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:18318",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Deceptious Bug Fixes"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:30029",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Night City Skies"
+    },
     {
       "id": "nexus:cyberpunk2077:mod:34413",
       "game_id": "cyberpunk2077",
@@ -18,13 +62,183 @@
       "name": "Clean Inventory"
     },
     {
+      "id": "nexus:cyberpunk2077:mod:35847",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "CyberBane Underworld Overhaul"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:40227",
       "game_id": "cyberpunk2077",
       "kind": "mod",
       "name": "Immersive Phone (GTA VI Like Smartphone)"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42300",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Garage — Vanilla and Phantom Liberty vehicles"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42743",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Reverse Shot"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42810",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Night City CCTV"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42823",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Who's Driving"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42838",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Silverhand Autonomous Driver"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42840",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Stuck Combat Fix"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42846",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "HUD Auto-Heal"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42858",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Afterlife Improved"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42878",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "TFB-sFrame-Generation"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:818",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Simple Menu"
     }
   ],
   "observations": [
+    {
+      "id": "github:repository:0utkast/cyberpunk2077-project-icarus:collection:398a9856463c4b2b9541",
+      "entity_id": "github:repository:0utkast/cyberpunk2077-project-icarus",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/0utKast/cyberpunk2077-project-icarus/releases/tag/v1.0.7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.x (author stated)\",\"category\":\"Expansion / flight\",\"caveat\":\"Author base game2.x no PL; precise2.51 not tested in evidence. Nexus40116 project; use GitHub release exact identity without fuzzy merge.\",\"completeness\":\"partial\",\"mod_version\":\"v1.0.7\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T07:30:42Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Fixes CET panel auto-hide, adds flight activation controls to five-act voiced EN/ES expansion and free flight.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.x (author stated)",
+      "mod_version": "v1.0.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-tweak-xl:collection:681d19d118436ee92da8",
+      "entity_id": "github:repository:psiberx/cp2077-tweak-xl",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.14.0-beta.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Core frameworks\",\"caveat\":\"Release notes empty; no beta-specific delta proven. Requires RED4ext1.32.0+, redscript0.5.32+. No FPS or installation claim.\",\"completeness\":\"partial\",\"mod_version\":\"v1.14.0-beta.2\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T13:37:50Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"prerelease\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Second prerelease same day, tagged README confirms TweakDB YAML/RED/script and hot reload support.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "v1.14.0-beta.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:psiberx/cp2077-tweak-xl:collection:f69e61e58b684c89f86c",
+      "entity_id": "github:repository:psiberx/cp2077-tweak-xl",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/psiberx/cp2077-tweak-xl/releases/tag/v1.14.0-beta.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Core frameworks\",\"caveat\":\"Prerelease, no gameplay or performance improvement measured. Tagged README patch2.51, redscript0.5.32+, RED4ext1.32.0+. Stable1.13.2 Dec24.\",\"completeness\":\"partial\",\"mod_version\":\"v1.14.0-beta.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T08:30:05Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"prerelease\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Build-tools update for TweakDB YAML/RED/script resources and hot reload.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "v1.14.0-beta.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:rpcu/tandem:collection:f4e4975f22334c344e5e",
+      "entity_id": "github:repository:rpcu/tandem",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/RPCU/tandem/releases/tag/0.5.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51 + Phantom Liberty\",\"category\":\"Gameplay / local and online co-op\",\"caveat\":\"All peers PC patch2.51 and Phantom Liberty and same release; 3/4 players simulated, one unexplained GPU crash ~110h, host-only story progress and session ends when host leaves. Bundled dependencies may conflict, Codeware build issue. No console proof or independent test.\",\"completeness\":\"partial\",\"mod_version\":\"0.5.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T08:40:13Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"2–4-player story/street co-op, bike passenger, optics/appearance sync, disconnect recovery; author 467 automated in-game cases pass.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51 + Phantom Liberty",
+      "mod_version": "0.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:wolvenkit/wolvenkit-nightly-releases:collection:0ac79a9668ffa1f9d34e",
+      "entity_id": "github:repository:wolvenkit/wolvenkit-nightly-releases",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/WolvenKit/WolvenKit-nightly-releases/releases/tag/10.0.0-nightly.2026-12-29",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.5\",\"category\":\"Mod creation / developer tools\",\"caveat\":\"GitHub UI Dec29 19:41, exact timezone inaccessible. Nightly release-specific changelog absent; .NET10, no install/compatibility claim beyond 10.x requirement.\",\"completeness\":\"partial\",\"mod_version\":\"10.0.0-nightly.2026-12-29\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"GitHub release UI timestamp 19:41; timezone not independently verified\",\"release_type\":\"prerelease\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"10.x development build for game2.5 tooling; six assets displayed release, tag0980770.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.5",
+      "mod_version": "10.0.0-nightly.2026-12-29",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repository:yakuda-stack/vr-rearview:collection:079575f57484bf342a14",
+      "entity_id": "github:repository:yakuda-stack/vr-rearview",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/yakuda-stack/VR-RearView/releases/tag/v0.6.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"VR / vehicle mirrors\",\"caveat\":\"GPL3; PC VR only, 2.51 RED4ext/ArchiveXL/redscript/CyberpunkVR Port/Mod Settings, Codeware1.23.1+. Prior v0.5 author 3–5ms at default1024, 1536 loses2–3 of70fps,3072 ~10fps, hardware unspecified; new coverage not benchmarked.\",\"completeness\":\"partial\",\"mod_version\":\"v0.6.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T14:45:47Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Auto adds rear mirror camera to mod cars.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "v0.6.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:18318:collection:16f0f86f8211409be8d1",
+      "entity_id": "nexus:cyberpunk2077:mod:18318",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/18318",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Bug fixes / gameplay\",\"caveat\":\"No verified new file or release; page-level lead only, exact delta unknown.\",\"completeness\":\"partial\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Public page update Dec30 00:21; same version observed in older mod.io listing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:30029:collection:46d1c5f9bee20fdf92f8",
+      "entity_id": "nexus:cyberpunk2077:mod:30029",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/30029",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"World / air traffic\",\"caveat\":\"Header Dec30 11:23, one listed file; v4 changelog not cached, description v3.0.10, changelog3.1.1; no v4-specific delta/FPS/2.51 claim. RED4ext,redscript,Codeware,TweakXL,AudioXL>=0.11.1,RedFileSystem,Redscript Configuration Framework; PL recommended.\",\"completeness\":\"partial\",\"mod_version\":\"4.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Physical ambient air traffic/weather/district tuning and optional combat, adjustable density/LOD.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "nexus:cyberpunk2077:mod:34413:collection:35c05847ccfaa52e1e49",
       "entity_id": "nexus:cyberpunk2077:mod:34413",
@@ -39,6 +253,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:cyberpunk2077:mod:35847:collection:01c8d1bd77eea38c6520",
+      "entity_id": "nexus:cyberpunk2077:mod:35847",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/35847",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51,2.5,2.31 (author)\",\"category\":\"Gameplay / gang overhaul\",\"caveat\":\"Official indexed Files upload Dec29 16:16 display clock timezone unspecified, exact numeric file ID not surfaced. MIT listed; author says 2.51/2.5/2.31 matching frameworks, old-save/history/UI user reports remain unresolved.\",\"completeness\":\"partial\",\"mod_version\":\"Nomad Expansion 1.0.10\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Official indexed Files listing, 16:16 displayed date/time, timezone not verified\",\"release_type\":\"file listing date/time; UTC unverified\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Nomad expansion file update, author retains framework matching requirement.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51,2.5,2.31 (author)",
+      "mod_version": "Nomad Expansion 1.0.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:35847:collection:b09ed1a2a7370a3c08ff",
+      "entity_id": "nexus:cyberpunk2077:mod:35847",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/35847",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51,2.5,2.31 (author)\",\"category\":\"Gameplay / gang overhaul\",\"caveat\":\"Official indexed Files upload Dec29 16:16 display clock timezone unspecified, exact numeric file ID not surfaced. MIT listed; author says 2.51/2.5/2.31 matching frameworks, old-save/history/UI user reports remain unresolved.\",\"completeness\":\"partial\",\"mod_version\":\"3.2.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Official indexed Files listing, 16:16 displayed date/time, timezone not verified\",\"release_type\":\"file listing date/time; UTC unverified\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Gang reputation, recurring rivals and turf conflicts. Base release 2.51 compatibility.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51,2.5,2.31 (author)",
+      "mod_version": "3.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:35847:collection:d7fcfb572c986fac312c",
+      "entity_id": "nexus:cyberpunk2077:mod:35847",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/35847",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51,2.5,2.31 (author)\",\"category\":\"Gameplay / gang overhaul\",\"caveat\":\"Official indexed Files upload Dec29 16:16 display clock timezone unspecified, exact numeric file ID not surfaced. MIT listed; author says 2.51/2.5/2.31 matching frameworks, old-save/history/UI user reports remain unresolved.\",\"completeness\":\"partial\",\"mod_version\":\"Corpo Expansion 1.0.15\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Official indexed Files listing, 16:16 displayed date/time, timezone not verified\",\"release_type\":\"file listing date/time; UTC unverified\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Corpo expansion file update, author retains framework matching requirement.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51,2.5,2.31 (author)",
+      "mod_version": "Corpo Expansion 1.0.15",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:40227:collection:1c7ab81d282fc82c224d",
       "entity_id": "nexus:cyberpunk2077:mod:40227",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -48,6 +301,136 @@
       "observed_unix": 1798588800,
       "applicable_build": "2.51",
       "mod_version": "1.7.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42300:collection:1a1f57dc101e3bf2d24b",
+      "entity_id": "nexus:cyberpunk2077:mod:42300",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42300",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51 + Phantom Liberty\",\"category\":\"Vehicles / customization\",\"caveat\":\"Header Dec30 04:48; file tab unavailable. 2.51+PL, Garage2.0.0 Aftermarket enabled, Vehicle Core2.0.0, XUtils2.0.1 archive, Codeware1.21+, RED4ext1.31+; tested ArchiveXL1.28.8/InputLoader0.2.6/redscript0.5.32/TweakXL1.12.0. Other traffic/aliases, trim/motorcycle fit untested; no standalone NCC/coinstalled adapters.\",\"completeness\":\"partial\",\"mod_version\":\"0.7 beta\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"71 cars/trucks and15 bikes appearance customization; author checks86 single preview/reset.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51 + Phantom Liberty",
+      "mod_version": "0.7 beta",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42743:collection:dbbbdede86292ed3d598",
+      "entity_id": "nexus:cyberpunk2077:mod:42743",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42743",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.5 (earlier author test)\",\"category\":\"Dialogue / cinematic camera\",\"caveat\":\"Header Dec30 07:10 one listed file; exact 0.9.1 changelog not verified. Original author2.5 + ITP2.0.1; CET1.38.1/redscript0.5.32/RED4ext1.31.1/ArchiveXL1.28.8/TweakXL1.12.2/Codeware1.21.4, PL via ITP.\",\"completeness\":\"partial\",\"mod_version\":\"0.9.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Cinematic talking camera.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.5 (earlier author test)",
+      "mod_version": "0.9.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42810:collection:65487b86b10042938e1f",
+      "entity_id": "nexus:cyberpunk2077:mod:42810",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42810",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.5\",\"category\":\"World / surveillance immersion\",\"caveat\":\"Header Dec30 08:21; one file listed, exact file clock absent. CET + Codeware/RED4ext/redscript; author2.5 single PC,2.51 unverified, English, cannot save during remote camera movement; AI code disclosed.\",\"completeness\":\"partial\",\"mod_version\":\"1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"4000+ fixed surveillance cameras and334 interface boxes, optional crime/speeding gameplay.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.5",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42823:collection:6e7fb0a06fed3d77325d",
+      "entity_id": "nexus:cyberpunk2077:mod:42823",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42823",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Vehicles / companion immersion\",\"caveat\":\"CET/RED4ext/Codeware, PC2.51 author; masculine V/other vehicles untested, possible clipping and seat/camera conflicts, disable original combined Project Silverhand. Header Dec29 21:37; exact file ID/time unverified. AI-generated content disclosure.\",\"completeness\":\"partial\",\"mod_version\":\"0.1.0 beta\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Standalone selectable driver/visual/camera and passenger seat swap with native AutoDrive, compatible bikes; author tests Type66 Hoon five characters and 2 bike riders.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "0.1.0 beta",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42838:collection:c2eeabc2ea27ac8dcabc",
+      "entity_id": "nexus:cyberpunk2077:mod:42838",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42838",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51 experimental\",\"category\":\"Vehicles / experimental automation\",\"caveat\":\"Main file166KB Dec30 01:11 site clock; CET, Python3.11+, /dev/uinput and matching lanes.json. Experimental2.51 tests special handling preset only; Windows/native compatibility not verified.\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0-alpha.7\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official indexed Files timestamp 01:11; timezone unverified\",\"release_type\":\"alpha file listing\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Autonomous driver via Linux/Proton X11 controller simulation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51 experimental",
+      "mod_version": "1.0.0-alpha.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42840:collection:78a6896362cb7ff79a4c",
+      "entity_id": "nexus:cyberpunk2077:mod:42840",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42840",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Gameplay / combat fixes\",\"caveat\":\"redscript0.5.32+, Mod Settings optional. Author 2.51, possible encounter interference; alleged zero idle overhead unmeasured. Header Dec30 03:06, exact file ID/time unverified, AI-generated content disclosed.\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Combat-only cleanup of invalid threats and configurable exit 5–60s after absent line of sight/damage (15s default), avoids NCPD chase/boss conditions.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42846:collection:7f504dd92f06c37154fe",
+      "entity_id": "nexus:cyberpunk2077:mod:42846",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42846",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"UI / HUD fixes\",\"caveat\":\"redscript1.0.6+, no CET/polling, author2.51, AI disclosed, zero FPS impact not independently measured. Header Dec30 04:20, file tab unavailable.\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Menu-exit event-driven restore minimap/quest tracker and stuck hacking bars while respecting toggles/photo/cutscene.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42858:collection:d7192ec9c67b38e1b255",
+      "entity_id": "nexus:cyberpunk2077:mod:42858",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42858",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.5 dependency;2.51 unverified\",\"category\":\"World / visual and interaction\",\"caveat\":\"Main file51KB Dec30 07:08 display; optional mutually exclusive trash-only, trash/graffiti/poster07:10–07:11. Do not stack full and optional. NIF game2.5 listed,2.51 parity unknown.\",\"completeness\":\"partial\",\"mod_version\":\"1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official indexed Files timestamp 07:08; timezone unverified\",\"release_type\":\"file listing\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Visual bar overhaul; added smoking/drinking/basketball via Native Interactions Framework.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.5 dependency;2.51 unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:42878:collection:0cb667bf9b7fa43803c1",
+      "entity_id": "nexus:cyberpunk2077:mod:42878",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/42878",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Experimental frame generation\",\"caveat\":\"Header Dec30 12:50PM site time, file release not verified, author2.51 Windows x64 DX12 RED4ext/CET; no input/game throughput or RTX4090 comparison, alpha.\",\"completeness\":\"partial\",\"mod_version\":\"0.3.3Alpha.1.win64\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Inserts synthetic frame between real rendered frames.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "0.3.3Alpha.1.win64",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:818:collection:2e4e5bb56738a5ca1196",
+      "entity_id": "nexus:cyberpunk2077:mod:818",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/818",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay / utility menu\",\"caveat\":\"Main file Simplemenu V55a Alpha31.6MB Dec29 19:00 display timezone unverified; CET1.40.0, preceding2.51 branch not explicit new compatibility. No performance benchmark.\",\"completeness\":\"partial\",\"mod_version\":\"55a Alpha\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Official indexed Files timestamp 19:00; timezone unverified\",\"release_type\":\"alpha file listing\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Cyberpunk 2077 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"CET menu adds melee attack-speed control and unspecified optimization fixes.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "55a Alpha",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }

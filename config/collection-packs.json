@@ -4,8 +4,18 @@
       "games": [
         "cyberpunk2077"
       ],
-      "sha256_lf": "9e83c55469f4f237af4d8e2c2ab76c0cc41dd96c726c0f9ddd3411e0e1418aa7",
+      "sha256_lf": "eb177af51062b5bc3bd49d5732bdde5ff456b8b77c0672f87d8b209c730daf85",
       "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
           "allow_retain": true,
