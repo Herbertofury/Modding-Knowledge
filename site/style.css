@@ -280,3 +280,7 @@ body.light .discovery-meta button{color:var(--surface)}
 [data-game="cyberpunk2077"] .collection-hero>.world-mark,[data-game="sims4"] .collection-hero>.world-mark,[data-game="fallout4"] .collection-hero>.world-mark,[data-game="oblivion"] .collection-hero>.world-mark{color:var(--accent2)}
 [data-game="cyberpunk2077"] .discovery-wave{border-bottom-color:var(--accent2)}
 @media(max-width:720px){body>header{flex-wrap:nowrap;gap:7px}body>header .brand{flex:1;min-width:0;font-size:11px;white-space:nowrap}body>header small{font-size:8px;letter-spacing:0}body>header .push{margin-left:0;white-space:nowrap;font-size:10px}body>header #theme{font-size:10px;padding:6px 8px;white-space:nowrap}body>header .logo{flex:none;width:28px;height:28px}}
+
+/* Exact Minecraft release filters; other game layouts retain their existing grid. */
+.release-match{padding:3px 0;overflow-wrap:anywhere}.release-match+.release-match{border-top:1px solid var(--border)}.release-match b{color:var(--ink)}
+@media(min-width:1181px){body[data-game="minecraft-java"] .controls{grid-template-columns:minmax(200px,1.75fr) repeat(6,minmax(80px,1fr)) minmax(60px,auto) auto}}

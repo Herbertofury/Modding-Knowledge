@@ -14,6 +14,12 @@
   },
   "entities": [
     {
+      "id": "github:repo:192666786",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Jade"
+    },
+    {
       "id": "modrinth:project:1s5x833P",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -56,6 +62,18 @@
       "name": "ImmediatelyFast"
     },
     {
+      "id": "modrinth:project:8shC1gFX",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "BetterF3"
+    },
+    {
+      "id": "modrinth:project:9s6osm5g",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Cloth Config API"
+    },
+    {
       "id": "modrinth:project:9x4t8DlQ",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -78,6 +96,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Exordium"
+    },
+    {
+      "id": "modrinth:project:GcWjdA9I",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "MaLiLib"
     },
     {
       "id": "modrinth:project:H8CaAYZC",
@@ -140,6 +164,12 @@
       "name": "Indium"
     },
     {
+      "id": "modrinth:project:P7dR8mSH",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Fabric API"
+    },
+    {
       "id": "modrinth:project:PtjYWJkn",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -162,6 +192,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Sophisticated Backpacks"
+    },
+    {
+      "id": "modrinth:project:UMxybHE8",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "MiniHUD"
     },
     {
       "id": "modrinth:project:VD1aynYU",
@@ -200,6 +236,12 @@
       "name": "Mouse Tweaks"
     },
     {
+      "id": "modrinth:project:bEpr0Arc",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Litematica"
+    },
+    {
       "id": "modrinth:project:cO40ZIg3",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -222,6 +264,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Krypton"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "EMI"
     },
     {
       "id": "modrinth:project:g96Z4WVZ",
@@ -254,6 +302,12 @@
       "name": "LazyDFU"
     },
     {
+      "id": "modrinth:project:j2HhbEE7",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "EMI Trades"
+    },
+    {
       "id": "modrinth:project:l6YH9Als",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -264,6 +318,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Craft From Chests"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Roughly Enough Items (REI)"
     },
     {
       "id": "modrinth:project:nvQ28o2i",
@@ -284,6 +344,12 @@
       "name": "Alternate Current"
     },
     {
+      "id": "modrinth:project:sG4TqDb8",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "EMI Ores"
+    },
+    {
       "id": "modrinth:project:uCdwusMi",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -294,9 +360,67 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "FerriteCore"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "EMI Enchanting"
     }
   ],
   "observations": [
+    {
+      "id": "github:repo:192666786:collection:5e2b8d9cacd256a7f2ad",
+      "entity_id": "github:repo:192666786",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Fsg63VLw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"CC-BY-NC-SA-4.0\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"11.13.4+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/jade/version/Fsg63VLw\",\"release_date\":\"2026-12-17T06:26:18.788220Z\",\"release_id\":\"Fsg63VLw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): forge, neoforge. Client-only basic inspection is possible, but storage, fuel and certain other details require matching server-side support. 26.4.3 Fabric/Quilt and NeoForge are listed stable releases for 26.4 and 26.4.1; Forge branch is historical. CC-BY-NC-SA-4.0 applies; catalog contains factual metadata only, not code or assets. Some recipe lookup shortcuts require a compatible recipe viewer.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "11.13.4+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:192666786:collection:aad3a506889afbf3475a",
+      "entity_id": "github:repo:192666786",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TGzBmrcQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"CC-BY-NC-SA-4.0\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.3+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/jade/version/TGzBmrcQ\",\"release_date\":\"2026-12-18T01:21:22.573901Z\",\"release_id\":\"TGzBmrcQ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): neoforge. Client-only basic inspection is possible, but storage, fuel and certain other details require matching server-side support. 26.4.3 Fabric/Quilt and NeoForge are listed stable releases for 26.4 and 26.4.1; Forge branch is historical. CC-BY-NC-SA-4.0 applies; catalog contains factual metadata only, not code or assets. Some recipe lookup shortcuts require a compatible recipe viewer.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "26.4.3+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:192666786:collection:bfaec767da9a2fabd482",
+      "entity_id": "github:repo:192666786",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cyoM09gp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"CC-BY-NC-SA-4.0\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"26.4.3+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/jade/version/cyoM09gp\",\"release_date\":\"2026-12-18T01:22:55.377962Z\",\"release_id\":\"cyoM09gp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric, quilt. Client-only basic inspection is possible, but storage, fuel and certain other details require matching server-side support. 26.4.3 Fabric/Quilt and NeoForge are listed stable releases for 26.4 and 26.4.1; Forge branch is historical. CC-BY-NC-SA-4.0 applies; catalog contains factual metadata only, not code or assets. Some recipe lookup shortcuts require a compatible recipe viewer.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "26.4.3+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:192666786:collection:e6b9fadefc74ec2e14ed",
+      "entity_id": "github:repo:192666786",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/jade",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Client-only basic inspection is possible, but storage, fuel and certain other details require matching server-side support. 26.4.3 Fabric/Quilt and NeoForge are listed stable releases for 26.4 and 26.4.1; Forge branch is historical. CC-BY-NC-SA-4.0 applies; catalog contains factual metadata only, not code or assets. Some recipe lookup shortcuts require a compatible recipe viewer.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":78675189,\"followers\":9824,\"license\":\"CC-BY-NC-SA-4.0\",\"modrinth_project_id\":\"nvQzSEkH\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/Snownee/Jade\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Configurable information HUD showing the targeted block, entity or item and relevant data, implementing a modern Hwyla/Waila-style inspection overlay plus addon support.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "modrinth:project:1s5x833P:collection:0de42089e7fff29d68ec",
       "entity_id": "modrinth:project:1s5x833P",
@@ -558,6 +682,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:8shC1gFX:collection:6147cdbf70cb4df8d47f",
+      "entity_id": "modrinth:project:8shC1gFX",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1rOnEBD0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"20.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/betterf3/version/1rOnEBD0\",\"release_date\":\"2026-10-04T20:11:20.139426Z\",\"release_id\":\"1rOnEBD0\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Latest listed 20.0.0 targets 26.3 only (NeoForge or Fabric/Quilt variants); no 26.4.1 release listed. Client-side; config UI uses Cloth Config, ModMenu optional on Fabric. No runtime testing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "20.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:8shC1gFX:collection:6dfeecc9dbdd17fb97d8",
+      "entity_id": "modrinth:project:8shC1gFX",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XB7u4eSf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"20.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/betterf3/version/XB7u4eSf\",\"release_date\":\"2026-10-04T20:11:17.131077Z\",\"release_id\":\"XB7u4eSf\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): fabric, quilt. Latest listed 20.0.0 targets 26.3 only (NeoForge or Fabric/Quilt variants); no 26.4.1 release listed. Client-side; config UI uses Cloth Config, ModMenu optional on Fabric. No runtime testing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "20.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:8shC1gFX:collection:b8357ffea5364cb3133d",
+      "entity_id": "modrinth:project:8shC1gFX",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/betterf3",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Latest listed 20.0.0 targets 26.3 only (NeoForge or Fabric/Quilt variants); no 26.4.1 release listed. Client-side; config UI uses Cloth Config, ModMenu optional on Fabric. No runtime testing.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":38132439,\"followers\":11863,\"license\":\"MIT\",\"modrinth_project_id\":\"8shC1gFX\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/TreyRuffy/BetterF3\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Customizable client debug display replacing the standard F3 HUD, with configurable text modules, positions, colors, spacing, shadows, and animations.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:9s6osm5g:collection:23cbe283969d53836e38",
+      "entity_id": "modrinth:project:9s6osm5g",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6W1CjOUZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Libraries & modding tools\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.173+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cloth-config/version/6W1CjOUZ\",\"release_date\":\"2026-12-13T10:41:53.111323Z\",\"release_id\":\"6W1CjOUZ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "26.4.173+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:9s6osm5g:collection:31a1990cc9af9dba6675",
+      "entity_id": "modrinth:project:9s6osm5g",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/cloth-config",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Libraries & modding tools\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":200059800,\"followers\":17577,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"9s6osm5g\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Configuration screen library for Minecraft mods.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:9s6osm5g:collection:ab4236bc7816cd1dfdff",
+      "entity_id": "modrinth:project:9s6osm5g",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/EacS3VTc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1, 26.1.1, 26.1.2\",\"category\":\"Libraries & modding tools\",\"completeness\":\"partial\",\"game_versions\":[\"26.1\",\"26.1.1\",\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.1.170+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/cloth-config/version/EacS3VTc\",\"release_date\":\"2026-12-13T10:41:59.557915Z\",\"release_id\":\"EacS3VTc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.1, 26.1.1, 26.1.2; loader(s): neoforge. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1, 26.1.1, 26.1.2",
+      "mod_version": "26.1.170+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:9x4t8DlQ:collection:11a7a5f08a28ff0c7cf2",
       "entity_id": "modrinth:project:9x4t8DlQ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -681,6 +883,32 @@
       "source_url": "https://modrinth.com/mod/exordium",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Performance & optimization\",\"caveat\":\"Author lists incompatibility with VulkanMod and Canvas, MiniHUD FPS display issue, and Fast Crosshair/ImmediatelyFast limitation. BetterF3 requires disabling slide animation or debug-screen buffering. Only vanilla GUI is supported; NeoForge/Forge builds have no guarantees. Latest 26.1.x Fabric build does not imply 26.1.x NeoForge/Forge support.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":6586099,\"followers\":1803,\"license\":\"GPL-3.0-only\",\"maintenance\":\"not_actively_maintained\",\"modrinth_project_id\":\"DynYZEae\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/tr7zw/Exordium\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side GUI frame-rate reduction to free CPU/GPU resources for world rendering. Author explicitly states no active maintenance or compatibility guarantees; custom GUI mods and several rendering mods can conflict. Occasional releases do not mean active development.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:GcWjdA9I:collection:0dd5cfa43b0b73c1311e",
+      "entity_id": "modrinth:project:GcWjdA9I",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2j9AnLrn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Libraries & modding tools\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.31.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/malilib/version/2j9AnLrn\",\"release_date\":\"2026-12-27T18:10:20.947510Z\",\"release_id\":\"2j9AnLrn\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "0.31.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:GcWjdA9I:collection:47594e4a9f786f25d9a7",
+      "entity_id": "modrinth:project:GcWjdA9I",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/malilib",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Libraries & modding tools\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":41995009,\"followers\":6683,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"GcWjdA9I\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side library supplying shared configuration and utility code for dependent Minecraft mods.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -1494,6 +1722,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:P7dR8mSH:collection:73892223afb367a3e07d",
+      "entity_id": "modrinth:project:P7dR8mSH",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/fabric-api",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Libraries & modding tools\",\"caveat\":\"Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":310630854,\"followers\":39103,\"license\":\"Apache-2.0\",\"modrinth_project_id\":\"P7dR8mSH\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Core libraries and hooks shared by Fabric mods.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:P7dR8mSH:collection:b00f996be5fe777d3176",
+      "entity_id": "modrinth:project:P7dR8mSH",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/PBs6hru1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Libraries & modding tools\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.170.1+26.4.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fabric-api/version/PBs6hru1\",\"release_date\":\"2026-12-22T14:27:32.620610Z\",\"release_id\":\"PBs6hru1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric. Newest listed releases are selected independently by publication time, release type and 26.4.1 compatibility; published metadata only, not runtime validated. Match the exact loader and build.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "0.170.1+26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:PtjYWJkn:collection:6735ca1427c366e3101a",
       "entity_id": "modrinth:project:PtjYWJkn",
       "source_id": "manual-facts-modrinth-com",
@@ -1643,6 +1897,32 @@
       "source_url": "https://modrinth.com/mod/sophisticated-backpacks",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\",\"completeness\":\"partial\",\"downloads\":22612803,\"followers\":2514,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"TyCTlI4b\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/P3pp3rF1y/SophisticatedBackpacks\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Placeable, color-customizable portable Minecraft Java backpacks with tier upgrades and storage/utility upgrades. Modrinth project license All Rights Reserved: metadata/link only.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:UMxybHE8:collection:84e65f5587ceea19bef4",
+      "entity_id": "modrinth:project:UMxybHE8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/PtfceDCk",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.42.2\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/minihud/version/PtfceDCk\",\"release_date\":\"2026-12-27T18:25:59.341899Z\",\"release_id\":\"PtfceDCk\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric. Requires MaLiLib. Not a server mod; Servux is the separate server-side companion. Latest official release lists Fabric 26.4 and 26.4.1 only. Author notes imperfect sphere shape; runtime compatibility untested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "0.42.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:UMxybHE8:collection:df24c75533b9536eda2c",
+      "entity_id": "modrinth:project:UMxybHE8",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/minihud",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Requires MaLiLib. Not a server mod; Servux is the separate server-side companion. Latest official release lists Fabric 26.4 and 26.4.1 only. Author notes imperfect sphere shape; runtime compatibility untested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":7378180,\"followers\":3794,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"UMxybHE8\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/maruohon/minihud/\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side compact informational HUD with optional visualization layers for light, world and slime chunks, structure bounds, region boundaries, and shapes.\"}",
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -1845,6 +2125,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:bEpr0Arc:collection:6b3b036a7e9738d93a63",
+      "entity_id": "modrinth:project:bEpr0Arc",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/litematica",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Latest official release is Fabric 26.4/26.4.1; modern Forge ports are third-party; printer features rely on extensions. Official description warns schematic rendering can malfunction with shaders on MC1.21.3+, including Iris, and recommends disabling shaders for use. No runtime testing.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":30251412,\"followers\":9561,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"bEpr0Arc\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/sakura-ryoko/litematica\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side schematic tools for displaying construction plans and assisting creative and survival builds.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bEpr0Arc:collection:ba8edefd4d7da6411640",
+      "entity_id": "modrinth:project:bEpr0Arc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/grGye6UL",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.30.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/litematica/version/grGye6UL\",\"release_date\":\"2026-12-27T18:33:10.772799Z\",\"release_id\":\"grGye6UL\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4.1, 26.4; loader(s): fabric. Latest official release is Fabric 26.4/26.4.1; modern Forge ports are third-party; printer features rely on extensions. Official description warns schematic rendering can malfunction with shaders on MC1.21.3+, including Iris, and recommends disabling shaders for use. No runtime testing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "0.30.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:cO40ZIg3:collection:252f56a10d5e314e38e6",
       "entity_id": "modrinth:project:cO40ZIg3",
       "source_id": "manual-facts-api-modrinth-com",
@@ -2027,6 +2333,97 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:fRiHVvU7:collection:6381c46a748cf35f40f8",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/5sIPA1To",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.24+1.21.1+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/5sIPA1To\",\"release_date\":\"2026-05-13T06:21:14.878169Z\",\"release_id\":\"5sIPA1To\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.1.24+1.21.1+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:b390b0149d54a164f932",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/emi",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":32507734,\"followers\":3068,\"license\":\"MIT\",\"modrinth_project_id\":\"fRiHVvU7\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/emilyploszaj/emi/\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Item and recipe browser with search, bookmarks, craftable filtering, recipe dependency trees, ingredient-cost calculation, and quick-craft controls. Can combine recipe data from a compatible JEI installation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:bca51adc10a1cdef8cda",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fgTjvcl1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"1.1.24+1.19.2+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/fgTjvcl1\",\"release_date\":\"2026-05-13T06:16:48.685668Z\",\"release_id\":\"fgTjvcl1\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2; loader(s): fabric, quilt. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.1.24+1.19.2+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:be6154ae077baa87f984",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/on5GT1qh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"1.1.24+1.21.1+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/on5GT1qh\",\"release_date\":\"2026-05-13T06:21:13.679362Z\",\"release_id\":\"on5GT1qh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric, quilt. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.1.24+1.21.1+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:e33553b02346957a5fe2",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lvh62wOB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.1.24+1.19.2+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/lvh62wOB\",\"release_date\":\"2026-05-13T06:16:50.417039Z\",\"release_id\":\"lvh62wOB\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2; loader(s): forge. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.1.24+1.19.2+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:e4d16d5eb35ce99e5f4f",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Axuu9I9R",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.1.24+1.20.1+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/Axuu9I9R\",\"release_date\":\"2026-05-13T06:18:13.985192Z\",\"release_id\":\"Axuu9I9R\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.24+1.20.1+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:fRiHVvU7:collection:f7b1158b9ecdf3ab2751",
+      "entity_id": "modrinth:project:fRiHVvU7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YbXDHf8W",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"1.1.24+1.20.1+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi/version/YbXDHf8W\",\"release_date\":\"2026-05-13T06:18:12.198263Z\",\"release_id\":\"YbXDHf8W\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric, quilt. Latest listed 1.1.24 release family covers 1.19.2, 1.20.1 and 1.21.1 on the specifically recorded loaders; no official 26.x or 26.4.1 artifact in the 714 listed-version inventory. Client required, server optional; Fabric/Quilt API dependencies still apply.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.24+1.20.1+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:g96Z4WVZ:collection:a8fdab43383369d1d2c4",
       "entity_id": "modrinth:project:g96Z4WVZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -2196,6 +2593,71 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:j2HhbEE7:collection:545f7d2aa9840549a867",
+      "entity_id": "modrinth:project:j2HhbEE7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LBT7pcVH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"forge-1.2.1+mc1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emitrades/version/LBT7pcVH\",\"release_date\":\"2023-11-26T01:20:56.880729Z\",\"release_id\":\"LBT7pcVH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. No listed Minecraft 26.4.1 or post-1.20.4 builds. Provider marks client only; latest NeoForge 1.20.4 and Fabric/Quilt 1.20.4 are separate artifacts while Forge latest is 1.20.1. Display configuration requires manual file editing per project page; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "forge-1.2.1+mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:j2HhbEE7:collection:96bdedc940d7aac806c1",
+      "entity_id": "modrinth:project:j2HhbEE7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TNdPlgKf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"neoforge-1.3.0+mc1.20.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emitrades/version/TNdPlgKf\",\"release_date\":\"2024-01-13T13:28:56.631820Z\",\"release_id\":\"TNdPlgKf\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.4; loader(s): neoforge. No listed Minecraft 26.4.1 or post-1.20.4 builds. Provider marks client only; latest NeoForge 1.20.4 and Fabric/Quilt 1.20.4 are separate artifacts while Forge latest is 1.20.1. Display configuration requires manual file editing per project page; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.4",
+      "mod_version": "neoforge-1.3.0+mc1.20.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:j2HhbEE7:collection:a61c08cd5446bb007ae3",
+      "entity_id": "modrinth:project:j2HhbEE7",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/emitrades",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"No listed Minecraft 26.4.1 or post-1.20.4 builds. Provider marks client only; latest NeoForge 1.20.4 and Fabric/Quilt 1.20.4 are separate artifacts while Forge latest is 1.20.1. Display configuration requires manual file editing per project page; no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":6605677,\"followers\":415,\"license\":\"MIT\",\"modrinth_project_id\":\"j2HhbEE7\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/Prismwork/EMITrades\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"EMI information addon displaying villager and wandering-trader offers, payment requirements and trade levels.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:j2HhbEE7:collection:e081cfd947e208113c8f",
+      "entity_id": "modrinth:project:j2HhbEE7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ihis4OcC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"fabric-1.3.0+mc1.20.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emitrades/version/ihis4OcC\",\"release_date\":\"2024-01-13T13:28:31.221586Z\",\"release_id\":\"ihis4OcC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.4; loader(s): fabric, quilt. No listed Minecraft 26.4.1 or post-1.20.4 builds. Provider marks client only; latest NeoForge 1.20.4 and Fabric/Quilt 1.20.4 are separate artifacts while Forge latest is 1.20.1. Display configuration requires manual file editing per project page; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.4",
+      "mod_version": "fabric-1.3.0+mc1.20.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:j2HhbEE7:collection:ef28746c506561da3fa0",
+      "entity_id": "modrinth:project:j2HhbEE7",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kWMqVWTm",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"fabric-1.2.1+mc1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emitrades/version/kWMqVWTm\",\"release_date\":\"2023-11-26T01:20:52.561174Z\",\"release_id\":\"kWMqVWTm\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric, quilt. No listed Minecraft 26.4.1 or post-1.20.4 builds. Provider marks client only; latest NeoForge 1.20.4 and Fabric/Quilt 1.20.4 are separate artifacts while Forge latest is 1.20.1. Display configuration requires manual file editing per project page; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "fabric-1.2.1+mc1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:l6YH9Als:collection:09347618aa4d10873e2c",
       "entity_id": "modrinth:project:l6YH9Als",
       "source_id": "manual-facts-api-modrinth-com",
@@ -2270,6 +2732,71 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA:collection:36c2fea92ee228653aaf",
+      "entity_id": "modrinth:project:nfn13YXA",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/rei",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"26.4.827 Fabric is a listed release for 26.4 and 26.4.1, NeoForge counterpart is a beta, not stable. No current Forge, Rift or separately tagged Quilt artifact; historic Forge latest is 1.20.4 beta, Rift is 1.13.2 release. Fabric compatibility with Quilt is creator-claimed, not a 26.4.1 Quilt loader tag. Paid snapshot material not included.\",\"client_side\":\"optional\",\"completeness\":\"partial\",\"downloads\":28414080,\"followers\":4549,\"license\":\"MIT\",\"modrinth_project_id\":\"nfn13YXA\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/shedaniel/RoughlyEnoughItems\",\"review_count\":null,\"server_side\":\"optional\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Configurable item and recipe browser with item bookmarks, recipe export, and search filters for mod, tooltip, tag, quoted text and regex. Offers JEI-plugin compatibility on some Forge configurations.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA:collection:550bd4e00eaeaf3f8ec4",
+      "entity_id": "modrinth:project:nfn13YXA",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/VvjG778i",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.13.2\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.13.2\"],\"license\":\"MIT\",\"loaders\":[\"rift\"],\"mod_version\":\"2.10.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/rei/version/VvjG778i\",\"release_date\":\"2022-06-11T10:15:26.365247Z\",\"release_id\":\"VvjG778i\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.13.2; loader(s): rift. 26.4.827 Fabric is a listed release for 26.4 and 26.4.1, NeoForge counterpart is a beta, not stable. No current Forge, Rift or separately tagged Quilt artifact; historic Forge latest is 1.20.4 beta, Rift is 1.13.2 release. Fabric compatibility with Quilt is creator-claimed, not a 26.4.1 Quilt loader tag. Paid snapshot material not included.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.13.2",
+      "mod_version": "2.10.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA:collection:8b4c8367594757e34c5c",
+      "entity_id": "modrinth:project:nfn13YXA",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rIdsy7Le",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.4\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.4\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"14.1.786+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/rei/version/rIdsy7Le\",\"release_date\":\"2024-10-26T09:11:30.336647Z\",\"release_id\":\"rIdsy7Le\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 1.20.4; loader(s): forge. 26.4.827 Fabric is a listed release for 26.4 and 26.4.1, NeoForge counterpart is a beta, not stable. No current Forge, Rift or separately tagged Quilt artifact; historic Forge latest is 1.20.4 beta, Rift is 1.13.2 release. Fabric compatibility with Quilt is creator-claimed, not a 26.4.1 Quilt loader tag. Paid snapshot material not included.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.4",
+      "mod_version": "14.1.786+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA:collection:cc57c47b6354a2740ddd",
+      "entity_id": "modrinth:project:nfn13YXA",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/sqdaRdMs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.827+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/rei/version/sqdaRdMs\",\"release_date\":\"2026-12-20T20:10:41.448239Z\",\"release_id\":\"sqdaRdMs\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed beta for 26.4, 26.4.1; loader(s): neoforge. 26.4.827 Fabric is a listed release for 26.4 and 26.4.1, NeoForge counterpart is a beta, not stable. No current Forge, Rift or separately tagged Quilt artifact; historic Forge latest is 1.20.4 beta, Rift is 1.13.2 release. Fabric compatibility with Quilt is creator-claimed, not a 26.4.1 Quilt loader tag. Paid snapshot material not included.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "26.4.827+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:nfn13YXA:collection:de6782fe5bf2efc3b8da",
+      "entity_id": "modrinth:project:nfn13YXA",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xV4m3YdH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"26.4.827+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/rei/version/xV4m3YdH\",\"release_date\":\"2026-12-20T20:10:35.310750Z\",\"release_id\":\"xV4m3YdH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. 26.4.827 Fabric is a listed release for 26.4 and 26.4.1, NeoForge counterpart is a beta, not stable. No current Forge, Rift or separately tagged Quilt artifact; historic Forge latest is 1.20.4 beta, Rift is 1.13.2 release. Fabric compatibility with Quilt is creator-claimed, not a 26.4.1 Quilt loader tag. Paid snapshot material not included.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "26.4.827+fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -2352,6 +2879,97 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:sG4TqDb8:collection:0ac90102b631f02e2cc4",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/V9MBlo0q",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3+1.19.2+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/V9MBlo0q\",\"release_date\":\"2026-06-15T20:02:50.423890Z\",\"release_id\":\"V9MBlo0q\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2; loader(s): fabric. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.3+1.19.2+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:220c5b81de61cb2bcf37",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/MFaIVu0T",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3+1.20.1+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/MFaIVu0T\",\"release_date\":\"2026-06-15T20:03:41.877890Z\",\"release_id\":\"MFaIVu0T\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3+1.20.1+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:3d5dc974b8c0c600d53b",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JeMEQHWY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.3+1.20.1+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/JeMEQHWY\",\"release_date\":\"2026-06-15T20:03:59.923196Z\",\"release_id\":\"JeMEQHWY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3+1.20.1+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:58f8c60183ee0dff19ce",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/CWmRy3QO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.3+1.19.2+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/CWmRy3QO\",\"release_date\":\"2026-06-15T20:03:18.279340Z\",\"release_id\":\"CWmRy3QO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19.2; loader(s): forge. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.3+1.19.2+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:be0d8ae87f9ca652f3b7",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HpfyBzQQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3+1.21.1+fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/HpfyBzQQ\",\"release_date\":\"2026-06-15T20:04:15.228054Z\",\"release_id\":\"HpfyBzQQ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3+1.21.1+fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:cf5d99607ac758d0a7e3",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/V2MXZKsX",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3+1.21.1+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-ores/version/V2MXZKsX\",\"release_date\":\"2026-06-15T20:04:34.108206Z\",\"release_id\":\"V2MXZKsX\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3+1.21.1+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:sG4TqDb8:collection:f3cd1c0593afede584d6",
+      "entity_id": "modrinth:project:sG4TqDb8",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/emi-ores",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"Requires both client and server components; authors state single-sided install silently disables itself. Supports only listed historical 1.19.2/1.20.1/1.21.1, no 26.4.1. Modrinth page states biome icons are CC BY-NC-SA 3.0 by Minecraft Wiki contributors, distinct from code license; metadata and links only. No runtime or universal modded-ore coverage claim.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":8536399,\"followers\":197,\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"sG4TqDb8\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/Abbie5/emi-ores\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"EMI ore-generation viewer derived from datapack configured and placed features; presents height distribution, veins and biome constraints for supported ores.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:uCdwusMi:collection:0e7633a9be45652b260b",
       "entity_id": "modrinth:project:uCdwusMi",
       "source_id": "manual-facts-modrinth-com",
@@ -2400,6 +3018,97 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:1261b92bacf4038870ee",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/pcarvk8U",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"0.1.1+1.21\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/pcarvk8U\",\"release_date\":\"2024-08-31T16:17:01.805826Z\",\"release_id\":\"pcarvk8U\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric, quilt. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "0.1.1+1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:2ac21d94fdf0105a5f9f",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/s8VlWyjj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"0.1.2+1.20.1+forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/s8VlWyjj\",\"release_date\":\"2024-09-18T02:19:29.092409Z\",\"release_id\":\"s8VlWyjj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.1.2+1.20.1+forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:455ff872c4bb7885509c",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ld2zsfK3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.1.2+1.21\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/ld2zsfK3\",\"release_date\":\"2024-09-18T02:21:02.603533Z\",\"release_id\":\"ld2zsfK3\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "0.1.2+1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:4b2ce1a2914d36b5a998",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ZyJ6TKvh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.1.2+1.21+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/ZyJ6TKvh\",\"release_date\":\"2024-09-18T02:20:17.475071Z\",\"release_id\":\"ZyJ6TKvh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): neoforge. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "0.1.2+1.21+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:543f2255d89e5f38c74d",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/emi-enchanting",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Interface, recipes & utilities\",\"caveat\":\"No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":9714858,\"followers\":306,\"license\":\"MIT\",\"modrinth_project_id\":\"wbWoo11W\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"repository\":\"https://github.com/fzzyhmstrs/EMI_enchanting/\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Client-side information extension for EMI showing enchantment attributes, eligible equipment, conflict lists and localized descriptions.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:5a2530e19c70eee295c9",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lb6uuVk3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.1.2+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/lb6uuVk3\",\"release_date\":\"2024-09-18T02:20:41.641378Z\",\"release_id\":\"lb6uuVk3\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6; loader(s): fabric. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6",
+      "mod_version": "0.1.2+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:wbWoo11W:collection:8cb6077fe917f38d3114",
+      "entity_id": "modrinth:project:wbWoo11W",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HNd1SJ3B",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6\",\"category\":\"Interface, recipes & utilities\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"0.1.1+1.20.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/emi-enchanting/version/HNd1SJ3B\",\"release_date\":\"2024-08-31T15:21:29.967163Z\",\"release_id\":\"HNd1SJ3B\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6; loader(s): fabric, quilt. No listed Minecraft 26.4.1 or post-1.21.1 build. Latest 0.1.2 releases have distinct game-version and loader metadata; Quilt appears in older 0.1.1 Fabric-tagged releases but not the newest 0.1.2 Fabric builds. No installation or compatibility test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6",
+      "mod_version": "0.1.1+1.20.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
