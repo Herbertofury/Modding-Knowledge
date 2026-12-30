@@ -18,6 +18,12 @@
       "name": "Faster Decompression"
     },
     {
+      "id": "nexus:fallout4:mod:111399",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Fusion Framework"
+    },
+    {
       "id": "nexus:fallout4:mod:111985",
       "game_id": "fallout4",
       "kind": "mod",
@@ -42,6 +48,12 @@
       "name": "Destructible World - Beta"
     },
     {
+      "id": "nexus:fallout4:mod:113498",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "AllieWays Engine Save Manager"
+    },
+    {
       "id": "nexus:fallout4:mod:12665",
       "game_id": "fallout4",
       "kind": "mod",
@@ -59,6 +71,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:111399:collection:820b1e554ae7b60f9b87",
+      "entity_id": "nexus:fallout4:mod:111399",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/111399",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Framework & compatibility\",\"completeness\":\"partial\",\"mod_version\":\"4.1.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Current Dec30 02:57 public header, exact4.1.1 delta not published. Prior4.1.0 shared stash workbench/garage, settings backup, startup/save/workbench/large-list crash fixes and optional safer saves default off. Exact runtime per file unverified; oldgen/NG/AE context, do not infer general compatibility or FPS gain.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -111,6 +136,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113498:collection:8997579d6120decd6b60",
+      "entity_id": "nexus:fallout4:mod:113498",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113498",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.11.240.0\",\"category\":\"Save management\",\"completeness\":\"partial\",\"license\":\"MIT\",\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/AllieWays/Fallout4-EngineSaveManager/releases/tag/v1.2.0\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Initial Dec30 02:34 Nexus / GitHub02:03 b46c3ef. AE1.11.240.0 F4SE DearModdingUI, rotating1–50 per-character slots,10 event/timer triggers/manual hotkey, main-thread scheduling, runtime auto/exit-save suppression, Faster Saves/Faster Papyrus bridge. Not raw save-speed boost; author in-game test only, rotation prunes old saves, backup/test copies first; no old-gen support established.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.11.240.0",
+      "mod_version": "1.2.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

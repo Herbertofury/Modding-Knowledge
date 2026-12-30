@@ -4,7 +4,7 @@
       "games": [
         "cyberpunk2077"
       ],
-      "sha256_lf": "0f1d4c56b143de9d526c1d83447c024db5aea37eefc0f878c6cbd18aad8fef90",
+      "sha256_lf": "9e83c55469f4f237af4d8e2c2ab76c0cc41dd96c726c0f9ddd3411e0e1418aa7",
       "sources": {
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
@@ -50,7 +50,7 @@
       "games": [
         "fallout4"
       ],
-      "sha256_lf": "8b168322ca8a1dcae20bded655f1b00320d569c8baf9e0797af219a9a98f8b03",
+      "sha256_lf": "f721cf9b46fb76998920ebcb55108473845f04a222d22b08c113613210b69735",
       "sources": {
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
@@ -260,7 +260,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "8d903ee0419baafa1a4376f43fb5c1188f8d26d5eeaa56ba6105e443103a21e3",
+      "sha256_lf": "b79fd3795d1b0f4b63ef35093865ba427acf74a2d8966c1e18145ed3c8d05985",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -306,8 +306,18 @@
       "games": [
         "sims3"
       ],
-      "sha256_lf": "5fd9c9ca77ac02a4a43840f680fd2c8d329aa1b32f10247880e95f1f636219f2",
+      "sha256_lf": "49bfd3bdb2c54473b659845e3e4476e513db95dbcfe2c31e4e8852c3db934876",
       "sources": {
+        "manual-facts-db-modthesims-info": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "db.modthesims.info"
+          ],
+          "policy_url": "https://db.modthesims.info/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-www-patreon-com": {
           "allow_publish": true,
           "allow_retain": true,
@@ -462,7 +472,7 @@
       "games": [
         "sims4"
       ],
-      "sha256_lf": "e0dc032c2e3394e3f66dbdb7edbd0d976f2518e0bc19309f43d115c1cf1b106f",
+      "sha256_lf": "fd2c6f3ba97cb9747353f380c57813516c04a28c8296f178a065f3b27afa8a72",
       "sources": {
         "manual-facts-www-curseforge-com": {
           "allow_publish": true,
@@ -528,7 +538,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "1bb0e27c8a761f1e19ae31dba695587461d8b4c6a6d86e2563e2bd9955644166",
+      "sha256_lf": "1632bda1eb76bd4a79a46e5975745438f384722dd13c40a4ba0ead8ccc1e652e",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

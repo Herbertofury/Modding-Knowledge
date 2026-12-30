@@ -136,6 +136,12 @@
       "name": "Multithreaded Physics NG"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202730",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Crowd Engine"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:203922",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -178,16 +184,46 @@
       "name": "Fus Ro Swap - GTA like character swap"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206410",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "StrandHair - TressFX Hair Engine"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206486",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "StrandHair authoring kit"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206519",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Mysterious Argonian Flying Machine"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206594",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "SKSE Startup Timer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206655",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "BodySlide converter"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:42161",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "NGIO - No Grass In Objects"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:57339",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "FSMP - Faster HDT-SMP"
     }
   ],
   "observations": [
@@ -478,6 +514,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202730:collection:96e59fc77ec60f82f5a9",
+      "entity_id": "nexus:skyrimspecialedition:mod:202730",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202730",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.7.104\",\"category\":\"Animation & performance\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"2.3.27\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 01:54AM author release avoids pathological grounding-ray freeze from invalid scripted impact-effect vectors/distances; 2.3.26 respects user shadow distance after crowd, 2.3.25 Dismembering Framework body-part handling. Address checks1.5.97/1.6.640/1.6.659 GOG/1.6.1170/1.6.1179 GOG/1.7.104; author actual gameplay only1.7.104. SKSE and Address Library. No blanket FPS proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.7.104",
+      "mod_version": "2.3.27",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:203922:collection:75b163cda04f0bcca66e",
       "entity_id": "nexus:skyrimspecialedition:mod:203922",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -634,6 +683,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206410:collection:16b5163db65b957631c4",
+      "entity_id": "nexus:skyrimspecialedition:mod:206410",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206410",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.6.1170\",\"category\":\"Hair physics & rendering\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/hasaryo/StrandHair\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec29 public first release, GPU strand simulation/native lighting, no CS/ENB required, ordinary mesh fallback distance/cap/loading, NPCs off default. Author reports RTX5060 single head1.4–4.8ms GPU/frame and190–310MB VRAM/head, not RTX4090/TS4 proof. Targets SE1.5.97/AE1.6.x/1.7.x and VR1.4.15; only1.6.1170 actual gameplay tested. Matching SKSE/Address Library, authored strand hair required, not automatic CC conversion. CS2.1.5 tested, ENB untested; clipping/collar/TAA limitations. GPL3+ CommonLibSSE-NG Modding Exception; TressFX4.1 shaders MIT.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206486:collection:56735620ffc8d7a0f1f2",
+      "entity_id": "nexus:skyrimspecialedition:mod:206486",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206486",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Hair authoring & conversion\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Companion Blender strand curve authoring kit with preview/fallback mesh; authored assets required, no universal existing hair conversion. Public reference, no asset redistribution or direct Sims4 parity.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206519:collection:443a3870e2b59b92501a",
       "entity_id": "nexus:skyrimspecialedition:mod:206519",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -647,6 +722,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206594:collection:121cf24a490540cf7123",
+      "entity_id": "nexus:skyrimspecialedition:mod:206594",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206594",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.6.1170\",\"category\":\"Performance measurement\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"New Dec30 04:49AM public header, times SKSE startup until usable main menu, log and CSV, excludes mod-manager prelaunch, process-start fallback; no ESP. SKSE64 and matching Address Library, author only tested1.6.1170/SKSE2.2.8. No speed gain itself; distinguish warm/cold cache and other plugin init timing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206655:collection:d5fff3f074040ea150b3",
+      "entity_id": "nexus:skyrimspecialedition:mod:206655",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206655",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Outfit & asset tools\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 09:35AM Python script applies slider conversions across outfit sets via generated XML and Outfit Studio/BodySlide batch build. Both Python and BodySlide required. Author claim only; test copies, no exact game version or conversion fidelity independently proven.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:42161:collection:a9d4956041d3da36baae",
       "entity_id": "nexus:skyrimspecialedition:mod:42161",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -656,6 +757,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "2.3.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:57339:collection:8eebf641e18eeda123a8",
+      "entity_id": "nexus:skyrimspecialedition:mod:57339",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/DaymareOn/hdtSMP64/releases/tag/v4.2.0-beta.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Hair & cloth physics\",\"completeness\":\"partial\",\"mod_version\":\"4.2.0-beta.3\",\"nexus_url\":\"https://www.nexusmods.com/skyrimspecialedition/mods/57339\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30T10:57:16Z\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Official Dec30 10:57:16Z GitHub 3cfa5de57362a9bcf1cb10417941737fbcbed7a9; Nexus header remains stable4.1.1 from Aug26. Beta reduces per-frame bone processing cost, adds cloth tearing/splitting and system APIs, world contacts/capsules, hair grip, fixes zero-scale bones, AltTab crash and sky wind direction. No numeric benchmark or current specific SKSE runtime confirmed; beta optional test only.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.2.0-beta.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }

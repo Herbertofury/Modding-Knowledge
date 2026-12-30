@@ -12,6 +12,12 @@
   },
   "entities": [
     {
+      "id": "nexus:cyberpunk2077:mod:34413",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Clean Inventory"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:40227",
       "game_id": "cyberpunk2077",
       "kind": "mod",
@@ -19,6 +25,19 @@
     }
   ],
   "observations": [
+    {
+      "id": "nexus:cyberpunk2077:mod:34413:collection:35c05847ccfaa52e1e49",
+      "entity_id": "nexus:cyberpunk2077:mod:34413",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/34413",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.50, 2.51\",\"category\":\"Inventory & UI\",\"completeness\":\"partial\",\"mod_version\":\"4.4.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec30 02:41. Vendor clothing-slot filtering, duplicate gear comparison, tier-aware spare-mod disassembly with review, dialog cancellation and missing search controls fixed. Windows Steam2.50/2.51 matching RED4ext/redscript; GOG/other untested, large stash may lag. Backup before irreversible disassembly.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.50, 2.51",
+      "mod_version": "4.4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "nexus:cyberpunk2077:mod:40227:collection:1c7ab81d282fc82c224d",
       "entity_id": "nexus:cyberpunk2077:mod:40227",

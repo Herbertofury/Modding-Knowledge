@@ -46,6 +46,7 @@
     "manual-facts-modrinth-com": "https://modrinth.com/",
     "manual-facts-multimc-org": "https://multimc.org/",
     "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
+    "manual-facts-db-modthesims-info": "https://db.modthesims.info/",
     "manual-facts-www-patreon-com": "https://www.patreon.com/",
     "manual-facts-aroundthesims3-com": "https://aroundthesims3.com/",
     "manual-facts-ellacharmed-wordpress-com": "https://ellacharmed.wordpress.com/",
@@ -362,6 +363,12 @@
       "game_id": "sims4",
       "kind": "mod",
       "name": "Pocket Photo Studio"
+    },
+    {
+      "id": "curseforge:sims4:project:random-cc-townies",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Random CC Townies"
     },
     {
       "id": "curseforge:sims4:project:reverence-dance-studio",
@@ -39768,6 +39775,12 @@
       "name": "Sophisticated Storage"
     },
     {
+      "id": "modrinth:project:hfawgVIF",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "FIght Club"
+    },
+    {
       "id": "modrinth:project:hqQqvaa4",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -39838,6 +39851,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Craft From Chests"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Forgeweave"
     },
     {
       "id": "modrinth:project:lWDHr9jE",
@@ -40116,6 +40135,12 @@
       "name": "EMI Enchanting"
     },
     {
+      "id": "modrinth:project:xHHbHfVj",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Ancestral Archetypes"
+    },
+    {
       "id": "modrinth:project:xO4qs4xy",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -40186,6 +40211,18 @@
       "game_id": "sims3",
       "kind": "mod",
       "name": "Sickness & Health"
+    },
+    {
+      "id": "modthesims:project:701789",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Cut Traits Revived"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:34413",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Clean Inventory"
     },
     {
       "id": "nexus:cyberpunk2077:mod:35436",
@@ -40320,6 +40357,12 @@
       "name": "ReSaver Plus Plus"
     },
     {
+      "id": "nexus:fallout4:mod:111399",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Fusion Framework"
+    },
+    {
       "id": "nexus:fallout4:mod:111469",
       "game_id": "fallout4",
       "kind": "mod",
@@ -40390,6 +40433,12 @@
       "game_id": "fallout4",
       "kind": "mod",
       "name": "Dynamic Mechanist Lair Settlement Overhaul"
+    },
+    {
+      "id": "nexus:fallout4:mod:113498",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "AllieWays Engine Save Manager"
     },
     {
       "id": "nexus:fallout4:mod:12631",
@@ -40783,6 +40832,12 @@
       "name": "SkyGolf"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202730",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Crowd Engine"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:203922",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -40879,10 +40934,34 @@
       "name": "Forefront"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206410",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "StrandHair - TressFX Hair Engine"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206486",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "StrandHair authoring kit"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206519",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Mysterious Argonian Flying Machine"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206594",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "SKSE Startup Timer"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206655",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "BodySlide converter"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:23316",
@@ -40919,6 +40998,12 @@
       "game_id": "skyrim-se",
       "kind": "tool",
       "name": "hkanno64"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:57339",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "FSMP - Faster HDT-SMP"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:60033",
@@ -42808,6 +42893,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:sims4:project:pocket-photo-studio:collection:32e4a480b0bd29e793e6",
+      "entity_id": "curseforge:sims4:project:pocket-photo-studio",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/pocket-photo-studio/files/10732551",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87\",\"category\":\"Photography & CAS\",\"completeness\":\"partial\",\"file_id\":\"10732551\",\"license\":\"ARR\",\"mod_version\":\"2.0.5\",\"observed_at\":\"2026-12-30\",\"project_id\":1752753,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec30 release ARR1.130.87. Temporary photo subject CAS outfit/hair/makeup edit without changing originals (author), custom pose import and paired selection fixes; groups8, CC pose/image import. Base game with script mods, new imports require restart, no animal poses/automatic props; not external CAS or occult parity proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87",
+      "mod_version": "2.0.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:sims4:project:pocket-photo-studio:collection:e28e507437aa6a91539a",
       "entity_id": "curseforge:sims4:project:pocket-photo-studio",
       "source_id": "manual-facts-www-curseforge-com",
@@ -42817,6 +42915,19 @@
       "observed_unix": 1798416000,
       "applicable_build": "1.130.87",
       "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:random-cc-townies:collection:2916b4b70961232e47cb",
+      "entity_id": "curseforge:sims4:project:random-cc-townies",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/random-cc-townies/files/10731594",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87.1020\",\"category\":\"Townie appearance automation\",\"completeness\":\"partial\",\"file_id\":\"10731594\",\"license\":\"ARR\",\"mod_version\":\"0.2.3\",\"observed_at\":\"2026-12-30\",\"project_id\":1906478,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 release label, creator beta, ARR. Automatic local CC outfit/hair/makeup, role models/exclusions, manual restyle/recent400 undo. No automatic changes played/premade households/minors/elders/nonhumans. Creator reports ModGuard1.5 compatibility fix, no independent false-positive determination. Windows1.130.87.1020 author tested; Mac/long saves untested, other townie appearance mods may conflict. Beta backup, do not disable security tooling.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.2.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -42856,6 +42967,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.130.87",
       "mod_version": "2.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:subtle-faces:collection:1fd46bc672be33c73f1f",
+      "entity_id": "curseforge:sims4:project:subtle-faces",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/subtle-faces/files/10731596",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87.1020\",\"category\":\"Animation & expression tools\",\"completeness\":\"partial\",\"file_id\":\"10731596\",\"license\":\"ARR\",\"mod_version\":\"0.2.1\",\"observed_at\":\"2026-12-30\",\"project_id\":1915223,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 release label, creator beta, ARR. Adjustable facial strength0–100%, ~4200 animation copies built from user game assets, author claims body animation/other overrides preserved. Background rebuild~1min and restart needed, ~290MB generated temporarily double. Windows1.130.87.1020 tested by author, OneDrive/Mac untested; ModGuard1.5 compatibility reported, do not disable security tools. No independent game lag or asset republishing permission.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.2.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -46422,6 +46546,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:682739783:collection:02218aa4711a71b741ba",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Si8FYYXW",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0+26.4-neoforge\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/Si8FYYXW\",\"release_date\":\"2026-12-30T12:39:56.305876Z\",\"release_id\":\"Si8FYYXW\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "3.0.0+26.4-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:682739783:collection:1cc5d315e56f698e1577",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/VLMmiFyF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0+26.2-neoforge\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/VLMmiFyF\",\"release_date\":\"2026-12-30T12:39:55.708017Z\",\"release_id\":\"VLMmiFyF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "3.0.0+26.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:682739783:collection:1cf806eb454c05d194ad",
       "entity_id": "github:repo:682739783",
       "source_id": "manual-facts-api-modrinth-com",
@@ -46487,6 +46637,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:682739783:collection:75e153faee3ead8b1273",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/e1KnQhyc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0+1.21.1-fabric\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/e1KnQhyc\",\"release_date\":\"2026-12-30T12:39:52.323707Z\",\"release_id\":\"e1KnQhyc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.0.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:682739783:collection:95cccc5504730d58e42c",
       "entity_id": "github:repo:682739783",
       "source_id": "manual-facts-api-modrinth-com",
@@ -46522,6 +46685,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.1.2",
       "mod_version": "2.6.0+26.1.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:682739783:collection:b6318c054065b36ff392",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1R6a1eEr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0+1.21.1-neoforge\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/1R6a1eEr\",\"release_date\":\"2026-12-30T12:39:53.220065Z\",\"release_id\":\"1R6a1eEr\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.0.0+1.21.1-neoforge",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -46578,6 +46754,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:682739783:collection:d41baf2e4c049ddd3254",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LPfU5Kqh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0+26.4-fabric\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/LPfU5Kqh\",\"release_date\":\"2026-12-30T12:39:56.619257Z\",\"release_id\":\"LPfU5Kqh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "3.0.0+26.4-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "github:repo:682739783:collection:d846f0d5224b5e20dfe4",
       "entity_id": "github:repo:682739783",
       "source_id": "manual-facts-github-com",
@@ -46626,6 +46815,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.2",
       "mod_version": "2.8.0+26.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:682739783:collection:fa71eec08c394fafad9e",
+      "entity_id": "github:repo:682739783",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DFF7JpPq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Audio & immersion\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0+26.2-fabric\",\"modrinth_project_id\":\"ZouiUX7t\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sound/version/DFF7JpPq\",\"release_date\":\"2026-12-30T12:39:53.928479Z\",\"release_id\":\"DFF7JpPq\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Adds configurable client audio feedback. Version 3.0.0 introduces selectable Recommended/Minimal/custom profiles, in-game creation and editing of block/item/screen sound groups, searchable pickers and animated previews. Volume ceiling rises to 200% and cooldown limit to two seconds. Fixes resource-pack block audio refresh and wrong first-interaction sounds from item tags. Existing settings migrate to custom profiles; resource-pack item/screen groups locked. Removed old modified-block toggle in favor of Minimal profile and outdated Spanish, Russian, simplified/traditional Chinese translations. Legacy duplicate sounds: events replaced by vanilla events; configs and group references migrate, but packs overriding sounds.json must target vanilla IDs and other external references need manual update. Client required/server unsupported; no 26.3 or 26.1.x in these six releases. No actual runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "3.0.0+26.2-fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -144923,6 +145125,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:hfawgVIF:collection:4d79cfb0ff803d8bbcdd",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/d1Nz3YKh",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/d1Nz3YKh\",\"release_date\":\"2026-12-30T00:40:20.084057Z\",\"release_id\":\"d1Nz3YKh\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hfawgVIF:collection:647b5714db3033e18afd",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ynpTHdFJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/ynpTHdFJ\",\"release_date\":\"2026-12-30T00:40:14.935828Z\",\"release_id\":\"ynpTHdFJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hfawgVIF:collection:6f6b27f1fcb8add2bfc3",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/uQyyIsym",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/uQyyIsym\",\"release_date\":\"2026-12-30T00:39:54.224257Z\",\"release_id\":\"uQyyIsym\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hfawgVIF:collection:99ca4d5eddd89a7c7715",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UnhTTaKR",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/UnhTTaKR\",\"release_date\":\"2026-12-30T00:40:06.971475Z\",\"release_id\":\"UnhTTaKR\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hfawgVIF:collection:9af21c90e3744f7af6e0",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6TrFzXzp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/6TrFzXzp\",\"release_date\":\"2026-12-30T00:40:01.413749Z\",\"release_id\":\"6TrFzXzp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hfawgVIF:collection:afe101bcc379442ca70b",
+      "entity_id": "modrinth:project:hfawgVIF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/H17P9OWJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Combat\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.3\",\"modrinth_project_id\":\"hfawgVIF\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/fight-club/version/H17P9OWJ\",\"release_date\":\"2026-12-30T00:40:24.648237Z\",\"release_id\":\"H17P9OWJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Combat-focused equipment and balance mod; 1.1.3 adds material mod integrations and fixes repeated hits with Better Combat and weapon actions/visuals with Simply Swords and Punchy! on specified builds. No 26.4.1 release confirmed; 1.1.3 currently only exact 26.3, 26.1.x and 1.21.1. 26.4 remains at 1.1.2 and 26.2 at 1.1.1. Changelog includes fixes explicitly limited to 1.21.1/26.1. No runtime tests.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:hqQqvaa4:collection:30ae239de6c9dcc2dab7",
       "entity_id": "modrinth:project:hqQqvaa4",
       "source_id": "manual-facts-api-modrinth-com",
@@ -145868,6 +146148,110 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:17f7c04b9745f759180e",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/9603WaGZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.4.1-fabric-v1.3.4-beta.1\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/9603WaGZ\",\"release_date\":\"2026-12-30T02:47:04.045306Z\",\"release_id\":\"9603WaGZ\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "mc26.4.1-fabric-v1.3.4-beta.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:1b410944e3992e49685d",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qCWKRc15",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.4.1-v1.3.4\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/qCWKRc15\",\"release_date\":\"2026-12-29T23:33:15.675109Z\",\"release_id\":\"qCWKRc15\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "mc26.4.1-v1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:329619e6fcd2028cabb4",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/o1S66JUB",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.3-fabric-v1.3.4-beta.1\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/o1S66JUB\",\"release_date\":\"2026-12-30T02:48:43.157565Z\",\"release_id\":\"o1S66JUB\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "mc26.3-fabric-v1.3.4-beta.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:5bee096a7711c6f1544e",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ucUt9TcC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.3-v1.3.4\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/ucUt9TcC\",\"release_date\":\"2026-12-29T23:33:38.489478Z\",\"release_id\":\"ucUt9TcC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "mc26.3-v1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:8256354035e707a8edfc",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eBJqB1qn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.1.2-fabric-v1.3.4-beta.1\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/eBJqB1qn\",\"release_date\":\"2026-12-30T02:49:47.710814Z\",\"release_id\":\"eBJqB1qn\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "mc26.1.2-fabric-v1.3.4-beta.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:c17ac35ff323e89438c4",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/RmmmwqA4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.1.2-v1.3.4\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/RmmmwqA4\",\"release_date\":\"2026-12-29T23:33:56.748441Z\",\"release_id\":\"RmmmwqA4\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "mc26.1.2-v1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:c281b6fb478ab2f38e19",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/3llwa9Sw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc1.21.1-v1.3.4\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/3llwa9Sw\",\"release_date\":\"2026-12-29T23:32:47.942384Z\",\"release_id\":\"3llwa9Sw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "mc1.21.1-v1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lVdUPPLr:collection:f030016f5f29529570e1",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/DvUdxNfY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Equipment & crafting\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc1.21.1-fabric-v1.3.4-beta.1\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/DvUdxNfY\",\"release_date\":\"2026-12-30T02:47:52.648314Z\",\"release_id\":\"DvUdxNfY\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Modular craftable equipment with configurable material traits and progression, part crafting, smelting, and integration with other mods. Version 1.3.4 expands armor materials and diamond parts, updates smeltery animation and tool/armor stats read by integrations. Fabric beta requires world backup, Fabric API and loader. Author describes matching NeoForge save identifiers; compatibility not independently tested. Fabric 1.21.1 release omits integrations dependent on unavailable Fabric versions (e.g. Mekanism, Create, AE2). No claim of improved FPS.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "mc1.21.1-fabric-v1.3.4-beta.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -149863,6 +150247,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:xHHbHfVj:collection:66e9ce9594899c1cab18",
+      "entity_id": "modrinth:project:xHHbHfVj",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IBqbAclV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Origins & progression\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"OSL-3.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.1+26.4\",\"modrinth_project_id\":\"xHHbHfVj\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/ancestral-archetypes/version/IBqbAclV\",\"release_date\":\"2026-12-30T06:32:39.451558Z\",\"release_id\":\"IBqbAclV\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Origins-inspired server-side gameplay mod that gives players selectable mob-like powers. Current release updates support for the latest 26.4 family. Exact 26.4 and 26.4.1 listed, Fabric server-side; provider client unsupported. Public 2.0.1 changelog contains no detailed fixes. No claim of new powers or client required.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "2.0.1+26.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:xO4qs4xy:collection:4d5c1ee280548971627a",
       "entity_id": "modrinth:project:xO4qs4xy",
       "source_id": "manual-facts-api-modrinth-com",
@@ -150305,6 +150702,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modthesims:project:701789:collection:dd19934aec987e8b05c2",
+      "entity_id": "modthesims:project:701789",
+      "source_id": "manual-facts-db-modthesims-info",
+      "source_url": "https://db.modthesims.info/d/701789/cut-traits-revived.html",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"fully patched Sims 3 (author)\",\"category\":\"Traits & gameplay\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public source Dec28 uploaded/Dec29 updated, 7 new traits in update, 9 new traits total (Shy existing trait behavior/icon separate), modular packages, fully patched base game with optional EP features. Author reports in-game tests and AI assistance, warns save may fail load if active custom trait package removed before in-game trait cleanup; possible interaction overrides. No exact numeric version or independent gameplay test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "fully patched Sims 3 (author)",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:cyberpunk2077:mod:34413:collection:35c05847ccfaa52e1e49",
+      "entity_id": "nexus:cyberpunk2077:mod:34413",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/34413",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.50, 2.51\",\"category\":\"Inventory & UI\",\"completeness\":\"partial\",\"mod_version\":\"4.4.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec30 02:41. Vendor clothing-slot filtering, duplicate gear comparison, tier-aware spare-mod disassembly with review, dialog cancellation and missing search controls fixed. Windows Steam2.50/2.51 matching RED4ext/redscript; GOG/other untested, large stash may lag. Backup before irreversible disassembly.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.50, 2.51",
+      "mod_version": "4.4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:35436:20261229:collection_summary",
       "entity_id": "nexus:cyberpunk2077:mod:35436",
       "source_id": "cyberpunk2077-nexus-reviewed",
@@ -150591,6 +151014,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:fallout4:mod:111399:collection:820b1e554ae7b60f9b87",
+      "entity_id": "nexus:fallout4:mod:111399",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/111399",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Framework & compatibility\",\"completeness\":\"partial\",\"mod_version\":\"4.1.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Current Dec30 02:57 public header, exact4.1.1 delta not published. Prior4.1.0 shared stash workbench/garage, settings backup, startup/save/workbench/large-list crash fixes and optional safer saves default off. Exact runtime per file unverified; oldgen/NG/AE context, do not infer general compatibility or FPS gain.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:111469:collection:188b5c94df674a196cbc",
       "entity_id": "nexus:fallout4:mod:111469",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -150743,6 +151179,19 @@
       "observed_unix": 1798416000,
       "applicable_build": "unverified",
       "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113498:collection:8997579d6120decd6b60",
+      "entity_id": "nexus:fallout4:mod:113498",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113498",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.11.240.0\",\"category\":\"Save management\",\"completeness\":\"partial\",\"license\":\"MIT\",\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/AllieWays/Fallout4-EngineSaveManager/releases/tag/v1.2.0\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Initial Dec30 02:34 Nexus / GitHub02:03 b46c3ef. AE1.11.240.0 F4SE DearModdingUI, rotating1–50 per-character slots,10 event/timer triggers/manual hotkey, main-thread scheduling, runtime auto/exit-save suppression, Faster Saves/Faster Papyrus bridge. Not raw save-speed boost; author in-game test only, rotation prunes old saves, backup/test copies first; no old-gen support established.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.11.240.0",
+      "mod_version": "1.2.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -151605,6 +152054,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202730:collection:96e59fc77ec60f82f5a9",
+      "entity_id": "nexus:skyrimspecialedition:mod:202730",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202730",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.7.104\",\"category\":\"Animation & performance\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"2.3.27\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 01:54AM author release avoids pathological grounding-ray freeze from invalid scripted impact-effect vectors/distances; 2.3.26 respects user shadow distance after crowd, 2.3.25 Dismembering Framework body-part handling. Address checks1.5.97/1.6.640/1.6.659 GOG/1.6.1170/1.6.1179 GOG/1.7.104; author actual gameplay only1.7.104. SKSE and Address Library. No blanket FPS proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.7.104",
+      "mod_version": "2.3.27",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:203922:collection:75b163cda04f0bcca66e",
       "entity_id": "nexus:skyrimspecialedition:mod:203922",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -151878,6 +152340,32 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206410:collection:16b5163db65b957631c4",
+      "entity_id": "nexus:skyrimspecialedition:mod:206410",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206410",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.6.1170\",\"category\":\"Hair physics & rendering\",\"completeness\":\"partial\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/hasaryo/StrandHair\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec29 public first release, GPU strand simulation/native lighting, no CS/ENB required, ordinary mesh fallback distance/cap/loading, NPCs off default. Author reports RTX5060 single head1.4–4.8ms GPU/frame and190–310MB VRAM/head, not RTX4090/TS4 proof. Targets SE1.5.97/AE1.6.x/1.7.x and VR1.4.15; only1.6.1170 actual gameplay tested. Matching SKSE/Address Library, authored strand hair required, not automatic CC conversion. CS2.1.5 tested, ENB untested; clipping/collar/TAA limitations. GPL3+ CommonLibSSE-NG Modding Exception; TressFX4.1 shaders MIT.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206486:collection:56735620ffc8d7a0f1f2",
+      "entity_id": "nexus:skyrimspecialedition:mod:206486",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206486",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Hair authoring & conversion\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Companion Blender strand curve authoring kit with preview/fallback mesh; authored assets required, no universal existing hair conversion. Public reference, no asset redistribution or direct Sims4 parity.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206519:collection:443a3870e2b59b92501a",
       "entity_id": "nexus:skyrimspecialedition:mod:206519",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -151887,6 +152375,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206594:collection:121cf24a490540cf7123",
+      "entity_id": "nexus:skyrimspecialedition:mod:206594",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206594",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.6.1170\",\"category\":\"Performance measurement\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"New Dec30 04:49AM public header, times SKSE startup until usable main menu, log and CSV, excludes mod-manager prelaunch, process-start fallback; no ESP. SKSE64 and matching Address Library, author only tested1.6.1170/SKSE2.2.8. No speed gain itself; distinguish warm/cold cache and other plugin init timing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206655:collection:d5fff3f074040ea150b3",
+      "entity_id": "nexus:skyrimspecialedition:mod:206655",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206655",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Outfit & asset tools\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus site timezone unspecified\",\"mod_version\":\"1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 09:35AM Python script applies slider conversions across outfit sets via generated XML and Outfit Studio/BodySlide batch build. Both Python and BodySlide required. Author claim only; test copies, no exact game version or conversion fidelity independently proven.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -151967,6 +152481,19 @@
       "mod_version": "0.0.1-up1",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:57339:collection:8eebf641e18eeda123a8",
+      "entity_id": "nexus:skyrimspecialedition:mod:57339",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/DaymareOn/hdtSMP64/releases/tag/v4.2.0-beta.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Hair & cloth physics\",\"completeness\":\"partial\",\"mod_version\":\"4.2.0-beta.3\",\"nexus_url\":\"https://www.nexusmods.com/skyrimspecialedition/mods/57339\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30T10:57:16Z\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Official Dec30 10:57:16Z GitHub 3cfa5de57362a9bcf1cb10417941737fbcbed7a9; Nexus header remains stable4.1.1 from Aug26. Beta reduces per-frame bone processing cost, adds cloth tearing/splitting and system APIs, world contacts/capsules, hair grip, fixes zero-scale bones, AltTab crash and sky wind direction. No numeric benchmark or current specific SKSE runtime confirmed; beta optional test only.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.2.0-beta.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:60033:20260820:skyrim-animation-tools-reviewed-2026-08",
@@ -152327,6 +152854,19 @@
       "predicate": "collection_summary",
       "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-29\",\"public_post_url\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public sitemap lists a Dec29 Social Pie Menu Overhaul download announcement following Dec28 preview. Public file access, exact version/build and gameplay behavior not independently verified.\"}",
       "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:179725930:collection:ac248b8b54d380934b99",
+      "entity_id": "patreon:post:179725930",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/posts/wip-social-pie-179613944",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_download_page\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec28 creator WIP describes reorganized interactions and configurable ordering, associated Dec29 DOWNLOAD listing member-only. Public teaser reports300+ interactions, Mono Patcher required and EP optional; per-save order, other social mod compatibility untested. Exact numerical version and unrestricted access unverified; no private text or assets.\"}",
+      "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -153422,6 +153962,7 @@
     "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-multimc-org": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-db-modthesims-info": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-aroundthesims3-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-ellacharmed-wordpress-com": "manual-reviewed-public-facts-2026-12-29",

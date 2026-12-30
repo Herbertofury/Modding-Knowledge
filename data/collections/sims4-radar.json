@@ -130,6 +130,24 @@
       "name": "Refreshed Moodlet Panel"
     },
     {
+      "id": "curseforge:sims4:project:pocket-photo-studio",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Pocket Photo Studio"
+    },
+    {
+      "id": "curseforge:sims4:project:random-cc-townies",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Random CC Townies"
+    },
+    {
+      "id": "curseforge:sims4:project:subtle-faces",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Subtle Faces"
+    },
+    {
       "id": "patreon:post:174782864",
       "game_id": "sims4",
       "kind": "mod",
@@ -634,6 +652,45 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:pocket-photo-studio:collection:32e4a480b0bd29e793e6",
+      "entity_id": "curseforge:sims4:project:pocket-photo-studio",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/pocket-photo-studio/files/10732551",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87\",\"category\":\"Photography & CAS\",\"completeness\":\"partial\",\"file_id\":\"10732551\",\"license\":\"ARR\",\"mod_version\":\"2.0.5\",\"observed_at\":\"2026-12-30\",\"project_id\":1752753,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec30 release ARR1.130.87. Temporary photo subject CAS outfit/hair/makeup edit without changing originals (author), custom pose import and paired selection fixes; groups8, CC pose/image import. Base game with script mods, new imports require restart, no animal poses/automatic props; not external CAS or occult parity proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87",
+      "mod_version": "2.0.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:random-cc-townies:collection:2916b4b70961232e47cb",
+      "entity_id": "curseforge:sims4:project:random-cc-townies",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/random-cc-townies/files/10731594",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87.1020\",\"category\":\"Townie appearance automation\",\"completeness\":\"partial\",\"file_id\":\"10731594\",\"license\":\"ARR\",\"mod_version\":\"0.2.3\",\"observed_at\":\"2026-12-30\",\"project_id\":1906478,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 release label, creator beta, ARR. Automatic local CC outfit/hair/makeup, role models/exclusions, manual restyle/recent400 undo. No automatic changes played/premade households/minors/elders/nonhumans. Creator reports ModGuard1.5 compatibility fix, no independent false-positive determination. Windows1.130.87.1020 author tested; Mac/long saves untested, other townie appearance mods may conflict. Beta backup, do not disable security tooling.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:subtle-faces:collection:1fd46bc672be33c73f1f",
+      "entity_id": "curseforge:sims4:project:subtle-faces",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/subtle-faces/files/10731596",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87.1020\",\"category\":\"Animation & expression tools\",\"completeness\":\"partial\",\"file_id\":\"10731596\",\"license\":\"ARR\",\"mod_version\":\"0.2.1\",\"observed_at\":\"2026-12-30\",\"project_id\":1915223,\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Dec30 release label, creator beta, ARR. Adjustable facial strength0–100%, ~4200 animation copies built from user game assets, author claims body animation/other overrides preserved. Background rebuild~1min and restart needed, ~290MB generated temporarily double. Windows1.130.87.1020 tested by author, OneDrive/Mac untested; ModGuard1.5 compatibility reported, do not disable security tools. No independent game lag or asset republishing permission.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.2.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

@@ -1,16 +1,24 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
   "games": {
     "sims3": "The Sims 3"
   },
   "sources": {
-    "manual-facts-www-patreon-com": "https://www.patreon.com/"
+    "manual-facts-www-patreon-com": "https://www.patreon.com/",
+    "manual-facts-db-modthesims-info": "https://db.modthesims.info/"
   },
   "source_policy_revisions": {
-    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-db-modthesims-info": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "modthesims:project:701789",
+      "game_id": "sims3",
+      "kind": "mod",
+      "name": "Cut Traits Revived"
+    },
     {
       "id": "patreon:post:179725930",
       "game_id": "sims3",
@@ -20,6 +28,19 @@
   ],
   "observations": [
     {
+      "id": "modthesims:project:701789:collection:dd19934aec987e8b05c2",
+      "entity_id": "modthesims:project:701789",
+      "source_id": "manual-facts-db-modthesims-info",
+      "source_url": "https://db.modthesims.info/d/701789/cut-traits-revived.html",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"fully patched Sims 3 (author)\",\"category\":\"Traits & gameplay\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public source Dec28 uploaded/Dec29 updated, 7 new traits in update, 9 new traits total (Shy existing trait behavior/icon separate), modular packages, fully patched base game with optional EP features. Author reports in-game tests and AI assistance, warns save may fail load if active custom trait package removed before in-game trait cleanup; possible interaction overrides. No exact numeric version or independent gameplay test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "fully patched Sims 3 (author)",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "patreon:post:179725930:collection:58dac38de9b2d468c01b",
       "entity_id": "patreon:post:179725930",
       "source_id": "manual-facts-www-patreon-com",
@@ -27,6 +48,19 @@
       "predicate": "collection_summary",
       "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-29\",\"public_post_url\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Creator public sitemap lists a Dec29 Social Pie Menu Overhaul download announcement following Dec28 preview. Public file access, exact version/build and gameplay behavior not independently verified.\"}",
       "observed_unix": 1798567680,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:post:179725930:collection:ac248b8b54d380934b99",
+      "entity_id": "patreon:post:179725930",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/boringbonestv/posts/wip-social-pie-179613944",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & social interactions\",\"completeness\":\"partial\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_download_page\":\"https://www.patreon.com/boringbonestv/posts/social-pie-menu-179725930\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public Dec28 creator WIP describes reorganized interactions and configurable ordering, associated Dec29 DOWNLOAD listing member-only. Public teaser reports300+ interactions, Mono Patcher required and EP optional; per-save order, other social mod compatibility untested. Exact numerical version and unrestricted access unverified; no private text or assets.\"}",
+      "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
