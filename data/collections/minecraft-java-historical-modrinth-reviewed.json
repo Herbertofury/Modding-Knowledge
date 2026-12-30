@@ -1,0 +1,577 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Individually reviewed historical public Modrinth project and selected exact version facts. No bulk provider ingestion or runtime claims.",
+  "games": {
+    "minecraft-java": "Minecraft Java Edition"
+  },
+  "sources": {
+    "manual-facts-modrinth-com": "https://modrinth.com/",
+    "manual-facts-api-modrinth-com": "https://api.modrinth.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "modrinth:project:2M01OLQq",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Shulker Box Tooltip"
+    },
+    {
+      "id": "modrinth:project:3OLVNwaL",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Client chest sorter"
+    },
+    {
+      "id": "modrinth:project:9x4t8DlQ",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Container Indexer"
+    },
+    {
+      "id": "modrinth:project:HtGckJVc",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Stack to Nearby Chests"
+    },
+    {
+      "id": "modrinth:project:O7RBXm3n",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Inventory Profiles Next"
+    },
+    {
+      "id": "modrinth:project:TyCTlI4b",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sophisticated Backpacks"
+    },
+    {
+      "id": "modrinth:project:VD1aynYU",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Inventory Tabs"
+    },
+    {
+      "id": "modrinth:project:XZNI4Cpy",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Tom's Simple Storage Mod"
+    },
+    {
+      "id": "modrinth:project:aC3cM3Vq",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Mouse Tweaks"
+    },
+    {
+      "id": "modrinth:project:cO40ZIg3",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Functional Storage"
+    },
+    {
+      "id": "modrinth:project:csg2BIgk",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Storage Tracker"
+    },
+    {
+      "id": "modrinth:project:guitPqEi",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Storage Drawers"
+    },
+    {
+      "id": "modrinth:project:hMlaZH8f",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sophisticated Storage"
+    },
+    {
+      "id": "modrinth:project:l88Cqliw",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Craft From Chests"
+    },
+    {
+      "id": "modrinth:project:qtRYFKf8",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Storage Finder"
+    }
+  ],
+  "observations": [
+    {
+      "id": "modrinth:project:2M01OLQq:collection:45a44c3b9e87d2689c16",
+      "entity_id": "modrinth:project:2M01OLQq",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/G95RLgdC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"5.4.4+26.4-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/shulkerboxtooltip/version/G95RLgdC\",\"release_date\":\"2026-12-11T20:43:43.658680Z\",\"release_id\":\"G95RLgdC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "5.4.4+26.4-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2M01OLQq:collection:f5e69c8f605a529d3be1",
+      "entity_id": "modrinth:project:2M01OLQq",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/shulkerboxtooltip",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader.\",\"completeness\":\"partial\",\"downloads\":44325384,\"followers\":11047,\"license\":\"MIT\",\"modrinth_project_id\":\"2M01OLQq\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/MisterPeModder/ShulkerBoxTooltip\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Inventory tooltip previews of shulker box contents.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:3OLVNwaL:collection:1f75afed9ac21c5d114c",
+      "entity_id": "modrinth:project:3OLVNwaL",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/X4BMVsfr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.10, 1.21.11\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.10\",\"1.21.11\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.0.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/client-chest-sorter/version/X4BMVsfr\",\"release_date\":\"2025-10-29T10:02:42.786775Z\",\"release_id\":\"X4BMVsfr\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21.10, 1.21.11; loader(s): fabric. No current 26.x release verified; server rules and multiplayer compatibility untested. Do not infer supported runtime beyond listed versions.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.10, 1.21.11",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:3OLVNwaL:collection:24459154045daee91a6d",
+      "entity_id": "modrinth:project:3OLVNwaL",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/client-chest-sorter",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"No current 26.x release verified; server rules and multiplayer compatibility untested. Do not infer supported runtime beyond listed versions.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"3OLVNwaL\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/Ecconia/EcconiaChestSorter\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Client-only chest inventory sorting by item ID; newest listed stable version's changelog records Minecraft 1.21.10 update; API additionally lists 1.21.11.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:9x4t8DlQ:collection:11a7a5f08a28ff0c7cf2",
+      "entity_id": "modrinth:project:9x4t8DlQ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6RYO6xLl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/container-indexer/version/6RYO6xLl\",\"release_date\":\"2026-02-02T04:19:41.588072Z\",\"release_id\":\"6RYO6xLl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21.11; loader(s): fabric. Only one listed release; MIT is platform metadata, no public source link supplied, implementation and multiplayer compatibility unverified. No broader game version claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:9x4t8DlQ:collection:e0c2cc7db6fcd017881b",
+      "entity_id": "modrinth:project:9x4t8DlQ",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/container-indexer",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Only one listed release; MIT is platform metadata, no public source link supplied, implementation and multiplayer compatibility unverified. No broader game version claim.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"license\":\"MIT\",\"modrinth_project_id\":\"9x4t8DlQ\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Search nearby containers and transfer items using asserted vanilla-like rules; latest 1.0.0 includes container scanning/search GUI, enchanted transfers, highlighting, persistent filters, and minecart containers.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:HtGckJVc:collection:15b635bd878a6b82bdab",
+      "entity_id": "modrinth:project:HtGckJVc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Tz0jdySj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.5.21\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/stack-to-nearby-chests/version/Tz0jdySj\",\"release_date\":\"2026-12-23T06:11:32.122768Z\",\"release_id\":\"Tz0jdySj\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): fabric. Creator explicitly notes OptiFabric incompatibility for this release. Other clients/server rules and real runtime behavior untested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "0.5.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:HtGckJVc:collection:8a690f7f82af5cfff1c9",
+      "entity_id": "modrinth:project:HtGckJVc",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/stack-to-nearby-chests",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Creator explicitly notes OptiFabric incompatibility for this release. Other clients/server rules and real runtime behavior untested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"license\":\"LGPL-3.0-only\",\"modrinth_project_id\":\"HtGckJVc\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/xiaocihua/stack-to-nearby-chests\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Client-side-only Terraria-inspired quick stacking and inventory restocking; latest listed release updates to Minecraft 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:O7RBXm3n:collection:71e2df8275efccc2dcc4",
+      "entity_id": "modrinth:project:O7RBXm3n",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/inventory-profiles-next",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader.\",\"completeness\":\"partial\",\"downloads\":44134132,\"followers\":8540,\"license\":\"AGPL-3.0-or-later\",\"modrinth_project_id\":\"O7RBXm3n\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://codeberg.org/Inventory-Profiles-Next-Mod/IPN\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Inventory management with sorting, matching-item moves, protected slots and gear presets.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:O7RBXm3n:collection:d7111f930c4cc83c015f",
+      "entity_id": "modrinth:project:O7RBXm3n",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/EBjahiIY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"dependencies\":[{\"dependency_type\":\"required\",\"project_id\":\"onSQdWhM\"}],\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"AGPL-3.0-or-later\",\"loaders\":[\"neoforge\"],\"mod_version\":\"neoforge-26.4-2.3.9\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/inventory-profiles-next/version/EBjahiIY\",\"release_date\":\"2026-12-14T21:51:34.341334Z\",\"release_id\":\"EBjahiIY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "neoforge-26.4-2.3.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TyCTlI4b:collection:27255cf5d11bd0ce0acc",
+      "entity_id": "modrinth:project:TyCTlI4b",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xzuJatcv",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.21.1-3.26.30.2324\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-backpacks/version/xzuJatcv\",\"release_date\":\"2026-12-29T20:41:31.251597Z\",\"release_id\":\"xzuJatcv\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-3.26.30.2324",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TyCTlI4b:collection:5c4c8c4f1da9d7c1975b",
+      "entity_id": "modrinth:project:TyCTlI4b",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qyDWsc7q",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.1-3.26.33.2322\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-backpacks/version/qyDWsc7q\",\"release_date\":\"2026-12-29T20:34:17.417319Z\",\"release_id\":\"qyDWsc7q\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4.1-3.26.33.2322",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TyCTlI4b:collection:6cf1f88389b70ef45817",
+      "entity_id": "modrinth:project:TyCTlI4b",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/f4HwOMEJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.20.1-3.26.30.2323\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-backpacks/version/f4HwOMEJ\",\"release_date\":\"2026-12-29T20:38:23.884091Z\",\"release_id\":\"f4HwOMEJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.20.1-3.26.30.2323",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TyCTlI4b:collection:a502793d2ad9b0abdf8d",
+      "entity_id": "modrinth:project:TyCTlI4b",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/sophisticated-backpacks",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\",\"completeness\":\"partial\",\"downloads\":22612803,\"followers\":2514,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"TyCTlI4b\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/P3pp3rF1y/SophisticatedBackpacks\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Placeable, color-customizable portable Minecraft Java backpacks with tier upgrades and storage/utility upgrades. Modrinth project license All Rights Reserved: metadata/link only.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:VD1aynYU:collection:49f933bf12240ff104ee",
+      "entity_id": "modrinth:project:VD1aynYU",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/inventory-tabs",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Latest release only 1.21/1.21.1 Fabric, NeoForge, Quilt; Forge appears at project level for other versions and requires Connector/FFAPI per author. Server installation unsupported in metadata; author warns anti-cheat/server moderation risk and blacklists/config are not crash-proof. No runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":199910,\"followers\":522,\"license\":\"LGPL-3.0-or-later\",\"modrinth_project_id\":\"VD1aynYU\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/sisby-folk/inventory-tabs\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Client-side tabs switch among nearby block/entity screens, including storage, crafting stations and inventory. Cursor stacks carry across if inventory has space; optional custom labels and EMI compatibility.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:VD1aynYU:collection:660b1caa763badc45273",
+      "entity_id": "modrinth:project:VD1aynYU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kH13neOQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"LGPL-3.0-or-later\",\"loaders\":[\"fabric\",\"neoforge\",\"quilt\"],\"mod_version\":\"1.4.4+1.21\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/inventory-tabs/version/kH13neOQ\",\"release_date\":\"2026-04-06T05:58:29.121708Z\",\"release_id\":\"kH13neOQ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): fabric, neoforge, quilt. Latest release only 1.21/1.21.1 Fabric, NeoForge, Quilt; Forge appears at project level for other versions and requires Connector/FFAPI per author. Server installation unsupported in metadata; author warns anti-cheat/server moderation risk and blacklists/config are not crash-proof. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.4.4+1.21",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:XZNI4Cpy:collection:59cec871df3ccee1383a",
+      "entity_id": "modrinth:project:XZNI4Cpy",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/toms-storage",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Specific file is Fabric 26.4/26.4.1; companion NeoForge release is separate and must not be treated as same file. Project mentions Indium with Sodium on Fabric; verify dependency requirements for the selected game version, rather than assume obsolete dependencies. Client and server.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":22343099,\"followers\":1410,\"license\":\"MIT\",\"modrinth_project_id\":\"XZNI4Cpy\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/tom5454/Toms-Storage\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Vanilla-style connected inventories with storage/crafting and wireless terminals, inventory connectors, filters, hoppers and crates. Optional Create Contraption Terminals integration.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:XZNI4Cpy:collection:8007fc1789e4ad75b76c",
+      "entity_id": "modrinth:project:XZNI4Cpy",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cgWgJghp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4-2.13.1\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/toms-storage/version/cgWgJghp\",\"release_date\":\"2026-12-28T16:02:37.961911Z\",\"release_id\":\"cgWgJghp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. Specific file is Fabric 26.4/26.4.1; companion NeoForge release is separate and must not be treated as same file. Project mentions Indium with Sodium on Fabric; verify dependency requirements for the selected game version, rather than assume obsolete dependencies. Client and server.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4-2.13.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:XZNI4Cpy:collection:e15c1805f99d497359ff",
+      "entity_id": "modrinth:project:XZNI4Cpy",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HEeWt7Cf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"26.4-2.13.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/toms-storage/version/HEeWt7Cf\",\"release_date\":\"2026-12-28T16:02:41.421233Z\",\"release_id\":\"HEeWt7Cf\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): fabric. Specific file is Fabric 26.4/26.4.1; companion NeoForge release is separate and must not be treated as same file. Project mentions Indium with Sodium on Fabric; verify dependency requirements for the selected game version, rather than assume obsolete dependencies. Client and server.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "26.4-2.13.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:aC3cM3Vq:collection:09ed805626e0fa9d2940",
+      "entity_id": "modrinth:project:aC3cM3Vq",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/mV1Z8wY7",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"BSD-3-Clause\",\"loaders\":[\"forge\"],\"mod_version\":\"26.4-2.32.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/mouse-tweaks/version/mV1Z8wY7\",\"release_date\":\"2026-12-27T07:27:39.023078Z\",\"release_id\":\"mV1Z8wY7\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4, 26.4.1; loader(s): forge. Exact release compatibility is listed separately; no runtime test or claim of every loader.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "26.4-2.32.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:aC3cM3Vq:collection:bbc3f21d5ffb37b8e853",
+      "entity_id": "modrinth:project:aC3cM3Vq",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/mouse-tweaks",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader.\",\"completeness\":\"partial\",\"downloads\":69227902,\"followers\":9769,\"license\":\"BSD-3-Clause\",\"modrinth_project_id\":\"aC3cM3Vq\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/YaLTeR/MouseTweaks\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Client inventory controls for drag and mouse movement interactions.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:cO40ZIg3:collection:252f56a10d5e314e38e6",
+      "entity_id": "modrinth:project:cO40ZIg3",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/HCPoHPVN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.1-1.6.7\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/functional-storage/version/HCPoHPVN\",\"release_date\":\"2026-12-26T21:10:34.900674Z\",\"release_id\":\"HCPoHPVN\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed beta for 26.1.2; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "26.1-1.6.7",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:cO40ZIg3:collection:8cab956bb6a70f89754e",
+      "entity_id": "modrinth:project:cO40ZIg3",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/yAAkXsNv",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.4\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.19.4\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.19.2-1.1.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/functional-storage/version/yAAkXsNv\",\"release_date\":\"2023-09-11T19:06:33.612148Z\",\"release_id\":\"yAAkXsNv\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.19.4; loader(s): forge. Exact release compatibility is listed separately; no runtime test or claim of every loader.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.4",
+      "mod_version": "1.19.2-1.1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:cO40ZIg3:collection:93b5f5ea9b0b3c24cbb0",
+      "entity_id": "modrinth:project:cO40ZIg3",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/functional-storage",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader.\",\"completeness\":\"partial\",\"downloads\":1236731,\"followers\":119,\"license\":\"MIT\",\"modrinth_project_id\":\"cO40ZIg3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/Buuz135/FunctionalStorage\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Minecraft Java drawer-style storage with updated appearance and supplemental storage functions; latest published build is beta targeting 26.1.2 NeoForge despite its 26.1 version label. MIT per Modrinth metadata.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:csg2BIgk:collection:439989d1c3ed9fa863e8",
+      "entity_id": "modrinth:project:csg2BIgk",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/storage-tracker",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Client-side Fabric; stored information is from the latest tracked snapshot and must be refreshed by reopening changed containers. No live server-wide inventory access or universal container support.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":3888,\"followers\":5,\"license\":\"MIT\",\"modrinth_project_id\":\"csg2BIgk\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Locally indexes snapshots of explicitly tracked chests and other block-backed containers; search quantities and exact container locations across marked storage, with nested shulker indexing and per-world/server data.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:csg2BIgk:collection:7f21687b622e33f00d0c",
+      "entity_id": "modrinth:project:csg2BIgk",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2s478Thl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.1+26.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/storage-tracker/version/2s478Thl\",\"release_date\":\"2026-12-16T17:54:18.615292Z\",\"release_id\":\"2s478Thl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4; loader(s): fabric. Client-side Fabric; stored information is from the latest tracked snapshot and must be refreshed by reopening changed containers. No live server-wide inventory access or universal container support.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "1.2.1+26.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:guitPqEi:collection:b9453310ccfe9ec17559",
+      "entity_id": "modrinth:project:guitPqEi",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/AOJN7xlI",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.3.0.2+neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/storagedrawers/version/AOJN7xlI\",\"release_date\":\"2026-10-11T01:27:10.133551Z\",\"release_id\":\"AOJN7xlI\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Newest file is NeoForge 26.3 only; changelog fixes compatibility with NeoForge >=26.3.0.37-beta. Fabric/Forge exist elsewhere in project history; do not transfer them to this file. No 26.4 release in listed metadata. Client and server.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "26.3.0.2+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:guitPqEi:collection:ef2be2ed614e79a581b7",
+      "entity_id": "modrinth:project:guitPqEi",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/storagedrawers",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Newest file is NeoForge 26.3 only; changelog fixes compatibility with NeoForge >=26.3.0.37-beta. Fabric/Forge exist elsewhere in project history; do not transfer them to this file. No 26.4 release in listed metadata. Client and server.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4661568,\"followers\":773,\"license\":\"MIT\",\"modrinth_project_id\":\"guitPqEi\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/jaquadro/StorageDrawers\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Compact click-interactive bulk drawers for frequently used items, with capacity upgrades and item count UI.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hMlaZH8f:collection:18e5465969e439b43ac0",
+      "entity_id": "modrinth:project:hMlaZH8f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Ei1U3QCK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.21.1-1.6.33.2306\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-storage/version/Ei1U3QCK\",\"release_date\":\"2026-12-29T20:49:02.321495Z\",\"release_id\":\"Ei1U3QCK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-1.6.33.2306",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hMlaZH8f:collection:54101ed71d4ee3b029d0",
+      "entity_id": "modrinth:project:hMlaZH8f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/YAVDT6l5",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.1-1.5.144.2303\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-storage/version/YAVDT6l5\",\"release_date\":\"2026-12-29T20:39:39.422532Z\",\"release_id\":\"YAVDT6l5\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4.1-1.5.144.2303",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hMlaZH8f:collection:7c86809f81dce2e17bff",
+      "entity_id": "modrinth:project:hMlaZH8f",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/sophisticated-storage",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\",\"completeness\":\"partial\",\"downloads\":6311149,\"followers\":505,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"hMlaZH8f\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/P3pp3rF1y/SophisticatedStorage\",\"review_count\":null,\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Upgradeable tiered Minecraft Java storage containers; functional inventory upgrades. Modrinth project license All Rights Reserved: metadata/link only, not package reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:hMlaZH8f:collection:cab511ec80b4c9c149fa",
+      "entity_id": "modrinth:project:hMlaZH8f",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iVe7vXPw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.20.1-1.5.34.2304\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/sophisticated-storage/version/iVe7vXPw\",\"release_date\":\"2026-12-29T20:44:33.048134Z\",\"release_id\":\"iVe7vXPw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Exact release compatibility is listed separately; no runtime test or claim of every loader. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.20.1-1.5.34.2304",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:l88Cqliw:collection:972186122cd95f274529",
+      "entity_id": "modrinth:project:l88Cqliw",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/dvFLbzbJ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\",\"1.21.10\",\"1.21.11\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/craft-from-chests/version/dvFLbzbJ\",\"release_date\":\"2026-01-30T14:01:28.762649Z\",\"release_id\":\"dvFLbzbJ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9; loader(s): fabric. Both client and server required; manual grid crafting unchanged; listed versions 1.21.1–1.21.11 despite description naming 1.21.1; no source URL; All Rights Reserved; no runtime test. Metadata and links only; not asset or source reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:l88Cqliw:collection:e6a5d41858223ebdbc6d",
+      "entity_id": "modrinth:project:l88Cqliw",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/craft-from-chests",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Both client and server required; manual grid crafting unchanged; listed versions 1.21.1–1.21.11 despite description naming 1.21.1; no source URL; All Rights Reserved; no runtime test. Metadata and links only; not asset or source reuse.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":2036,\"followers\":7,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"l88Cqliw\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Fabric mod that lets a crafting table recipe book consume ingredients from nearby inventories, including chests, barrels and placed shulker boxes. Author lists ±15 horizontal blocks and ±5 vertical.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:qtRYFKf8:collection:5b56409614c57a309de3",
+      "entity_id": "modrinth:project:qtRYFKf8",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xOOe0TOi",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Inventory & storage\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/storage-finder/version/xOOe0TOi\",\"release_date\":\"2026-12-12T19:47:55.002590Z\",\"release_id\":\"xOOe0TOi\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Official listed release for 26.4; loader(s): fabric. Latest release only Minecraft 26.4; Java 25, Fabric Loader 0.20.1+, Fabric API. Search only previously opened storage and currently visible item frames in loaded chunks; stale snapshots possible; Ender Chests excluded. Server profile selection required after join/respawn, data separate from earlier versions. No runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:qtRYFKf8:collection:873de3c68cce5a7a1020",
+      "entity_id": "modrinth:project:qtRYFKf8",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/storage-finder",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory & storage\",\"caveat\":\"Latest release only Minecraft 26.4; Java 25, Fabric Loader 0.20.1+, Fabric API. Search only previously opened storage and currently visible item frames in loaded chunks; stale snapshots possible; Ender Chests excluded. Server profile selection required after join/respawn, data separate from earlier versions. No runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":939,\"followers\":6,\"license\":\"MIT\",\"modrinth_project_id\":\"qtRYFKf8\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"related_historical_guides\":[],\"repository\":\"https://github.com/ServChan/storage-finder\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and release facts; not bulk ingestion, not independent runtime testing. Download/follower counters are provider metrics, not reviews.\",\"summary\":\"Client-side Fabric storage index of previously opened containers and visible item frames, with color-coded searches, local cache/HUD and incremental multi-goal A* routes to up to three reachable matching blocks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}
