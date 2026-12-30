@@ -492,8 +492,18 @@
       "games": [
         "sims4"
       ],
-      "sha256_lf": "fd2c6f3ba97cb9747353f380c57813516c04a28c8296f178a065f3b27afa8a72",
+      "sha256_lf": "7be41c6f2830f36da096827242342c70660ddb55af52f1604b22cbd69d49a272",
       "sources": {
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-www-curseforge-com": {
           "allow_publish": true,
           "allow_retain": true,
@@ -511,6 +521,16 @@
             "www.patreon.com"
           ],
           "policy_url": "https://www.patreon.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-thesimsresource-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.thesimsresource.com"
+          ],
+          "policy_url": "https://www.thesimsresource.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         },

@@ -1,18 +1,22 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "scope": "Reviewed public daily Sims 4 release and file facts; date-only and status-only observations explicitly distinguished.",
   "games": {
     "sims4": "The Sims 4"
   },
   "sources": {
     "manual-facts-www-patreon-com": "https://www.patreon.com/",
     "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
-    "manual-facts-www-tyjokr-com": "https://www.tyjokr.com/"
+    "manual-facts-www-tyjokr-com": "https://www.tyjokr.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-www-thesimsresource-com": "https://www.thesimsresource.com/"
   },
   "source_policy_revisions": {
     "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-www-tyjokr-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-www-tyjokr-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-thesimsresource-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
     {
@@ -130,6 +134,18 @@
       "name": "Refreshed Moodlet Panel"
     },
     {
+      "id": "curseforge:sims4:project:1899614",
+      "game_id": "sims4",
+      "kind": "tool",
+      "name": "FinJing Hub"
+    },
+    {
+      "id": "curseforge:sims4:project:1903404",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "UpWeBuild"
+    },
+    {
       "id": "curseforge:sims4:project:pocket-photo-studio",
       "game_id": "sims4",
       "kind": "mod",
@@ -148,16 +164,52 @@
       "name": "Subtle Faces"
     },
     {
+      "id": "github:repo:1514373702",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "The Sims 4 Couch Co-op"
+    },
+    {
       "id": "patreon:post:174782864",
       "game_id": "sims4",
       "kind": "mod",
       "name": "CAS UI Expansion"
     },
     {
+      "id": "patreon:sims4:post:178304663",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "MIRA Home Office Collection Part 2"
+    },
+    {
       "id": "patreon:sims4:post:179822057",
       "game_id": "sims4",
       "kind": "release",
       "name": "West 53rd Street Minimalist Studio Apartment"
+    },
+    {
+      "id": "patreon:sims4:post:179828650",
+      "game_id": "sims4",
+      "kind": "tool",
+      "name": "Find This CC"
+    },
+    {
+      "id": "tsr:sims4:download:1801677",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "S-Club DARLA updo"
+    },
+    {
+      "id": "tsr:sims4:download:1802909",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Family Farmhouse – NO CC"
+    },
+    {
+      "id": "tsr:sims4:download:1803028",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "TS4 Font Override Karla"
     }
   ],
   "observations": [
@@ -370,6 +422,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:sims4:project:1118553:collection:f589e7541b6de47083a8",
+      "entity_id": "curseforge:sims4:project:1118553",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/tidy-pie-menu/files/10728349",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87\",\"category\":\"UI / pie menu\",\"caveat\":\"Requires Lot51 Core Library; modular injection, author says no direct resource overrides but no universal conflict proof. Official file listing Dec30 gives date only, UTC cutoff unestablished; no runtime test.\",\"completeness\":\"partial\",\"downloads\":91155,\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"file10728349\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only official file listing\",\"release_id\":\"10728349\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Fixes Enchanted by Nature cheats category and disabled Natural Living action visibility.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87",
+      "mod_version": "file10728349",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:sims4:project:1174690:collection:1dc6d7b0f70bfb822599",
       "entity_id": "curseforge:sims4:project:1174690",
       "source_id": "manual-facts-www-curseforge-com",
@@ -396,6 +461,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:sims4:project:1174690:collection:8b1e82f2cda3d143c6a3",
+      "entity_id": "curseforge:sims4:project:1174690",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/jealousy-reactions/files/10728342",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87\",\"category\":\"Gameplay / relationships\",\"caveat\":\"Conflicts with LunarBritney Cheating Milestone Fix (incorporated); RPO compatible only if overlapping jealousy option off. Exact other dependency not established. Official file listing Dec30 gives date only, UTC cutoff unestablished; no runtime test.\",\"completeness\":\"partial\",\"downloads\":359871,\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"file10728342\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only official file listing\",\"release_id\":\"10728342\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Fixes false jealousy and friendship penalties after rejected advances, successive witnesses, Carefree trait and unintended Hilarious multiplier.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87",
+      "mod_version": "file10728342",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:sims4:project:1260413:collection:48ddfb47e3b5fd5a416a",
       "entity_id": "curseforge:sims4:project:1260413",
       "source_id": "manual-facts-www-curseforge-com",
@@ -418,6 +496,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413:collection:c87b88079798fea3a61e",
+      "entity_id": "curseforge:sims4:project:1260413",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/deeper-social-autonomy/files/10728340",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87\",\"category\":\"Gameplay / autonomy\",\"caveat\":\"No independent game performance proof, exact extra framework dependency unestablished. Official file listing Dec30 gives date only, UTC cutoff unestablished; no runtime test.\",\"completeness\":\"partial\",\"downloads\":1640616,\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"file10728340\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only official file listing\",\"release_id\":\"10728340\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Fixes competitive Sims losing mean interactions, restores solo mischief autonomy, removes stale/duplicate Mean Limiter, Discourage Romance If Rejected and Reduce Social Distractions tuning.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87",
+      "mod_version": "file10728340",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -656,6 +747,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:sims4:project:1899614:collection:f80ef1b30312314be9a4",
+      "entity_id": "curseforge:sims4:project:1899614",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/finjingsims-finjing-hub",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87 (index)\",\"category\":\"Mod framework / settings\",\"caveat\":\"Project created Dec27, updated Dec29 index 1.130.87; current file delta/UTC/dependencies unverified, SDK pending. Page-level lead only.\",\"completeness\":\"partial\",\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"page update date only; no current file verification\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Public page describes F8/Esc settings, diagnostics and shared UI/data.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87 (index)",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1903404:collection:444dabd2af14c45e70eb",
+      "entity_id": "curseforge:sims4:project:1903404",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/upwebuild-expandable-build-buy-catalog",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87 (index)\",\"category\":\"Build / Buy UI\",\"caveat\":\"Initial file Dec25 outside window; Dec29 index update and filter fix file10711721 date-only, no UTC cutoff or runtime compatibility proof. Page-level lead, not a new release claim.\",\"completeness\":\"partial\",\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"page update date only; no exact current file timestamp\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Collapsible Build/Buy catalog toggled by button or hotkeys.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87 (index)",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:sims4:project:pocket-photo-studio:collection:32e4a480b0bd29e793e6",
       "entity_id": "curseforge:sims4:project:pocket-photo-studio",
       "source_id": "manual-facts-www-curseforge-com",
@@ -695,6 +812,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "github:repo:1514373702:collection:8f403b9dd28d60be7d67",
+      "entity_id": "github:repo:1514373702",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/seed-png/sims4-couch-coop/releases/tag/v0.4.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130.87.1020\",\"category\":\"Gameplay / local multiplayer\",\"caveat\":\"Author actual Steam1.130.87.1020 Win DX11 Ryzen7800X3D RX7900GRE 32GB1440p real controllers; 185→108 FPS on separate floors, speed tradeoff. New menus not live tested; packs required for club/business, DX9 unsupported, EA/Epic/other versions and long play untested. Native DXGI/ReShade loader coexistence with Apex and hair mod unknown. No installation or recommendation to overwrite working hooks.\",\"completeness\":\"partial\",\"license\":\"MIT\",\"mod_version\":\"0.4.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/seed-png/sims4-couch-coop/blob/v0.4.0/README.md\"],\"release_date\":\"2026-12-30T08:15:58Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"repository\":\"https://github.com/seed-png/sims4-couch-coop\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Native local two-player split screen on same PC and lot, separate active Sim and camera/floor, keyboard/controller first and controller second. New Simology/club/business panels fixture-tested outside game.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130.87.1020",
+      "mod_version": "0.4.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "patreon:post:174782864:collection:7f72e4b95e76b9eb5c0f",
       "entity_id": "patreon:post:174782864",
       "source_id": "manual-facts-www-patreon-com",
@@ -708,6 +838,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "patreon:sims4:post:178304663:collection:8b343af33943bb41cec6",
+      "entity_id": "patreon:sims4:post:178304663",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/SAKURASTUDIO2001/posts/mira-home-office-178304663",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Build / Buy custom content\",\"caveat\":\"Early post Dec16; actual public unlock Dec30 22:00 JST / 13:00 UTC. Patch/pack deps unspecified, personal use creator license; link only, no assets copied.\",\"completeness\":\"partial\",\"mod_version\":\"Part 2 public unlock\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30T13:00:00Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Public release of six pieces: computer/laptop, two lamps, calendar, coffee cup; public packages and ZIP listed.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "Part 2 public unlock",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "patreon:sims4:post:179822057:collection:682352acf70b71442c12",
       "entity_id": "patreon:sims4:post:179822057",
       "source_id": "manual-facts-www-patreon-com",
@@ -717,6 +860,58 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.130",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:sims4:post:179828650:collection:8e7d4f4937dc3927066b",
+      "entity_id": "patreon:sims4:post:179828650",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/maksyx/posts/sims-4-finding-179828650",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130 (author stated)\",\"category\":\"CAS / CC identification and workflow\",\"caveat\":\"Windows patch 1.130 only, author PC test; cannot detect patch incompatibility, clipping, texture faults or outdated mesh; CAS UI conflicts possible. Author discloses background PowerShell helper reads clipboard during foreground game and can move files; source not provided/inspected, no install recommendation on real Mods folder. No-PowerShell variant in development, not shipped.\",\"completeness\":\"partial\",\"mod_version\":\"Beta 1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://www.reddit.com/r/thesims/comments/1yx6qh6/looking_for_sims_4_mod_testers_finding_cc/\"],\"release_date\":\"2026-12-30T10:13:38Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"beta\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Public beta ZIP listing: identify CC from CAS hover or Live Mode, open exact folder, reversible removal on exit, startup missing mesh/damaged item/deep folder checks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130 (author stated)",
+      "mod_version": "Beta 1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "tsr:sims4:download:1801677:collection:aba47dc3d115004e4c3b",
+      "entity_id": "tsr:sims4:download:1801677",
+      "source_id": "manual-facts-www-thesimsresource-com",
+      "source_url": "https://www.thesimsresource.com/downloads/1801677",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"CAS / custom content\",\"caveat\":\"High-poly hair; no required items per listing; no animated-hair proof, older same-name Dec25 file distinct. Source date Dec30 only; precise file time not surfaced. No asset download.\",\"completeness\":\"partial\",\"mod_version\":\"item1801677\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only creator-host item listing\",\"release_id\":\"1801677\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Featured Artist Dec30 updo,25MB,490 downloads at checked snapshot.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "item1801677",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "tsr:sims4:download:1802909:collection:1992b20cc727902d9817",
+      "entity_id": "tsr:sims4:download:1802909",
+      "source_id": "manual-facts-www-thesimsresource-com",
+      "source_url": "https://www.thesimsresource.com/downloads/1802909",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Build / Buy lot\",\"caveat\":\"No required CC, packs and patch unspecified. Source date Dec30 only; precise file time not surfaced. No asset download.\",\"completeness\":\"partial\",\"mod_version\":\"item1802909\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only creator-host item listing\",\"release_id\":\"1802909\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"xogerardine Sims2-inspired fully furnished 4-bedroom, three-story,30×20, §92,168,279KB.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "item1802909",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "tsr:sims4:download:1803028:collection:af647db4bd58a4104c3c",
+      "entity_id": "tsr:sims4:download:1803028",
+      "source_id": "manual-facts-www-thesimsresource-com",
+      "source_url": "https://www.thesimsresource.com/downloads/1803028",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"UI / appearance\",\"caveat\":\"Use one font override at once, no required items stated, exact patch unverified. Source date Dec30 only; precise file time not surfaced. No asset download.\",\"completeness\":\"partial\",\"mod_version\":\"item1803028\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only creator-host item listing\",\"release_id\":\"1803028\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Sims 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Shiningpinky 4MB interface font override.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "item1803028",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
