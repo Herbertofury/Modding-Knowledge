@@ -1,21 +1,55 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "scope": "Reviewed public Fallout 4 source facts; exact and time-ambiguous file/project status distinguished.",
   "games": {
     "fallout4": "Fallout 4"
   },
   "sources": {
-    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/"
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-creations-bethesda-net": "https://creations.bethesda.net/"
   },
   "source_policy_revisions": {
-    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-creations-bethesda-net": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "bethesda:fallout4:creation:cde7f0b1-afc5-4037-af96-74274eaeb54a",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "HappyMod Carbo — The Unlucky Lucky Cat"
+    },
+    {
+      "id": "github:Jolley71717/F4Multiplayer",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "F4Multiplayer"
+    },
+    {
+      "id": "github:Kim2091/Fallout-4-RTX",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Fallout 4 RTX"
+    },
     {
       "id": "nexus:fallout4:mod:102435",
       "game_id": "fallout4",
       "kind": "mod",
       "name": "Faster Decompression"
+    },
+    {
+      "id": "nexus:fallout4:mod:106544",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Creation Engine Tweaks"
+    },
+    {
+      "id": "nexus:fallout4:mod:109644",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "TVA Terminal UI"
     },
     {
       "id": "nexus:fallout4:mod:111399",
@@ -42,16 +76,58 @@
       "name": "Fusion Vehicles - Native Havok Cars Planes Boats and Tanks"
     },
     {
+      "id": "nexus:fallout4:mod:112353",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Nubilus"
+    },
+    {
       "id": "nexus:fallout4:mod:112519",
       "game_id": "fallout4",
       "kind": "mod",
       "name": "Destructible World - Beta"
     },
     {
+      "id": "nexus:fallout4:mod:113255",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "B.A.C.U.P. Vertibird Transport"
+    },
+    {
+      "id": "nexus:fallout4:mod:113484",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Outfit Modifier HUD"
+    },
+    {
+      "id": "nexus:fallout4:mod:113485",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Ambient Waterfall Sound Fixes"
+    },
+    {
+      "id": "nexus:fallout4:mod:113489",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Mass Pike Tunnel Restored"
+    },
+    {
       "id": "nexus:fallout4:mod:113498",
       "game_id": "fallout4",
       "kind": "mod",
       "name": "AllieWays Engine Save Manager"
+    },
+    {
+      "id": "nexus:fallout4:mod:113512",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Automatron Combat"
+    },
+    {
+      "id": "nexus:fallout4:mod:113517",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "TalkHeight VR"
     },
     {
       "id": "nexus:fallout4:mod:12665",
@@ -62,6 +138,45 @@
   ],
   "observations": [
     {
+      "id": "bethesda:fallout4:creation:cde7f0b1-afc5-4037-af96-74274eaeb54a:collection:f480297bc11f979b3c77",
+      "entity_id": "bethesda:fallout4:creation:cde7f0b1-afc5-4037-af96-74274eaeb54a",
+      "source_id": "manual-facts-creations-bethesda-net",
+      "source_url": "https://creations.bethesda.net/en/fallout4/details/cde7f0b1-afc5-4037-af96-74274eaeb54a/HappyMod_Carbo__The_Unlucky_Lucky_Cat",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Companions / mounts\",\"caveat\":\"Bethesda date-only Dec29,346.73MB, base game alone, PC listed; Xbox build explicitly untested. Exact cutoff/console/runtime unverified.\",\"completeness\":\"partial\",\"mod_version\":\"0.7.1 alpha\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Bethesda date-only\",\"release_type\":\"alpha date-only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Free cat companion/ridable alpha, mount/fall-damage/placefinding/animation hotfix.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.7.1 alpha",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Jolley71717/F4Multiplayer:collection:fb144c052b12f9c74304",
+      "entity_id": "github:Jolley71717/F4Multiplayer",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Jolley71717/F4Multiplayer/releases/tag/v0.45.0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.11.240\",\"category\":\"Multiplayer / settlement and quest synchronization\",\"caveat\":\"GPL3 immutable tag11455bd; GitHub UI Dec30 07:44 same Nexus actual main6MB file. Steam PC1.11.240 F4SE0.7.9 matching Address Library; same0.45.x clients/server, 0.44 incompatible;1.11.191 experimental,169/221 only load, no OG/NG proof. Host save issue diagnostics only, SS2 incomplete, Fusion Vehicles invisibility known; no installation.\",\"completeness\":\"partial\",\"mod_version\":\"0.45.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://www.nexusmods.com/fallout4/mods/109812\"],\"release_date\":\"2026-12-30\",\"release_date_precision\":\"GitHub and Nexus display 07:44; exact UTC seconds not independently established\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Shared settlement storage defaults enabled, return guest share on leave, fix duplicate/lost modded chest items after mod changes and armor mods persistence, Castle radio/artillery quest sync.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.11.240",
+      "mod_version": "0.45.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:Kim2091/Fallout-4-RTX:collection:e15b5c17da54164017e5",
+      "entity_id": "github:Kim2091/Fallout-4-RTX",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Kim2091/Fallout-4-RTX/releases/tag/alpha-1.4.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"Steam1.11.240 or GOG/rollback1.10.163 (author)\",\"category\":\"Graphics / path tracing\",\"caveat\":\"GitHub UI Dec29 23:30 pin404f067; Steam1.11.240 or GOG/rolled-back1.10.163 matching F4SE, RTX4070+ recommended, MO2 Root Builder. One NVIDIA Linux1.11.240 tested; Windows installer, AMD/Intel, older builds, DLSS-FG HUD fix and ≤12GB VRAM untested; Pip-Boy/door ghosting and floodlights known; unsigned installer. Prior1.4.0 measurements not current alpha evidence.\",\"completeness\":\"partial\",\"mod_version\":\"alpha-1.4.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"GitHub UI 23:30; timezone/seconds not independently established\",\"release_type\":\"alpha release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"RTX Remix path tracing; new vegetation/hedges/seaweed; Diamond City ground/materials, disappearing lights/shadows10–20min, >255 lights, flicker/weather repairs; installer1.2.0 five parts~4.9GB,11GB work space.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "Steam1.11.240 or GOG/rollback1.10.163 (author)",
+      "mod_version": "alpha-1.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:102435:collection:b6ad6fb8822394bcfbed",
       "entity_id": "nexus:fallout4:mod:102435",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -71,6 +186,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:106544:collection:e6a021561ac0a2100281",
+      "entity_id": "nexus:fallout4:mod:106544",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/106544",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10.163,1.11.221,1.11.240 (author);1.10.984 limited\",\"category\":\"Performance / engine fixes\",\"caveat\":\"Header Dec30 04:58; same v23 earlier versions, current file not independently verified; do not claim fresh delta. All features1.10.163 and1.11.221/240;1.10.984 limited cache/traversal untested; F4EE on .163 requires LooksMenu1.6.20. Historical Ryzen5700X3D SATA900plugins1100mods loose iteration23.391→9.962s, .tri16.762→1.886s, texture38.312→33.058s, PEX7.324→.131s not version23-specific. Current startup CTD reports; avoid blind stacking with Long Save Bug Fix/RustyFace/Addictol.\",\"completeness\":\"partial\",\"mod_version\":\"23\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Author v23 notes corruption guard form list count save/load crash, broken HKX hand index, facegen diagnostics, .163 long-string stack crash, D3D12 wrapper probe.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.10.163,1.11.221,1.11.240 (author);1.10.984 limited",
+      "mod_version": "23",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:109644:collection:286afd18e211f763f234",
+      "entity_id": "nexus:fallout4:mod:109644",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/109644",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.11.240 (primary)\",\"category\":\"UI / terminal interface\",\"caveat\":\"Header Dec30 08:07; main remains0.3.16 last uploaded Dec28, no exact current preview release verified. Main game1.11.240, loose UI experimental191/221; matching HUDFramework/Pip-Boy UI, native saved layout with MCM/F4SE.\",\"completeness\":\"partial\",\"mod_version\":\"0.3.18-rc6 preview\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Preview changelog indicates startup framing, contrast and prompt backplate improvements.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.11.240 (primary)",
+      "mod_version": "0.3.18-rc6 preview",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -127,6 +268,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:fallout4:mod:112353:collection:8c6b88c95d7a2a5940b5",
+      "entity_id": "nexus:fallout4:mod:112353",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/112353",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10.163,1.10.984,1.11.240 (author)\",\"category\":\"Graphics / volumetric clouds\",\"caveat\":\"Header Dec30 09:09; exact file/delta not verified. F4SE1.10.163/1.10.984/1.11.240 one DLL, NG/AE Address Library DX11. Author RTX5070Ti 4K DLSS Ultra Performance Medium~1.4ms, Ultra2.2ms, Psycho4.5ms no native-resolution comparison; 1.26 beta transitions/reflections distinct; NG unconfirmed.\",\"completeness\":\"partial\",\"mod_version\":\"1.24.3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Author physically based 3D clouds, fixes vanilla sky after hour, ENB heavy fog and CS cloud shadows described.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.10.163,1.10.984,1.11.240 (author)",
+      "mod_version": "1.24.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:112519:collection:e6f0c34bee314ef10fc5",
       "entity_id": "nexus:fallout4:mod:112519",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -140,6 +294,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:fallout4:mod:113255:collection:2612459d6b859aaedb4a",
+      "entity_id": "nexus:fallout4:mod:113255",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113255",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Vehicles / world travel\",\"caveat\":\"Official indexed Files Dec30 01:13 210KB visible but scanning/not downloadable when checked. Hold availability, not install recommendation. Exact game runtime unverified.\",\"completeness\":\"partial\",\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official indexed Files timestamp 01:13, timezone unverified\",\"release_type\":\"file listing held availability\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Vertibird landing pad support, Fusion Framework4+ and individual converted-world landing pad plugins per world.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113484:collection:f6be2dc8cc7f94f4ff42",
+      "entity_id": "nexus:fallout4:mod:113484",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113484",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10.163 only\",\"category\":\"UI / outfit customization\",\"caveat\":\"Header Dec30 02:08; actual file tab unverified. OG1.10.163 ONLY F4SE0.6.23, Address Library, MCM, FallUI Icon Library. No modern runtime support claimed.\",\"completeness\":\"partial\",\"mod_version\":\"1 (author page)\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Live player/NPC clothing editing, outfit presets slots30–61,8 cameras/15 poses, Spanish default optional translations.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.10.163 only",
+      "mod_version": "1 (author page)",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113485:collection:c7f829c17314ddf80fe8",
+      "entity_id": "nexus:fallout4:mod:113485",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113485",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Audio / immersion fixes\",\"caveat\":\"Nexus original/upload Dec29 22:37 display and same author Bethesda PC date-only Dec29 270.38KB. Requires Far Harbor and Nuka World; console tags contradictory against permission fields, PC only verified, exact runtime untested.\",\"completeness\":\"partial\",\"mod_version\":\"1.00\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Nexus display 22:37, timezone unspecified; Bethesda date only\",\"release_type\":\"new project listing\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"17 missing ambient audio markers in Commonwealth/Far Harbor/Nuka World; ESL flagged ESM, one UFO4P cell-name correction forwarded.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.00",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113489:collection:f7aea48125a5f270be93",
+      "entity_id": "nexus:fallout4:mod:113489",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113489",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"World / quest restoration\",\"caveat\":\"Header Dec29 23:58; actual artifact timestamp/version unverified. Requires Nuka World, load after UFO4P; optional PRP matching patch, conflicts entrance/previs edits, optional overpass LOD. Not a settlement.\",\"completeness\":\"partial\",\"mod_version\":\"1 (author page)\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Clear ghouls then three in-game days later Minutemen reopen guarded route, lit checkpoints, rest stop/trader/caravan/new voices and optional highway restoration.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1 (author page)",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:113498:collection:8997579d6120decd6b60",
       "entity_id": "nexus:fallout4:mod:113498",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -149,6 +355,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.11.240.0",
       "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113512:collection:98231375159454f3d8d1",
+      "entity_id": "nexus:fallout4:mod:113512",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113512",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10.163 and 1.11.240 (author tested)\",\"category\":\"Gameplay / pilotable robots\",\"caveat\":\"Header Dec30 08:40; actual file timestamp/version not independently verified. Automatron DLC, F4SE, matching Address Library, MCM practical requirement; author-tested OG1.10.163 + AE1.11.240 same DLL, NG1.10.980/.984 other AE untested. CommonLibF4RD, robot skeleton/race/workbench conflicts, AI code disclosure.\",\"completeness\":\"partial\",\"mod_version\":\"1.00 (author page)\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Nexus project header date/time; timezone unspecified\",\"release_type\":\"project-page status only\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Customizable pilotable robots from workbench with cockpit/HUD and gamepad/MCM.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.10.163 and 1.11.240 (author tested)",
+      "mod_version": "1.00 (author page)",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:113517:collection:76850cdddad1f1270452",
+      "entity_id": "nexus:fallout4:mod:113517",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/113517",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"VR1.2.72 (prior tested)\",\"category\":\"VR / dialogue accessibility\",\"caveat\":\"VR1.2.72/F4SEVR0.6.21 tested prior1.2.0 Korean PICO4 SteamVR FRIK+VR HUD Control MCM; v1.3 logging/language change no exact new runtime trial; other HMD/English/seated/MO2/Full Dialog VR untested.\",\"completeness\":\"partial\",\"mod_version\":\"1.3.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"Official indexed Files timestamps 10:51/10:52, timezone unverified\",\"release_type\":\"file listing\",\"review_count\":null,\"source_scope\":\"Individually reviewed public Fallout 4 release and file facts; date-only or project-page status explicitly separated, no independent runtime validation or asset redistribution.\",\"summary\":\"Moves VR dialogue options/subtitles ~5 degrees below eye level, adjustable. Main101KB Dec30 10:51 and optional MIT source97KB10:52.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "VR1.2.72 (prior tested)",
+      "mod_version": "1.3.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

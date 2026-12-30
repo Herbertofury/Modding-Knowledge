@@ -60,8 +60,28 @@
       "games": [
         "fallout4"
       ],
-      "sha256_lf": "f721cf9b46fb76998920ebcb55108473845f04a222d22b08c113613210b69735",
+      "sha256_lf": "58a98cc3efed1eac0f023abbec83b168abd27d47e9489c75da805fd0da39871d",
       "sources": {
+        "manual-facts-creations-bethesda-net": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "creations.bethesda.net"
+          ],
+          "policy_url": "https://creations.bethesda.net/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
           "allow_retain": true,
