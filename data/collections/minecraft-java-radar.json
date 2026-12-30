@@ -970,6 +970,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:5a5cd0e144eb00116a42",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/AGwtXMWw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.1.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/AGwtXMWw\",\"release_date\":\"2026-12-30T07:44:57.027900Z\",\"release_id\":\"AGwtXMWw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes Forge 1.20.1 world-load crash involving Apotheosis enchantment-table checks, by following moved helper check. Shared release notes; Fabric build listed but the described bug is Forge-specific. Exact 1.20.1 loader-specific variant; no 26.x compatibility or performance inference.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:6979ad9eae1ef0bf5678",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -996,6 +1009,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:a5e88f38d053b89aa92d",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/u3fXNFNQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"2.1.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/u3fXNFNQ\",\"release_date\":\"2026-12-30T06:21:37.367163Z\",\"release_id\":\"u3fXNFNQ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes 1.20.1 world-load failures when other mods alter recipe-map iteration; directly filters incoming recipe map. Superseded by listed 2.1.5 on same loader/build; preserve history. No runtime or performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:aadecb55244b6d7f99bc",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1005,6 +1031,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4",
       "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:be999b7612ff4df8801f",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UI72okgZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.1.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/UI72okgZ\",\"release_date\":\"2026-12-30T06:21:36.261352Z\",\"release_id\":\"UI72okgZ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes 1.20.1 world-load failures when other mods alter recipe-map iteration; directly filters incoming recipe map. Superseded by listed 2.1.5 on same loader/build; preserve history. No runtime or performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:df642f29934268558e44",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rGanMRnU",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"2.1.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/rGanMRnU\",\"release_date\":\"2026-12-30T07:45:20.254685Z\",\"release_id\":\"rGanMRnU\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes Forge 1.20.1 world-load crash involving Apotheosis enchantment-table checks, by following moved helper check. Shared release notes; Fabric build listed but the described bug is Forge-specific. Exact 1.20.1 loader-specific variant; no 26.x compatibility or performance inference.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.5",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1187,6 +1239,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "3.1.2+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:o0kOtaIS:collection:58de0b6f58182cb27a76",
+      "entity_id": "modrinth:project:o0kOtaIS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tNt6woAl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.2, 26.3, 26.4\",\"category\":\"Performance & rendering\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.2\",\"26.3\",\"26.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\"],\"mod_version\":\"0.5.9+26.1-26.4-universal\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/afterburner/version/tNt6woAl\",\"release_date\":\"2026-12-30T09:39:18.938126Z\",\"release_id\":\"tNt6woAl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes black nearby chunks with Moonrise by deferring light-reference hooks for Moonrise, Starlight or ScalableLux. Fabric 26.3 rebuilt from NeoForge code (164 to 470 options per author), adds farther terrain, headless mode, multicasting CPU sharing and memory controls. One universal JAR; actual new 0.5.9 components only NeoForge and Fabric 26.3/26.4. Forge 26.3 remains 0.4.8; Forge 26.1.2/26.2/26.4 0.2.6; NeoForge/Fabric 26.1.2/26.2 0.2.3. Four NeoForge 26.3 disk options absent in Fabric rebuild. Author reports eight client worlds/screenshots and 12 server checks, no independent testing/FPS benchmark. Prior test only checked startup and missed rendering bug. 26.4 shader beta mostly incompatible (one of ten previously tested; OpenGL needed), NeoForge 26.4.0.34-beta network hook misses. No 26.4.1 listing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.2, 26.3, 26.4",
+      "mod_version": "0.5.9+26.1-26.4-universal",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

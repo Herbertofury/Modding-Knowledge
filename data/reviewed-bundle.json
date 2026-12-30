@@ -40134,6 +40134,12 @@
       "name": "ConvertUI"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:103156",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Beyond Skyrim - Bruma - Unofficial Fixes (UBF)"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:110408",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -40357,6 +40363,12 @@
       "name": "ReSaver Plus Plus - made with AI"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:196427",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Great Horned Owls of Skyrim"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:196495",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -40453,6 +40465,12 @@
       "name": "NPC Studio"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206011",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Path of the Elements"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206017",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -40493,6 +40511,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Forefront"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206519",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Mysterious Argonian Flying Machine"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:23316",
@@ -40703,6 +40727,12 @@
       "game_id": "sims3",
       "kind": "mod",
       "name": "Lot Population Mod"
+    },
+    {
+      "id": "patreon:sims4:post:179822057",
+      "game_id": "sims4",
+      "kind": "release",
+      "name": "West 53rd Street Minimalist Studio Apartment"
     },
     {
       "id": "public-directory:sims3:aroundthesims3",
@@ -137455,6 +137485,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:5a5cd0e144eb00116a42",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/AGwtXMWw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.1.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/AGwtXMWw\",\"release_date\":\"2026-12-30T07:44:57.027900Z\",\"release_id\":\"AGwtXMWw\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes Forge 1.20.1 world-load crash involving Apotheosis enchantment-table checks, by following moved helper check. Shared release notes; Fabric build listed but the described bug is Forge-specific. Exact 1.20.1 loader-specific variant; no 26.x compatibility or performance inference.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:6979ad9eae1ef0bf5678",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -137481,6 +137524,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:a5e88f38d053b89aa92d",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/u3fXNFNQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"2.1.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/u3fXNFNQ\",\"release_date\":\"2026-12-30T06:21:37.367163Z\",\"release_id\":\"u3fXNFNQ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes 1.20.1 world-load failures when other mods alter recipe-map iteration; directly filters incoming recipe map. Superseded by listed 2.1.5 on same loader/build; preserve history. No runtime or performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:aadecb55244b6d7f99bc",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -137490,6 +137546,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4",
       "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:be999b7612ff4df8801f",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/UI72okgZ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.1.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/UI72okgZ\",\"release_date\":\"2026-12-30T06:21:36.261352Z\",\"release_id\":\"UI72okgZ\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes 1.20.1 world-load failures when other mods alter recipe-map iteration; directly filters incoming recipe map. Superseded by listed 2.1.5 on same loader/build; preserve history. No runtime or performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:df642f29934268558e44",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rGanMRnU",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"2.1.5\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/rGanMRnU\",\"release_date\":\"2026-12-30T07:45:20.254685Z\",\"release_id\":\"rGanMRnU\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes Forge 1.20.1 world-load crash involving Apotheosis enchantment-table checks, by following moved helper check. Shared release notes; Fabric build listed but the described bug is Forge-specific. Exact 1.20.1 loader-specific variant; no 26.x compatibility or performance inference.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.1.5",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -141381,6 +141463,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:o0kOtaIS:collection:58de0b6f58182cb27a76",
+      "entity_id": "modrinth:project:o0kOtaIS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tNt6woAl",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.2, 26.3, 26.4\",\"category\":\"Performance & rendering\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.2\",\"26.3\",\"26.4\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"forge\",\"neoforge\"],\"mod_version\":\"0.5.9+26.1-26.4-universal\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/afterburner/version/tNt6woAl\",\"release_date\":\"2026-12-30T09:39:18.938126Z\",\"release_id\":\"tNt6woAl\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Fixes black nearby chunks with Moonrise by deferring light-reference hooks for Moonrise, Starlight or ScalableLux. Fabric 26.3 rebuilt from NeoForge code (164 to 470 options per author), adds farther terrain, headless mode, multicasting CPU sharing and memory controls. One universal JAR; actual new 0.5.9 components only NeoForge and Fabric 26.3/26.4. Forge 26.3 remains 0.4.8; Forge 26.1.2/26.2/26.4 0.2.6; NeoForge/Fabric 26.1.2/26.2 0.2.3. Four NeoForge 26.3 disk options absent in Fabric rebuild. Author reports eight client worlds/screenshots and 12 server checks, no independent testing/FPS benchmark. Prior test only checked startup and missed rendering bug. 26.4 shader beta mostly incompatible (one of ten previously tested; OpenGL needed), NeoForge 26.4.0.34-beta network hook misses. No 26.4.1 listing.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.2, 26.3, 26.4",
+      "mod_version": "0.5.9+26.1-26.4-universal",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:o0kOtaIS:collection:6185b3d23ad5e713dbbe",
       "entity_id": "modrinth:project:o0kOtaIS",
       "source_id": "manual-facts-api-modrinth-com",
@@ -144241,6 +144336,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:103156:collection:75c0070ac31892f8cfdf",
+      "entity_id": "nexus:skyrimspecialedition:mod:103156",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/103156",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Patches & bug fixes\",\"compatibility\":\"Beyond Skyrim Bruma 2.0; optional modules separate\",\"completeness\":\"partial\",\"mod_version\":\"2.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct author2.0 changelog: removes changes now in base Bruma2.0 and preserves remaining applicable fixes/tweaks. Optional subjective/untested modules separate, not proof all old fixes still required. Match Bruma2.0 base and check load order, do not assume old UBF1.x compatible.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:110408:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:110408",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -144722,6 +144830,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:196427:collection:aa5ec5d242458dbf6907",
+      "entity_id": "nexus:skyrimspecialedition:mod:196427",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/196427",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Creatures & companions\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.08\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header1.08, Dec30 listed update date. Custom creature skeleton/ragdoll, perching/flight and two sizes/three variants. Companion option documented previously, not new to1.08. Changelog currently through1.05; exact1.08 delta and game runtime unverified; animation.txt conflicts may need patch.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.08",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:196495:20261119:skyrim-repair-tools-reviewed-2026-11",
       "entity_id": "nexus:skyrimspecialedition:mod:196495",
       "source_id": "skyrim-repair-tools-reviewed-2026-11",
@@ -144744,6 +144865,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "1.2.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:197945:collection:a7c730480400380ba5aa",
+      "entity_id": "nexus:skyrimspecialedition:mod:197945",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/197945",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Animation & behavior\",\"compatibility\":\"SE/AE; SKSE64 and matching Address Library\",\"completeness\":\"partial\",\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct author changelog1.2.5: corrects dodge direction and brief wrong-direction exit movement during/after attack with True Directional Movement enabled; guard stays up through block reactions when compatible Dynamic Block Hit1.8.3 or guard-enabled XML actions used. SKSE XML/HKX injection for authored compatible animation mods, not a replacement for existing Nemesis/Pandora/OAR behavior mods. Exact independent game test unavailable.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.5",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -144839,6 +144973,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204453:collection:656d9c214efd52f9b1da",
+      "entity_id": "nexus:skyrimspecialedition:mod:204453",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204453",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod management & conflict resolution\",\"compatibility\":\"SE/AE author support, VR/LE expected only, Enderal untested\",\"completeness\":\"partial\",\"date_source_note\":\"Public Nexus header timezone unspecified\",\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header 1.0.1 Dec30 2:51AM site time. Changelog still1.0.0, no delta asserted. MO2>=2.5 and .NET10 x64, read selected/whole load order, xEdit-style conflict fields, patch backup/readback, ESPFE default. Author measured selected1–2s/whole2–3s warm for1222 plugins; no independent speed proof, UI author says AI-tested only. Some files not scanned; test isolated profile, backup plugins before write. GPL3 code separate files; SE/AE author support, VR/LE expected, Enderal untested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204453:collection:aa77bce9b97c4d6c712c",
       "entity_id": "nexus:skyrimspecialedition:mod:204453",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -144887,6 +145034,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "0.3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204991:collection:dc857e9ba17a24b83d07",
+      "entity_id": "nexus:skyrimspecialedition:mod:204991",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204991",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & graphics\",\"compatibility\":\"Author 1.5.97 test; other runtime parity unverified\",\"completeness\":\"partial\",\"mod_version\":\"0.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header0.3.3 and tracker date Dec29; public changelog still0.3.2, exact .3.3 delta unverified. Targets persistent low utilization from DX11 rendering with DX12 presentation, not broad FPS booster. NVIDIA Windows10/11 x64, SKSE64+Address Library, borderless, competing tweak auto-disable. Author tested1.5.97 RTX5080 Ryzen9800X3D with specific render pipeline; no 4090 or matched .3.3 frame-time proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -144967,6 +145127,19 @@
       "mod_version": "1",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206011:collection:8ed874be83594fc81098",
+      "entity_id": "nexus:skyrimspecialedition:mod:206011",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206011",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"RPG progression & gameplay\",\"compatibility\":\"Author SE/AE; exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header1.0.1, Dec30 tracked update date; no isolated author changelog for this version. Four classes,190-node passive progression, trainer-taught points, elemental weapons and bows; author says running saves assign existing level points. SE/AE; exact sub-build and compatibility with other progression mods unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:206017:20261229:skyrim-radar-reviewed-2026-12",
@@ -145058,6 +145231,19 @@
       "mod_version": "0.1.1",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206519:collection:443a3870e2b59b92501a",
+      "entity_id": "nexus:skyrimspecialedition:mod:206519",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206519",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Player homes & exploration\",\"compatibility\":\"Author 1.5.97 and 1.6.1170\",\"completeness\":\"partial\",\"date_source_note\":\"Public Nexus header timezone unspecified\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public first release Dec29 11:23PM site time. Pilotable flying ship/home with bridge, workshop and living quarters, landing and quests. Author played1.6.1170/tested1.5.97; SKSE64/Address Library, PBR option needs Community Shaders True PBR, optional UI/MCM requirements differ. No independent runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:23316:20261119:skyrim-repair-tools-reviewed-2026-11",
@@ -145510,6 +145696,19 @@
       "value": "{\"category\":\"Population\",\"creator\":\"Lazy Duchess\",\"dependencies\":null,\"downloads\":null,\"evidence_urls\":[\"https://www.patreon.com/lazyduchess/posts/ts3-lot-mod-84554366\"],\"game_patch\":null,\"github_stars\":null,\"observed_date\":\"2026-12-29\",\"performance_benchmark\":null,\"release_date\":null,\"source\":\"Manual review of public upstream project or creator page; no runtime test.\",\"status\":\"public-post-listed\",\"summary\":null,\"tested_by_us\":false,\"user_rating\":null,\"version\":null}",
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:sims4:post:179822057:collection:682352acf70b71442c12",
+      "entity_id": "patreon:sims4:post:179822057",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/bellavitasims/posts/public-preview-179822057",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130\",\"category\":\"Builds & lots\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_download_page\":\"https://www.patreon.com/bellavitasims/posts/download-studio-179819899\",\"public_file_availability\":\"membership-gated; no free download verified\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public creator Dec30 preview for 9x9 1-bedroom/1-bath apartment at 910 Medina Studios, San Myshuno. Publisher states PC/Mac1.130 and DX11 compatibility; High School Years, City Living, Spa Day required. Creator reports batch fixing and conflict checks/three-device tests, not independent. Same-day download listing locked; no free availability or redistribution verified. No member-only files or material copied.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130",
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"

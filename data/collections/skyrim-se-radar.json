@@ -52,6 +52,12 @@
       "name": "Wolves of Jorrvaskr - QUESTHOLD"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:103156",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Beyond Skyrim - Bruma - Unofficial Fixes (UBF)"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:117155",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -98,6 +104,12 @@
       "game_id": "skyrim-se",
       "kind": "tool",
       "name": "ReSaver Plus Plus - made with AI"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196427",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Great Horned Owls of Skyrim"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:197945",
@@ -154,10 +166,22 @@
       "name": "Skyrim Nanite - Mesh Rendering and LODs"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206011",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Path of the Elements"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206180",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Fus Ro Swap - GTA like character swap"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206519",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Mysterious Argonian Flying Machine"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:42161",
@@ -242,6 +266,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "0.1.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:103156:collection:75c0070ac31892f8cfdf",
+      "entity_id": "nexus:skyrimspecialedition:mod:103156",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/103156",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Patches & bug fixes\",\"compatibility\":\"Beyond Skyrim Bruma 2.0; optional modules separate\",\"completeness\":\"partial\",\"mod_version\":\"2.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct author2.0 changelog: removes changes now in base Bruma2.0 and preserves remaining applicable fixes/tweaks. Optional subjective/untested modules separate, not proof all old fixes still required. Match Bruma2.0 base and check load order, do not assume old UBF1.x compatible.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -363,6 +400,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:196427:collection:aa5ec5d242458dbf6907",
+      "entity_id": "nexus:skyrimspecialedition:mod:196427",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/196427",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Creatures & companions\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.08\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header1.08, Dec30 listed update date. Custom creature skeleton/ragdoll, perching/flight and two sizes/three variants. Companion option documented previously, not new to1.08. Changelog currently through1.05; exact1.08 delta and game runtime unverified; animation.txt conflicts may need patch.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.08",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:197945:collection:1bd19bb59ddac4b90115",
       "entity_id": "nexus:skyrimspecialedition:mod:197945",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -372,6 +422,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "1.2.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:197945:collection:a7c730480400380ba5aa",
+      "entity_id": "nexus:skyrimspecialedition:mod:197945",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/197945",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Animation & behavior\",\"compatibility\":\"SE/AE; SKSE64 and matching Address Library\",\"completeness\":\"partial\",\"mod_version\":\"1.2.5\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct author changelog1.2.5: corrects dodge direction and brief wrong-direction exit movement during/after attack with True Directional Movement enabled; guard stays up through block reactions when compatible Dynamic Block Hit1.8.3 or guard-enabled XML actions used. SKSE XML/HKX injection for authored compatible animation mods, not a replacement for existing Nemesis/Pandora/OAR behavior mods. Exact independent game test unavailable.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.5",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -428,6 +491,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204453:collection:656d9c214efd52f9b1da",
+      "entity_id": "nexus:skyrimspecialedition:mod:204453",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204453",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod management & conflict resolution\",\"compatibility\":\"SE/AE author support, VR/LE expected only, Enderal untested\",\"completeness\":\"partial\",\"date_source_note\":\"Public Nexus header timezone unspecified\",\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header 1.0.1 Dec30 2:51AM site time. Changelog still1.0.0, no delta asserted. MO2>=2.5 and .NET10 x64, read selected/whole load order, xEdit-style conflict fields, patch backup/readback, ESPFE default. Author measured selected1–2s/whole2–3s warm for1222 plugins; no independent speed proof, UI author says AI-tested only. Some files not scanned; test isolated profile, backup plugins before write. GPL3 code separate files; SE/AE author support, VR/LE expected, Enderal untested.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204453:collection:aa77bce9b97c4d6c712c",
       "entity_id": "nexus:skyrimspecialedition:mod:204453",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -463,6 +539,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "0.3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204991:collection:dc857e9ba17a24b83d07",
+      "entity_id": "nexus:skyrimspecialedition:mod:204991",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204991",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & graphics\",\"compatibility\":\"Author 1.5.97 test; other runtime parity unverified\",\"completeness\":\"partial\",\"mod_version\":\"0.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header0.3.3 and tracker date Dec29; public changelog still0.3.2, exact .3.3 delta unverified. Targets persistent low utilization from DX11 rendering with DX12 presentation, not broad FPS booster. NVIDIA Windows10/11 x64, SKSE64+Address Library, borderless, competing tweak auto-disable. Author tested1.5.97 RTX5080 Ryzen9800X3D with specific render pipeline; no 4090 or matched .3.3 frame-time proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -519,6 +608,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206011:collection:8ed874be83594fc81098",
+      "entity_id": "nexus:skyrimspecialedition:mod:206011",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206011",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"RPG progression & gameplay\",\"compatibility\":\"Author SE/AE; exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Direct public header1.0.1, Dec30 tracked update date; no isolated author changelog for this version. Four classes,190-node passive progression, trainer-taught points, elemental weapons and bows; author says running saves assign existing level points. SE/AE; exact sub-build and compatibility with other progression mods unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206180:collection:6cba6d582b9cc1059688",
       "entity_id": "nexus:skyrimspecialedition:mod:206180",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -528,6 +630,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206519:collection:443a3870e2b59b92501a",
+      "entity_id": "nexus:skyrimspecialedition:mod:206519",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206519",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Player homes & exploration\",\"compatibility\":\"Author 1.5.97 and 1.6.1170\",\"completeness\":\"partial\",\"date_source_note\":\"Public Nexus header timezone unspecified\",\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public first release Dec29 11:23PM site time. Pilotable flying ship/home with bridge, workshop and living quarters, landing and quests. Author played1.6.1170/tested1.5.97; SKSE64/Address Library, PBR option needs Community Shaders True PBR, optional UI/MCM requirements differ. No independent runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

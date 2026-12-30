@@ -260,7 +260,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "6660e2db9d814bad758de2ce7cfc5328ee7d2d96577865487d57d6eb8b91a777",
+      "sha256_lf": "8d903ee0419baafa1a4376f43fb5c1188f8d26d5eeaa56ba6105e443103a21e3",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -462,7 +462,7 @@
       "games": [
         "sims4"
       ],
-      "sha256_lf": "2b3e103f79679916bdcfcf9f74994fdf05d0c93c593e5b333e2833cae71df3ca",
+      "sha256_lf": "e0dc032c2e3394e3f66dbdb7edbd0d976f2518e0bc19309f43d115c1cf1b106f",
       "sources": {
         "manual-facts-www-curseforge-com": {
           "allow_publish": true,
@@ -528,7 +528,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "357eee3a81137cb77600182571e4e5754e77bd986ccc14fb392d5035126ea79b",
+      "sha256_lf": "1bb0e27c8a761f1e19ae31dba695587461d8b4c6a6d86e2563e2bd9955644166",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

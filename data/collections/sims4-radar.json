@@ -134,6 +134,12 @@
       "game_id": "sims4",
       "kind": "mod",
       "name": "CAS UI Expansion"
+    },
+    {
+      "id": "patreon:sims4:post:179822057",
+      "game_id": "sims4",
+      "kind": "release",
+      "name": "West 53rd Street Minimalist Studio Apartment"
     }
   ],
   "observations": [
@@ -641,6 +647,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "1.129, 1.130",
       "mod_version": "0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "patreon:sims4:post:179822057:collection:682352acf70b71442c12",
+      "entity_id": "patreon:sims4:post:179822057",
+      "source_id": "manual-facts-www-patreon-com",
+      "source_url": "https://www.patreon.com/bellavitasims/posts/public-preview-179822057",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.130\",\"category\":\"Builds & lots\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_download_page\":\"https://www.patreon.com/bellavitasims/posts/download-studio-179819899\",\"public_file_availability\":\"membership-gated; no free download verified\",\"release_date\":\"2026-12-30\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profiles, assets, or independent game test.\",\"summary\":\"Public creator Dec30 preview for 9x9 1-bedroom/1-bath apartment at 910 Medina Studios, San Myshuno. Publisher states PC/Mac1.130 and DX11 compatibility; High School Years, City Living, Spa Day required. Creator reports batch fixing and conflict checks/three-device tests, not independent. Same-day download listing locked; no free availability or redistribution verified. No member-only files or material copied.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.130",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
