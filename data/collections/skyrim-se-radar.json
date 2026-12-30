@@ -1,6 +1,6 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "scope": "Reviewed public daily Skyrim release and page-level factual observations; UTC cutoff explicitly distinguished, no game-tested claims.",
   "games": {
     "skyrim-se": "Skyrim Special Edition"
   },
@@ -15,6 +15,24 @@
     "manual-facts-modholdmods-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "github:repo:1221627804",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "Event Horizon"
+    },
+    {
+      "id": "github:repo:1405250803",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "MO2 Revamped"
+    },
+    {
+      "id": "github:repo:1499519894",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "EasyLod (lodlite)"
+    },
     {
       "id": "modhold:skyrim-se:mod:1012",
       "game_id": "skyrim-se",
@@ -136,6 +154,12 @@
       "name": "Multithreaded Physics NG"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202667",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Skyrim New Game Plus"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:202730",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -158,6 +182,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Nature Calls - Dynamic Animal Droppings"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204915",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Crash Bundle"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204991",
@@ -196,6 +226,12 @@
       "name": "StrandHair authoring kit"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206494",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Lodestar - Modern Skyrim User Interface"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206519",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -214,6 +250,18 @@
       "name": "BodySlide converter"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206704",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Skin Tint Fix"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206708",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Quest Order Keeper"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:42161",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -228,6 +276,58 @@
   ],
   "observations": [
     {
+      "id": "github:repo:1221627804:collection:a1bdd505555d518669b2",
+      "entity_id": "github:repo:1221627804",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ReidenXerx/Event-Horizon/releases/tag/v0.2.165",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod manager / collection integrity\",\"caveat\":\"Vortex extension, exact current runtime not established. Source-available PolyForm Strict, no code reuse or install.\",\"completeness\":\"partial\",\"license\":\"PolyForm Strict 1.0.0\",\"mod_version\":\"0.2.165\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T16:36:33Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"repository\":\"https://github.com/ReidenXerx/Event-Horizon\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Interrupted pre-install clean folder previously could leave undeployed mods falsely ready; release fixes status recovery.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.2.165",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1221627804:collection:ea4bf86e243b7c6b151d",
+      "entity_id": "github:repo:1221627804",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ReidenXerx/Event-Horizon/releases/tag/v0.2.166",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod manager / collection integrity\",\"caveat\":\"Explicit hardlink deployment, optional Premium guided install. Source-available PolyForm Strict1.0; not general reusable code. Author tagged README 1753 mod collection reproduced17159/17161 contested winners; not exact latest replay or runtime proof.\",\"completeness\":\"partial\",\"license\":\"PolyForm Strict 1.0.0\",\"mod_version\":\"0.2.166\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/ReidenXerx/Event-Horizon/blob/v0.2.166/README.md\"],\"release_date\":\"2026-12-30T14:26:25Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"repository\":\"https://github.com/ReidenXerx/Event-Horizon\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Vortex extension fixes false drift warning after engine reorders light masters; archive/install hash and curator order comparison.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.2.166",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1405250803:collection:edab6a544fbaab282f3a",
+      "entity_id": "github:repo:1405250803",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/ArialSenki/MO2-Revamped/releases/tag/v2.0.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod manager / collection tooling\",\"caveat\":\"Unsigned Win x64 installer, SHA256SUMS, author release audit synthetic Sandbox399 upgrade/restore/uninstall and extensive native checks. No real game/Nexus/third-party FOMOD or interactive UAC test; pending review and admin installer. Feature reference for MO2R, no install or parity claim.\",\"completeness\":\"partial\",\"license\":\"GPL-3.0\",\"mod_version\":\"2.0.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/ArialSenki/MO2-Revamped/blob/v2.0.1/docs/RELEASE-AUDIT.md\"],\"release_date\":\"2026-12-30T04:36:07Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"repository\":\"https://github.com/ArialSenki/MO2-Revamped\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Installer/uninstaller/hash and archive path safety, C# FOMOD consent prompt, collection resume/category recovery/save conflict handling.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1499519894:collection:a5df338f745ae1c26d52",
+      "entity_id": "github:repo:1499519894",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/YoucefNabil/lodlite/releases/tag/v0.11.0-rc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.x, 1.7.x (author stated)\",\"category\":\"Graphics & LOD tools\",\"caveat\":\"Prerelease, author estimates ~65%/~88% fewer triangles and ~1s cold/<0.1s unchanged, no FPS or fidelity parity. MO2 only, matching SKSE and Address Library, optional CS; test separate outputs before replacing generated LOD.\",\"completeness\":\"partial\",\"license\":\"GPL-3.0\",\"mod_version\":\"0.11.0-rc\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"references\":[\"https://github.com/YoucefNabil/lodlite/blob/v0.11.0-rc/README.md\"],\"release_date\":\"2026-12-30T13:53:54Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"beta\",\"repository\":\"https://github.com/YoucefNabil/lodlite\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Automatic CS Grass Optimizations _LOD0/_LOD1 from active GRAS including seasonal records; preserves authored meshes and skips filename collisions.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.5.97, 1.6.x, 1.7.x (author stated)",
+      "mod_version": "0.11.0-rc",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modhold:skyrim-se:mod:1012:collection:176788b0be15bd290403",
       "entity_id": "modhold:skyrim-se:mod:1012",
       "source_id": "manual-facts-modholdmods-com",
@@ -237,6 +337,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "0.1.34",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341:collection:a42d6a39e59c979cedef",
+      "entity_id": "modhold:skyrim-se:mod:1341",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1341/modhold-core",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170, 1.7.104 (author stated)\",\"category\":\"Framework\",\"caveat\":\"Official public file list date only (no time/file ID); no exact UTC cutoff, no supporter-only linked source inferred or accessed. Author runtime Steam 1.5.97/1.6.1170/1.7.104, no independent install.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"1.0.287\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only official listing\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Public free setup data listed Dec30, 5.3MB SHA256 05ea84c6f5762208aae9e9058f665541c998e54137479bba1a5cb7c888e16a6e. Recent public changelog includes shader crash fixes, Warband estate assignments and rescue, Estates treasury/duplicate jobs.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.5.97, 1.6.1170, 1.7.104 (author stated)",
+      "mod_version": "1.0.287",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -514,6 +627,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:202667:collection:d6e02f8f3d961f794bba",
+      "entity_id": "nexus:skyrimspecialedition:mod:202667",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/202667",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & progression\",\"caveat\":\"Nexus updated page Dec29 19:39 site time; current file ID/UTC unknown. Runtime1.6.1130+ per author, VR experimental untested, matching SKSE/Address Library; old exports pruned according to setting.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"page/Files display date or changelog only; actual UTC cutoff unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Optional MCM settings carry character state; latest version attempts menu persistence correction.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:202730:collection:96e59fc77ec60f82f5a9",
       "entity_id": "nexus:skyrimspecialedition:mod:202730",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -579,6 +705,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204915:collection:50f0a4ce232539347298",
+      "entity_id": "nexus:skyrimspecialedition:mod:204915",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204915",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Stability\",\"caveat\":\"Nexus page shows Dec30 02:07 site time; old Files cache Dec27, latest file publication not verified. Matching SKSE64/VC++ runtime; author code checked SE/AE branches, VR beta untested and excludes several fixes.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"2.15.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"page/Files display date or changelog only; actual UTC cutoff unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Project changelog describes five fixes including SkyUI smithing crash, hair/beard >8 bones crash, kneeling recovery, follower chest ownership and missing-scar dark face.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.15.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204991:collection:699c02f3e8d2a39f7561",
       "entity_id": "nexus:skyrimspecialedition:mod:204991",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -614,6 +753,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "0.3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:4f214e2cf6fa15dd35ee",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/theosw/SkyrimNanite/releases/tag/v0.3.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.5.97, 1.6.1170\",\"category\":\"Graphics & LODs\",\"caveat\":\"The current Nexus 0.3.3 is separate and already in collection. Matching SKSE and Address Library Windows DX11, experimental renderer. No exact newer GitHub tag, no VR or 1.7.104 proof.\",\"completeness\":\"partial\",\"license\":\"GPL-3.0\",\"mod_version\":\"0.3.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T16:54:38Z\",\"release_date_precision\":\"exact UTC\",\"release_type\":\"release\",\"repository\":\"https://github.com/theosw/SkyrimNanite\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Earlier exact tagged source release in this window maps to the same creator project; GPU hang mitigation and distant tree movement.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.5.97, 1.6.1170",
+      "mod_version": "0.3.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -696,6 +848,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206410:collection:b7bd24a345126735c932",
+      "entity_id": "nexus:skyrimspecialedition:mod:206410",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/hasaryo/StrandHair/commit/8a98f39e52b4f649e8f2698887913fbc6649a805",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.6.1170\",\"category\":\"Hair physics & rendering\",\"caveat\":\"Exact source commit, not release tag or automatic existing CC conversion. GPL3+ CommonLibSSE-NG exception, AMD TressFX4.1 shaders MIT. Gameplay evidence only 1.6.1170/RTX5060 author; 1.5.97/1.7.x/VR compile not tested in game. Known deep-bow collar bunching remains.\",\"completeness\":\"partial\",\"license\":\"GPL-3.0 plus modding exception; upstream shader MIT\",\"mod_version\":\"1.0.0 source\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T17:42:21Z\",\"release_date_precision\":\"exact UTC\",\"repository\":\"https://github.com/hasaryo/StrandHair\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Creator initial source separates independent DX11 core and SKSE plugin; actual posed character/worn armor support for authored strands, ordinary head parts remain static.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.6.1170",
+      "mod_version": "1.0.0 source",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206486:collection:11e2f1aa6f51dcfc762e",
+      "entity_id": "nexus:skyrimspecialedition:mod:206486",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206486",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Hair authoring & conversion\",\"caveat\":\"Timezone not labeled, numeric file ID unavailable, exact UTC cutoff not established. Independent source commit for engine is verified separately; no automatic CC conversion or native compatibility inferred.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"official file listing local time 17:46, timezone unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Creator supporting kit listed as 505KB file Dec29 17:46 site display.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206486:collection:56735620ffc8d7a0f1f2",
       "entity_id": "nexus:skyrimspecialedition:mod:206486",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -705,6 +883,19 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206494:collection:c940184d5fb7fe72b62e",
+      "entity_id": "nexus:skyrimspecialedition:mod:206494",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206494",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"User interface\",\"caveat\":\"Nexus indexed Files Dec29 18:57 site time, time zone/file ID unknown. Beta UI conflicts with remaining SkyUI/MCM Helper/Recorder/TrueHUD; no speed or runtime proof.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"0.97.5 beta\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"release_date_precision\":\"page/Files display date or changelog only; actual UTC cutoff unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Unified Magelight interface replacement menu/HUD/book/map/console, separate toggles and startup compatibility checks.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.97.5 beta",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -744,6 +935,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206704:collection:6c1777d68db2e6702c4b",
+      "entity_id": "nexus:skyrimspecialedition:mod:206704",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206704",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Stability\",\"caveat\":\"Page original/updated Dec30 14:05 site time, current Files not independently available, 1.7.104 matching SKSE64 only; no Address Library author claim.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"2.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"page/Files display date or changelog only; actual UTC cutoff unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"Author describes malformed armor/clothing skin tint flag correction before material memory corruption. No ESP/script.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206708:collection:465072c80e59b739d5ce",
+      "entity_id": "nexus:skyrimspecialedition:mod:206708",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206708",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest & compatibility\",\"caveat\":\"Nexus page original Dec30 14:25 site time; direct Files challenge, current file ID/time unverified. Author tested AE1.7.104 only; resolve held quests before uninstall.\",\"completeness\":\"partial\",\"license\":null,\"mod_version\":\"1.4.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"page/Files display date or changelog only; actual UTC cutoff unverified\",\"review_count\":null,\"source_scope\":\"Reviewed public Skyrim SE/AE official source facts; exact release time or date-only/page-level evidence explicitly distinguished, no independent runtime or performance proof.\",\"summary\":\"SKSE64/Address Library intercepts premature mod/Creation Club quest-item pickup; named items across 50+ plugins. Author 60-item test 53 held/7 began.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.4.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

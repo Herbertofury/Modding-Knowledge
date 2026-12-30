@@ -232,7 +232,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "234c9103162f375f748bcea5bda1e76e44a4c5110381eab8c973e12cad345f16",
+      "sha256_lf": "1498d8255ac088502c33ca8be5295d0d6c81114d06e0ab96f670b2334571bfa8",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -260,7 +260,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "b79fd3795d1b0f4b63ef35093865ba427acf74a2d8966c1e18145ed3c8d05985",
+      "sha256_lf": "95d91303f56571583c1e76f81ec43114b59c3c6439ae762bbcb137903ad0b1da",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -272,6 +272,16 @@
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         },
+        "manual-facts-github-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "github.com"
+          ],
+          "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-modrinth-com": {
           "allow_publish": true,
           "allow_retain": true,
@@ -279,6 +289,16 @@
             "modrinth.com"
           ],
           "policy_url": "https://modrinth.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-curseforge-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.curseforge.com"
+          ],
+          "policy_url": "https://www.curseforge.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }
@@ -538,7 +558,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "1632bda1eb76bd4a79a46e5975745438f384722dd13c40a4ba0ead8ccc1e652e",
+      "sha256_lf": "0e44fd7ffa317e41176a69817878cc015dc36c3d9357448adf803ee8ddcf38a0",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

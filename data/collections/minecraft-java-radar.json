@@ -1,18 +1,40 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "scope": "Manually reviewed public daily Minecraft release observations, exact file or date-only explicitly distinguished; no independent runtime claim.",
   "games": {
     "minecraft-java": "Minecraft Java Edition"
   },
   "sources": {
     "manual-facts-api-modrinth-com": "https://api.modrinth.com/",
-    "manual-facts-modrinth-com": "https://modrinth.com/"
+    "manual-facts-modrinth-com": "https://modrinth.com/",
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-www-curseforge-com": "https://www.curseforge.com/"
   },
   "source_policy_revisions": {
     "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "curseforge:minecraft-java:project:1733952",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Starlit"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1838543",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Advanced Rocketry: Beyond"
+    },
+    {
+      "id": "github:repo:1417722360",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "ReTerraForged"
+    },
     {
       "id": "github:repo:682739783",
       "game_id": "minecraft-java",
@@ -38,10 +60,28 @@
       "name": "Optimized Block Entities [OBE]"
     },
     {
+      "id": "modrinth:project:D4OdHR65",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Remnantia: Lost Ruins"
+    },
+    {
+      "id": "modrinth:project:EF3qDSk4",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Animal Garden - Springhare"
+    },
+    {
       "id": "modrinth:project:G1hIVOrD",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Resourceful Lib"
+    },
+    {
+      "id": "modrinth:project:KDvYkUg3",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Refined Storage"
     },
     {
       "id": "modrinth:project:NQ7Q28qp",
@@ -56,16 +96,34 @@
       "name": "Resourcify"
     },
     {
+      "id": "modrinth:project:T21szC0a",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Valhelsia Structures"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Knot"
     },
     {
+      "id": "modrinth:project:ZlgcL9N0",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "EasyPlaceFix"
+    },
+    {
       "id": "modrinth:project:bnrJEOg5",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Antarchy"
+    },
+    {
+      "id": "modrinth:project:ceOkTRlU",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Ranged Pumps"
     },
     {
       "id": "modrinth:project:g96Z4WVZ",
@@ -98,6 +156,12 @@
       "name": "Afterburner"
     },
     {
+      "id": "modrinth:project:oLS8HdJ1",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Streams Reflowing"
+    },
+    {
       "id": "modrinth:project:oX6SohLj",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -110,6 +174,12 @@
       "name": "Landsýn"
     },
     {
+      "id": "modrinth:project:rvaW4C93",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Neo Vitae"
+    },
+    {
       "id": "modrinth:project:twkfQtEc",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -120,6 +190,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Pyrellium"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Sodium Config Presets"
     },
     {
       "id": "modrinth:project:vskzdsyT",
@@ -135,6 +211,110 @@
     }
   ],
   "observations": [
+    {
+      "id": "curseforge:minecraft-java:project:1733952:collection:2fffa6d7dfb48add1f53",
+      "entity_id": "curseforge:minecraft-java:project:1733952",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/starlit/files/10737001",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Rendering & shaders\",\"caveat\":\"Official page date Dec30 only, no UTC clock; author reports up to ~2× lower sky GPU time without hardware/workload, not total game FPS. Client-only.\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"10737001\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source. Date-only listing; exact 24-hour UTC cutoff not established.\",\"summary\":\"Sky visuals, star flicker and galaxy artifact corrections.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1733952:collection:5b434540298a3c81b683",
+      "entity_id": "curseforge:minecraft-java:project:1733952",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/starlit/files/10736996",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Rendering & shaders\",\"caveat\":\"Official page date Dec30 only, no UTC clock; author reports up to ~2× lower sky GPU time without hardware/workload, not total game FPS. Client-only.\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"10736996\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source. Date-only listing; exact 24-hour UTC cutoff not established.\",\"summary\":\"Sky visuals, star flicker and galaxy artifact corrections.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1838543:collection:6b6c4788ea9744824eef",
+      "entity_id": "curseforge:minecraft-java:project:1838543",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry-beyond/files/10729346",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Technology & space\",\"caveat\":\"Official file date Dec30 only, no UTC clock; new worlds only. No runtime proof or 26.4.1 claim.\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.4.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"10729346\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source. Date-only listing; exact 24-hour UTC cutoff not established.\",\"summary\":\"Helium-3 gas giant generation correction for new worlds.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1838543:collection:cb004f7ca6fc88dc7bdf",
+      "entity_id": "curseforge:minecraft-java:project:1838543",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry-beyond/files/10729354",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Technology & space\",\"caveat\":\"Official file date Dec30 only, no UTC clock; new worlds only. No runtime proof or 26.4.1 claim.\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.4.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"10729354\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source. Date-only listing; exact 24-hour UTC cutoff not established.\",\"summary\":\"Helium-3 gas giant generation correction for new worlds.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1838543:collection:f799f7c13ce6a2dabf87",
+      "entity_id": "curseforge:minecraft-java:project:1838543",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry-beyond/files/10729374",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Technology & space\",\"caveat\":\"Official file date Dec30 only, no UTC clock; new worlds only. No runtime proof or 26.4.1 claim.\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.4.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"10729374\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source. Date-only listing; exact 24-hour UTC cutoff not established.\",\"summary\":\"Helium-3 gas giant generation correction for new worlds.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1417722360:collection:27a2c168b027a154b84b",
+      "entity_id": "github:repo:1417722360",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Vladeezyy/reterraforged/releases/tag/v0.0.47-26.4.1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"World generation\",\"caveat\":\"For 26.4.1 author dedicated test 53/53 per loader; six volcanoes; existing 0.0.46 default chunks matched fingerprints. Preset 26.3 worlds incompatible with 26.4 removed density function; keep old branch/new test world. Known spawn-hang conflict BOP/Terralith and distant precision limits. No deletion or game install.\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"0.0.47-26.4.1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T19:31:16Z\",\"release_type\":\"release\",\"repository\":\"https://github.com/Vladeezyy/reterraforged\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Volcano crater and upper cone generation corrected for newly generated worlds; latest 26.4.1 release author tested both loaders, no user runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "0.0.47-26.4.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1417722360:collection:864e3c4319e404456a97",
+      "entity_id": "github:repo:1417722360",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Vladeezyy/reterraforged/releases/tag/v0.0.47-26.3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"World generation\",\"caveat\":\"For 26.4.1 author dedicated test 53/53 per loader; six volcanoes; existing 0.0.46 default chunks matched fingerprints. Preset 26.3 worlds incompatible with 26.4 removed density function; keep old branch/new test world. Known spawn-hang conflict BOP/Terralith and distant precision limits. No deletion or game install.\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"0.0.47-26.3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T19:30:59Z\",\"release_type\":\"release\",\"repository\":\"https://github.com/Vladeezyy/reterraforged\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Volcano crater and upper cone generation corrected for newly generated worlds; latest 26.4.1 release author tested both loaders, no user runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "0.0.47-26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "github:repo:1417722360:collection:dee52f8a4b59052d4d09",
+      "entity_id": "github:repo:1417722360",
+      "source_id": "manual-facts-github-com",
+      "source_url": "https://github.com/Vladeezyy/reterraforged/releases/tag/v0.0.47-26.2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"World generation\",\"caveat\":\"For 26.4.1 author dedicated test 53/53 per loader; six volcanoes; existing 0.0.46 default chunks matched fingerprints. Preset 26.3 worlds incompatible with 26.4 removed density function; keep old branch/new test world. Known spawn-hang conflict BOP/Terralith and distant precision limits. No deletion or game install.\",\"completeness\":\"partial\",\"game_versions\":[\"26.2\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"fabric\",\"neoforge\"],\"mod_version\":\"0.0.47-26.2\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29T19:30:39Z\",\"release_type\":\"release\",\"repository\":\"https://github.com/Vladeezyy/reterraforged\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Volcano crater and upper cone generation corrected for newly generated worlds; latest 26.4.1 release author tested both loaders, no user runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "0.0.47-26.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "github:repo:682739783:collection:02218aa4711a71b741ba",
       "entity_id": "github:repo:682739783",
@@ -370,6 +550,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:D4OdHR65:collection:ca6d2af2e0a81d69597d",
+      "entity_id": "modrinth:project:D4OdHR65",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LJ4wP248",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Exploration & structures\",\"caveat\":\"Forge1.20.1 only; no modern support or runtime proof. No source repo.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1334,\"followers\":13,\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.20.1-1.08\",\"modrinth_project_id\":\"D4OdHR65\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/remnantia/version/LJ4wP248\",\"release_date\":\"2026-12-30T10:20:27Z\",\"release_id\":\"LJ4wP248\",\"release_type\":\"release\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Exploration mod adds Valor Crypt structure.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.20.1-1.08",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:EF3qDSk4:collection:10b313fb2e41305854cf",
+      "entity_id": "modrinth:project:EF3qDSk4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/K3pl7FP1",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Mobs & wildlife\",\"caveat\":\"No detailed patch note from provider. No runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":54554,\"followers\":35,\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.1-neoforge-26.4.1.5\",\"modrinth_project_id\":\"EF3qDSk4\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/animal-garden-springhare/version/K3pl7FP1\",\"release_date\":\"2026-12-29T21:29:17.527801Z\",\"release_id\":\"K3pl7FP1\",\"release_type\":\"release\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Adds tameable springhares to savanna environments. Stable 1.0.1 variants now list 26.4 and 26.4.1 across Fabric, Forge and NeoForge.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "1.0.1-neoforge-26.4.1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:EF3qDSk4:collection:920b046ff7d938625ad8",
+      "entity_id": "modrinth:project:EF3qDSk4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fs7rYIA5",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Mobs & wildlife\",\"caveat\":\"No detailed patch note from provider. No runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":54554,\"followers\":35,\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.1-fabric-26.4.1-0.170.1\",\"modrinth_project_id\":\"EF3qDSk4\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/animal-garden-springhare/version/fs7rYIA5\",\"release_date\":\"2026-12-29T21:30:21.448443Z\",\"release_id\":\"fs7rYIA5\",\"release_type\":\"release\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Adds tameable springhares to savanna environments. Stable 1.0.1 variants now list 26.4 and 26.4.1 across Fabric, Forge and NeoForge.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "1.0.1-fabric-26.4.1-0.170.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:EF3qDSk4:collection:c6c84dbf313014942cde",
+      "entity_id": "modrinth:project:EF3qDSk4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/C6P1ymyn",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4\",\"category\":\"Mobs & wildlife\",\"caveat\":\"No detailed patch note from provider. No runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":54554,\"followers\":35,\"game_versions\":[\"26.4.1\",\"26.4\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.1-forge-26.4.1-68.0.1\",\"modrinth_project_id\":\"EF3qDSk4\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/animal-garden-springhare/version/C6P1ymyn\",\"release_date\":\"2026-12-29T21:29:50.141602Z\",\"release_id\":\"C6P1ymyn\",\"release_type\":\"release\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Adds tameable springhares to savanna environments. Stable 1.0.1 variants now list 26.4 and 26.4.1 across Fabric, Forge and NeoForge.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4",
+      "mod_version": "1.0.1-forge-26.4.1-68.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:G1hIVOrD:collection:7fea2d2fa8162bd3a965",
       "entity_id": "modrinth:project:G1hIVOrD",
       "source_id": "manual-facts-api-modrinth-com",
@@ -392,6 +624,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4.1",
       "mod_version": "7.1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:KDvYkUg3:collection:97945776dfadb28c176c",
+      "entity_id": "modrinth:project:KDvYkUg3",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/G3fDHnMK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Storage & automation\",\"caveat\":\"Exact Modrinth 26.1.2 Fabric/NeoForge, Java25/Fabric API; no 26.3/26.4 support claim.\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.6.2\",\"modrinth_project_id\":\"KDvYkUg3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/refined-storage/version/G3fDHnMK\",\"references\":[\"https://github.com/refinedmods/refinedstorage2/releases/tag/v3.6.2\"],\"release_date\":\"2026-12-30T13:51:20.676634Z\",\"release_id\":\"G3fDHnMK\",\"release_type\":\"release\",\"repository\":\"https://github.com/refinedmods/refinedstorage2\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Reduces redundant Grid autocrafting subscription logging; no measured TPS gain.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.6.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:KDvYkUg3:collection:c12b6e19518a8aeb1d2b",
+      "entity_id": "modrinth:project:KDvYkUg3",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/FF6kYA3b",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Storage & automation\",\"caveat\":\"Exact Modrinth 26.1.2 Fabric/NeoForge, Java25/Fabric API; no 26.3/26.4 support claim.\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.6.2\",\"modrinth_project_id\":\"KDvYkUg3\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/refined-storage/version/FF6kYA3b\",\"references\":[\"https://github.com/refinedmods/refinedstorage2/releases/tag/v3.6.2\"],\"release_date\":\"2026-12-30T13:51:12.243600Z\",\"release_id\":\"FF6kYA3b\",\"release_type\":\"release\",\"repository\":\"https://github.com/refinedmods/refinedstorage2\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Reduces redundant Grid autocrafting subscription logging; no measured TPS gain.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.6.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1046,6 +1304,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:T21szC0a:collection:1d5f2bbc9a0f0edce8a8",
+      "entity_id": "modrinth:project:T21szC0a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ecOvQEoK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World generation & structures\",\"caveat\":\"No detailed patch note on official version metadata. Exact 26.4.1 Fabric and NeoForge only; no runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":983540,\"followers\":244,\"game_versions\":[\"26.4.1\"],\"license\":\"LicenseRef-Valhelsia-Structures-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"26.4.1-1.1.0\",\"modrinth_project_id\":\"T21szC0a\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/valhelsia-structures/version/ecOvQEoK\",\"release_date\":\"2026-12-29T17:16:49.885088Z\",\"release_id\":\"ecOvQEoK\",\"release_type\":\"release\",\"repository\":\"https://github.com/ValhelsiaTeam/Valhelsia-Structures\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Exploration and world-generation mod adding structures and dungeons. New stable 1.1.0 variants target 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4.1-1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:T21szC0a:collection:c785a206d765105de078",
+      "entity_id": "modrinth:project:T21szC0a",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/v4GYtNJy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World generation & structures\",\"caveat\":\"No detailed patch note on official version metadata. Exact 26.4.1 Fabric and NeoForge only; no runtime verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":983540,\"followers\":244,\"game_versions\":[\"26.4.1\"],\"license\":\"LicenseRef-Valhelsia-Structures-License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"26.4.1-1.1.0\",\"modrinth_project_id\":\"T21szC0a\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/valhelsia-structures/version/v4GYtNJy\",\"release_date\":\"2026-12-29T17:16:51.804317Z\",\"release_id\":\"v4GYtNJy\",\"release_type\":\"release\",\"repository\":\"https://github.com/ValhelsiaTeam/Valhelsia-Structures\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Exploration and world-generation mod adding structures and dungeons. New stable 1.1.0 variants target 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "26.4.1-1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:06e5fde4cb53bfd30dd7",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1163,6 +1447,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:ZlgcL9N0:collection:27ec181b1b73834e6bfe",
+      "entity_id": "modrinth:project:ZlgcL9N0",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gfhFB2JT",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Building & Litematica\",\"caveat\":\"Requires Fabric Loader 0.20.1, Litematica 0.30.3 and MaLiLib 0.31.2 or compatible later versions. Publisher reports 22 regression tests, not actual pack/runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":86942,\"followers\":55,\"game_versions\":[\"26.4.1\"],\"license\":\"Apache-2.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.6.10\",\"modrinth_project_id\":\"ZlgcL9N0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/easyplacefix-fork/version/gfhFB2JT\",\"release_date\":\"2026-12-30T13:08:29.512647Z\",\"release_id\":\"gfhFB2JT\",\"release_type\":\"release\",\"repository\":\"https://github.com/ServChan/EasyPlaceFix/tree/main\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Litematica client add-on correcting block orientations for Easy Place on multiplayer servers. 0.6.10 adds 26.4.1 compatibility, improved placement-mode settings persistence and recovery, and unique material-export filenames with failed temporary-file cleanup.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "0.6.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:bnrJEOg5:collection:463c41ec121fc4778104",
       "entity_id": "modrinth:project:bnrJEOg5",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1263,6 +1560,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.3",
       "mod_version": "2.6.4+26.3-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ceOkTRlU:collection:59e2c2c85b7042cec506",
+      "entity_id": "modrinth:project:ceOkTRlU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/EiGOltnO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Automation & fluids\",\"caveat\":\"Exact Modrinth listed 26.1.2 Fabric and NeoForge, no newer MC claim; Java25, Fabric API per tagged manifest.\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0\",\"modrinth_project_id\":\"ceOkTRlU\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/ranged-pumps/version/EiGOltnO\",\"references\":[\"https://github.com/refinedmods/rangedpumps/releases/tag/v3.0.0\"],\"release_date\":\"2026-12-30T15:31:40.767610Z\",\"release_id\":\"EiGOltnO\",\"release_type\":\"release\",\"repository\":\"https://github.com/refinedmods/rangedpumps\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Fluid pump automation now adds Fabric to NeoForge.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ceOkTRlU:collection:c5e0ec4cae6dede82262",
+      "entity_id": "modrinth:project:ceOkTRlU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eQ8Zxgy3",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Automation & fluids\",\"caveat\":\"Exact Modrinth listed 26.1.2 Fabric and NeoForge, no newer MC claim; Java25, Fabric API per tagged manifest.\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0\",\"modrinth_project_id\":\"ceOkTRlU\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/ranged-pumps/version/eQ8Zxgy3\",\"references\":[\"https://github.com/refinedmods/rangedpumps/releases/tag/v3.0.0\"],\"release_date\":\"2026-12-30T15:31:40.611421Z\",\"release_id\":\"eQ8Zxgy3\",\"release_type\":\"release\",\"repository\":\"https://github.com/refinedmods/rangedpumps\",\"review_count\":null,\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Fluid pump automation now adds Fabric to NeoForge.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.0.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1423,6 +1746,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:lVdUPPLr:collection:15d699c3f83eff049516",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/T6ZmOHxp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Equipment & crafting\",\"caveat\":\"NeoForge stable and Fabric beta differ in integration coverage; no runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":3202,\"followers\":16,\"game_versions\":[\"26.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"mc26.2-v1.3.4\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/T6ZmOHxp\",\"release_date\":\"2026-12-29T23:33:10.100568Z\",\"release_id\":\"T6ZmOHxp\",\"release_type\":\"release\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Modular equipment/crafting update, previously unrecorded 26.2 variants.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "mc26.2-v1.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:lVdUPPLr:collection:17f7c04b9745f759180e",
       "entity_id": "modrinth:project:lVdUPPLr",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1488,6 +1824,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:lVdUPPLr:collection:a92eafb4dac5473a0ed7",
+      "entity_id": "modrinth:project:lVdUPPLr",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/OF57mWqc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Equipment & crafting\",\"caveat\":\"NeoForge stable and Fabric beta differ in integration coverage; no runtime test.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":3202,\"followers\":16,\"game_versions\":[\"26.2\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"mc26.2-fabric-v1.3.4-beta.1\",\"modrinth_project_id\":\"lVdUPPLr\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/forgeweave/version/OF57mWqc\",\"release_date\":\"2026-12-30T02:48:33.570220Z\",\"release_id\":\"OF57mWqc\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Modular equipment/crafting update, previously unrecorded 26.2 variants.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "mc26.2-fabric-v1.3.4-beta.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:lVdUPPLr:collection:c17ac35ff323e89438c4",
       "entity_id": "modrinth:project:lVdUPPLr",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1549,6 +1898,162 @@
       "observed_unix": 1798502400,
       "applicable_build": "26.1.2, 26.2, 26.3, 26.4",
       "mod_version": "0.5.7+26.1-26.4-universal",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:0d95a8b3b96596f826b9",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6ysCeabQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/6ysCeabQ\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:17.829553Z\",\"release_id\":\"6ysCeabQ\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:18453a17600ab689f4d1",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/BoWXAwfd",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/BoWXAwfd\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:26.693516Z\",\"release_id\":\"BoWXAwfd\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:1f9b498fe1f2a5dc2167",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/4ClOBs1I",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/4ClOBs1I\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:15.051987Z\",\"release_id\":\"4ClOBs1I\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:2f02435baa44e09248bb",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/VNheCG8x",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/VNheCG8x\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:25.794624Z\",\"release_id\":\"VNheCG8x\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:39bbc325a63f9d19b62c",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/cSY3isbf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.21.11\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/cSY3isbf\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:24.793465Z\",\"release_id\":\"cSY3isbf\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:53d1eb5546edd2e24433",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qu0eVXIV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/qu0eVXIV\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:29.464115Z\",\"release_id\":\"qu0eVXIV\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:5884de2744cb8b191912",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/e4ASAJQx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/e4ASAJQx\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:17.258602Z\",\"release_id\":\"e4ASAJQx\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:9c44a5d9fa47f28b1353",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xQEX7SQ2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/xQEX7SQ2\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:14.316746Z\",\"release_id\":\"xQEX7SQ2\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:9eb44a01cdf97e054af9",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/iqMkJePR",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/iqMkJePR\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:29.073296Z\",\"release_id\":\"iqMkJePR\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:a896d13476932f788731",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/KXFQrNke",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.21.11\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/KXFQrNke\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:16.072491Z\",\"release_id\":\"KXFQrNke\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:dbe50834d694048928f2",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rkG6tElI",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/rkG6tElI\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:27.494823Z\",\"release_id\":\"rkG6tElI\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "3.0.0-pre380",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:oLS8HdJ1:collection:e74141da358e01cdc26f",
+      "entity_id": "modrinth:project:oLS8HdJ1",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/eBfUWuwL",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World generation\",\"caveat\":\"Beta; most shaping changes affect new worlds only, no verified benchmark. 26.4/.1 absent in release set.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1089796,\"followers\":1332,\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"3.0.0-pre380\",\"modrinth_project_id\":\"oLS8HdJ1\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/streams-reflowing/version/eBfUWuwL\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/streams-reflowing/files/10733605\"],\"release_date\":\"2026-12-30T09:26:16.962032Z\",\"release_id\":\"eBfUWuwL\",\"release_type\":\"beta\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Terrain-generation expansion shaping flowing waterways. Pre380 corrects FreeTerraForged stream and river heights with C2ME, improves chunk-order determinism, smooths banks and lake shores, reduces terrain artifacts, and author reports faster generation.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "3.0.0-pre380",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1683,6 +2188,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:rvaW4C93:collection:0e884880559912a8b4f5",
+      "entity_id": "modrinth:project:rvaW4C93",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/XzBWK4kw",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Magic & progression\",\"caveat\":\"Exact NeoForge 26.3,26.1.2 and 1.21.1; no 26.4.1 or runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.62\",\"modrinth_project_id\":\"rvaW4C93\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/neovitae/version/XzBWK4kw\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/neovitae/files/10730864\"],\"release_date\":\"2026-12-30T06:47:15.786242Z\",\"release_id\":\"XzBWK4kw\",\"release_type\":\"release\",\"repository\":\"https://github.com/breakinblocks/NeoVitae\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Blood magic update: sigil storage access, short Lex Vitae form preservation, ritual deposit targets and beam/cooldown fixes.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.1.62",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:rvaW4C93:collection:b5597d4872b277771370",
+      "entity_id": "modrinth:project:rvaW4C93",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qysKXLbU",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Magic & progression\",\"caveat\":\"Exact NeoForge 26.3,26.1.2 and 1.21.1; no 26.4.1 or runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.62\",\"modrinth_project_id\":\"rvaW4C93\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/neovitae/version/qysKXLbU\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/neovitae/files/10730864\"],\"release_date\":\"2026-12-30T06:46:49.915717Z\",\"release_id\":\"qysKXLbU\",\"release_type\":\"release\",\"repository\":\"https://github.com/breakinblocks/NeoVitae\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Blood magic update: sigil storage access, short Lex Vitae form preservation, ritual deposit targets and beam/cooldown fixes.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.1.62",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:rvaW4C93:collection:c9351e7d983a5e79108d",
+      "entity_id": "modrinth:project:rvaW4C93",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kTLE1sTQ",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Magic & progression\",\"caveat\":\"Exact NeoForge 26.3,26.1.2 and 1.21.1; no 26.4.1 or runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.1.62\",\"modrinth_project_id\":\"rvaW4C93\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/neovitae/version/kTLE1sTQ\",\"references\":[\"https://www.curseforge.com/minecraft/mc-mods/neovitae/files/10730864\"],\"release_date\":\"2026-12-30T06:45:41.765940Z\",\"release_id\":\"kTLE1sTQ\",\"release_type\":\"release\",\"repository\":\"https://github.com/breakinblocks/NeoVitae\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Blood magic update: sigil storage access, short Lex Vitae form preservation, ritual deposit targets and beam/cooldown fixes.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.1.62",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:twkfQtEc:collection:0ad5256e751262238d26",
       "entity_id": "modrinth:project:twkfQtEc",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1718,6 +2262,136 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "0.5.2-1.21.1-neo",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:293a410083de7a0e9068",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/v9Z9Nngj",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.1+26.2-fabric\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/v9Z9Nngj\",\"release_date\":\"2026-12-30T00:05:59.137089Z\",\"release_id\":\"v9Z9Nngj\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "1.0.1+26.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:36b7797798a2891d228d",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/mCU9uBhr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16.5\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.16.5\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.0+1.16.5-forge\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/mCU9uBhr\",\"release_date\":\"2026-12-30T00:07:48.979376Z\",\"release_id\":\"mCU9uBhr\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.16.5",
+      "mod_version": "1.0.0+1.16.5-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:4a16a9d58373e0a2ee7d",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/6AGZAHtV",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.18.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0+1.18.2-fabric\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/6AGZAHtV\",\"release_date\":\"2026-12-30T00:07:49.483817Z\",\"release_id\":\"6AGZAHtV\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.18.2",
+      "mod_version": "1.0.0+1.18.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:4a33febff4c932a1001a",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/R92Msd3m",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.1+26.3-fabric\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/R92Msd3m\",\"release_date\":\"2026-12-30T00:06:00.158660Z\",\"release_id\":\"R92Msd3m\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.0.1+26.3-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:63d4896510fb97659f96",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ienDNiqf",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.19.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0+1.19.2-fabric\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/ienDNiqf\",\"release_date\":\"2026-12-30T00:07:49.827613Z\",\"release_id\":\"ienDNiqf\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.0.0+1.19.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:806943305c0f6cdb6513",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/yTG69mlH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"26.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.1+26.2-neoforge\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/yTG69mlH\",\"release_date\":\"2026-12-30T00:05:59.876013Z\",\"release_id\":\"yTG69mlH\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.2",
+      "mod_version": "1.0.1+26.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:858a24409c0ba305c07a",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/TB1qszz6",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.16.5\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.16.5\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0+1.16.5-fabric\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/TB1qszz6\",\"release_date\":\"2026-12-30T00:07:48.864546Z\",\"release_id\":\"TB1qszz6\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.16.5",
+      "mod_version": "1.0.0+1.16.5-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:8e91f01ec16bb7f77dc1",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/xAgCFCBi",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.19.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.0+1.19.2-forge\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/xAgCFCBi\",\"release_date\":\"2026-12-30T00:07:50.114188Z\",\"release_id\":\"xAgCFCBi\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.19.2",
+      "mod_version": "1.0.0+1.19.2-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:c2f8fd0cc34285920185",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/zz16J82b",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.2\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"1.18.2\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.0+1.18.2-forge\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/zz16J82b\",\"release_date\":\"2026-12-30T00:07:49.597002Z\",\"release_id\":\"zz16J82b\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.18.2",
+      "mod_version": "1.0.0+1.18.2-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vDRQ9P4P:collection:e2a6f25ddad8dc0e9ec4",
+      "entity_id": "modrinth:project:vDRQ9P4P",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/aXLm2mA8",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Graphics settings\",\"caveat\":\"Utility, not frame-rate improvement; no 26.4.1 release delta verified.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4096,\"followers\":1,\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-ol1v3s-MMC-License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.1+26.3-neoforge\",\"modrinth_project_id\":\"vDRQ9P4P\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/sodium-config-presets/version/aXLm2mA8\",\"release_date\":\"2026-12-30T00:06:00.676917Z\",\"release_id\":\"aXLm2mA8\",\"release_type\":\"release\",\"repository\":\"https://github.com/txnimc/SodiumConfigPresets\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public release and file metadata. No installation, runtime performance or compatibility claim beyond the original source.\",\"summary\":\"Stores and switches video and shader settings; new 26.2/26.3 builds and legacy exact ports.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "1.0.1+26.3-neoforge",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
