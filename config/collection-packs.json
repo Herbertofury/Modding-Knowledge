@@ -1,5 +1,23 @@
 {
   "packs": {
+    "cyberpunk2077-radar.json": {
+      "games": [
+        "cyberpunk2077"
+      ],
+      "sha256_lf": "0f1d4c56b143de9d526c1d83447c024db5aea37eefc0f878c6cbd18aad8fef90",
+      "sources": {
+        "manual-facts-www-nexusmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.nexusmods.com"
+          ],
+          "policy_url": "https://www.nexusmods.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "cyberpunk2077-reviewed.json": {
       "games": [
         "cyberpunk2077"
@@ -32,7 +50,7 @@
       "games": [
         "fallout4"
       ],
-      "sha256_lf": "eea12d1608f9366ccca5e73488c87b01ea501375db2c02d6b79572010eda4242",
+      "sha256_lf": "a2a9974f65ae1c177bca47fab82e5a83e42f8e2e889530728d7aea32810e5c79",
       "sources": {
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
@@ -242,7 +260,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "0a06336c3fb75319f8c98ff785c7de2282c214f22a468cf730f0229eb3c64fcc",
+      "sha256_lf": "a1aff7b89163690894fbefe666096156a0ccfa57fd1ec2d719f1a361278511fd",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -251,6 +269,16 @@
             "api.modrinth.com"
           ],
           "policy_url": "https://api.modrinth.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-modrinth-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "modrinth.com"
+          ],
+          "policy_url": "https://modrinth.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }
@@ -480,7 +508,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "158aee07d2adbe835cafa1cec2c46c5899a3f3f01e619ae0dcc108c43bceb9ac",
+      "sha256_lf": "72845f726e88ae0a39c0986b6d7982b54183ec6a9c95fb3fce6e6840b1b4d05d",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,

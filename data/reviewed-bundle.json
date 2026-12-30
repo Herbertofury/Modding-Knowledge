@@ -33,9 +33,9 @@
     "nasuno04-public-video-channel": "https://www.youtube.com/channel/UCkOZ0Z6uqayo-2hN8dDiY1w",
     "nexus-skyrimse-mages-daily-outfit-credit": "https://www.nexusmods.com/skyrimspecialedition/mods/155656",
     "github-reviewed-public-facts": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
     "cyberpunk2077-github-reviewed": "https://github.com/",
     "cyberpunk2077-nexus-reviewed": "https://www.nexusmods.com/cyberpunk2077/",
-    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
     "manual-facts-f4se-silverlock-org": "https://f4se.silverlock.org/",
     "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
     "manual-facts-loot-readthedocs-io": "https://loot.readthedocs.io/",
@@ -38866,6 +38866,12 @@
       "name": "Mouse Tweaks"
     },
     {
+      "id": "modrinth:project:bnrJEOg5",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Antarchy"
+    },
+    {
       "id": "modrinth:project:cO40ZIg3",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -39016,6 +39022,12 @@
       "name": "Edgerunner Expanded"
     },
     {
+      "id": "nexus:cyberpunk2077:mod:40227",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Immersive Phone (GTA VI Like Smartphone)"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:41840",
       "game_id": "cyberpunk2077",
       "kind": "mod",
@@ -39128,6 +39140,30 @@
       "game_id": "fallout4",
       "kind": "mod",
       "name": "Tacticool - Procedural Weapon Handling"
+    },
+    {
+      "id": "nexus:fallout4:mod:111985",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Fallout 4 Load Monitor"
+    },
+    {
+      "id": "nexus:fallout4:mod:112128",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Tales From Appalachia"
+    },
+    {
+      "id": "nexus:fallout4:mod:112130",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Fusion Vehicles - Native Havok Cars Planes Boats and Tanks"
+    },
+    {
+      "id": "nexus:fallout4:mod:112519",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Destructible World - Beta"
     },
     {
       "id": "nexus:fallout4:mod:113030",
@@ -39485,6 +39521,12 @@
       "name": "Animation Injector"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:198373",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Khajiit Ears HDT SMP"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1988",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -39513,6 +39555,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "MO2 Conflict Resolution - Mutagen Conflict Check"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204689",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Nature Calls - Dynamic Animal Droppings"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204915",
@@ -39569,6 +39617,12 @@
       "name": "Court of Whispers"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206180",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Fus Ro Swap - GTA like character swap"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206182",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -39597,6 +39651,12 @@
       "game_id": "skyrim-se",
       "kind": "tool",
       "name": "Dynamic Animation Replacer (DAR)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:42161",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "NGIO - No Grass In Objects"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:50258",
@@ -128800,6 +128860,110 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:bnrJEOg5:collection:463c41ec121fc4778104",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/QWwrSjK0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+26.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/QWwrSjK0\",\"release_date\":\"2026-12-29T23:32:51.911445Z\",\"release_id\":\"QWwrSjK0\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "2.6.4+26.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:49582b0d62105be06277",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2QoMXpdK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+26.3-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/2QoMXpdK\",\"release_date\":\"2026-12-29T23:33:43.275995Z\",\"release_id\":\"2QoMXpdK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.6.4+26.3-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:573c80ade532f14eb09f",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/E2eoi4qG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+26.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/E2eoi4qG\",\"release_date\":\"2026-12-29T23:32:31.479260Z\",\"release_id\":\"E2eoi4qG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "2.6.4+26.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:7cb677e5dee55f57efe6",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1kJ7l0E2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/1kJ7l0E2\",\"release_date\":\"2026-12-29T23:31:59.972091Z\",\"release_id\":\"1kJ7l0E2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.6.4+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:91fe14a0ab05ab1c25f8",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LFYZsHXH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"2.6.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/LFYZsHXH\",\"release_date\":\"2026-12-29T23:31:42.717144Z\",\"release_id\":\"LFYZsHXH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.6.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:e73f1413713f0442ed89",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/hQGxbC8t",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/hQGxbC8t\",\"release_date\":\"2026-12-29T23:32:18.761395Z\",\"release_id\":\"hQGxbC8t\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.6.4+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:ee266125d55a2d645809",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/antarchy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"downloads\":74911,\"followers\":435,\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:f81916cf53e5677c8c77",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fwvULNNy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+26.3-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/fwvULNNy\",\"release_date\":\"2026-12-29T23:34:08.525881Z\",\"release_id\":\"fwvULNNy\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.6.4+26.3-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:cO40ZIg3:collection:252f56a10d5e314e38e6",
       "entity_id": "modrinth:project:cO40ZIg3",
       "source_id": "manual-facts-api-modrinth-com",
@@ -129866,6 +130030,19 @@
       "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:cyberpunk2077:mod:40227:collection:1c7ab81d282fc82c224d",
+      "entity_id": "nexus:cyberpunk2077:mod:40227",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/40227",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Immersion & UI\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus public header Dec29 3:53PM (display timezone unspecified)\",\"mod_version\":\"1.7.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Public author notes for 1.7.0: live Holocall video on 3D phone across five themes with vanilla HUD fallback; two-way Mod Settings/CET/phone customization, optional SpiderRedeye patch and Eviction Notice SMS support, motion/hand stabilization and controller dialogue skip fixes. Requires RED4ext, REDGraph0.7.4+, redscript, ArchiveXL, Codeware, CET and VC++ x64; Mod Settings optional. Missing/outdated REDGraph can black-screen phone. FOMOD choose existing compatible patches; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "1.7.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:cyberpunk2077:mod:41840:20261229:collection_summary",
       "entity_id": "nexus:cyberpunk2077:mod:41840",
       "source_id": "cyberpunk2077-nexus-reviewed",
@@ -130109,6 +130286,58 @@
       "observed_unix": 1798416000,
       "applicable_build": "unverified",
       "mod_version": "0.25.61",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:111985:collection:c80ef07454ca56cb294d",
+      "entity_id": "nexus:fallout4:mod:111985",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/111985",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10.163\",\"category\":\"Utilities & diagnostics\",\"compatibility\":\"Requires F4SE. Author tested Old Gen 1.10.163; description lists Next Gen, requirements note users confirmed AE. Exact NG and AE build numbers not supplied. Overlay only windowed/borderless; exclusive fullscreen still logs.\",\"completeness\":\"partial\",\"date_source_note\":\"2026-12-29 23:46 (Nexus displayed time; explicit timezone not supplied)\",\"mod_version\":\"v6.1\",\"observed_at\":\"2026-12-30\",\"public_files_url\":\"https://www.nexusmods.com/fallout4/mods/111985?tab=files\",\"release_date\":\"2026-12-29\",\"runtime_evidence\":\"Author reports; not independently game-tested\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Read-only diagnostics for actual load stages, archive/plugin access, slow or stalled loading, memory and F4SE mods. v6.1 adds default compact log approximately one tenth the previous size per author, with full mode via Compact=0. Internal log identifies version 0.10.0. Diagnostic tool, not load speed acceleration; last observed file does not establish cause. Compact default retains last 20 opened files, set full logging for complete diagnostics. Nexus displayed safe scan; no independent runtime test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.10.163",
+      "mod_version": "v6.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:112128:collection:d7f6d06bf1b3b2559198",
+      "entity_id": "nexus:fallout4:mod:112128",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/112128",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quests & new lands\",\"compatibility\":\"Author explicitly states only OG and AE; NG not supported. Requires F4SE, Address Library, B.A.C.U.P., Extended Dialogue Interface, Fusion Framework, Fusion Papyrus, Multi Star Legendary Enemies and Weapons; author says Fusion HUD needed for complete functionality.\",\"completeness\":\"partial\",\"date_source_note\":\"2026-12-30 01:12 (Nexus displayed time; explicit timezone not supplied)\",\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_files_url\":\"https://www.nexusmods.com/fallout4/mods/112128?tab=files\",\"release_date\":\"2026-12-30\",\"runtime_evidence\":\"Author reports; not independently game-tested\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Fallout 76-inspired converted world and gameplay systems in Fallout 4 using the original game assets converted separately through B.A.C.U.P. 4.1.0 claims quest/event completion fixes, working casino games, more roaming encounters, expeditions, seasonal events and raid rewards. Does nothing alone; B.A.C.U.P. first on legitimate original assets. Large and complex, creator expects issues; optional C.A.M.P. attacks off by default. Main file 5.7 MB, Files tab explicitly says virus scanning in progress, not yet downloadable at check time. No runtime verification or assets accessed.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:112130:collection:e9835c5893d355a81886",
+      "entity_id": "nexus:fallout4:mod:112130",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/112130",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Vehicles\",\"compatibility\":\"Author states OG, AE and NG; exact executable build numbers not listed. Requires matching F4SE, Address Library and Fusion Framework; Fusion HUD and Fusion Map optional.\",\"completeness\":\"partial\",\"date_source_note\":\"2026-12-30 01:14 (Nexus displayed time; explicit timezone not supplied)\",\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_files_url\":\"https://www.nexusmods.com/fallout4/mods/112130?tab=files\",\"release_date\":\"2026-12-30\",\"runtime_evidence\":\"Author reports; not independently game-tested\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Native Havok vehicle simulation with drivable and flyable vehicles, fuel, storage and passengers. 4.1.0 adds tow truck, cement mixer, off-road vehicle, restores several other vehicles, improves passenger handling, retains settings on update and fixes vehicle position issues on exit. Cannot be used with Driveables of the Commonwealth; optional mobile airship home may break some things. Main file 741.1 MB and Nexus scan displayed safe, no independent installation or compatibility tests. Experimental save/profile first.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:fallout4:mod:112519:collection:e6f0c34bee314ef10fc5",
+      "entity_id": "nexus:fallout4:mod:112519",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/112519",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & world\",\"compatibility\":\"Author lists OG, AE and NG; exact executable builds not listed. F4SE, Address Library and Fusion Framework required.\",\"completeness\":\"partial\",\"date_source_note\":\"2026-12-30 01:13 (Nexus displayed time; explicit timezone not supplied)\",\"mod_version\":\"4.1.0\",\"observed_at\":\"2026-12-30\",\"public_files_url\":\"https://www.nexusmods.com/fallout4/mods/112519?tab=files\",\"release_date\":\"2026-12-30\",\"runtime_evidence\":\"Author reports; not independently game-tested\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Author says selective hiding of static objects in precombined meshes and replacement with physics pieces permits destruction of over 900 objects while preserving the rest of each precombined mesh. Beta, author explicitly expects compatibility bugs. Public header lists 4.1.0 but visible changelog ends at 3.0.0; earlier version spreads large group breaks to reduce stutters and vehicle wall destruction is WIP/off by default. Do not attribute those changes to 4.1.0. Main file 22.9 MB, Files tab explicitly says not yet available while virus scanning in progress. No download, runtime, or performance proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.1.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -130880,6 +131109,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:198373:collection:929e5b2b71f397a04f15",
+      "entity_id": "nexus:skyrimspecialedition:mod:198373",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/198373",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Body & animation\",\"completeness\":\"partial\",\"mod_version\":\"1.5\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 4:46PM (display timezone unspecified). Physical ear motion, supported vanilla/High Poly Head and multiple Khajiit race and NPC overhauls including Inigo; needs Faster HDT-SMP, load after supported mods. Individual 1.5 changelog not isolated; no performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:1988:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:1988",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -130941,6 +131183,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204689:collection:5880ac910f6762c29fe9",
+      "entity_id": "nexus:skyrimspecialedition:mod:204689",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204689",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"mod_version\":\"1.10.6\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 4:06PM (display timezone unspecified). Animal-specific droppings, weather/decay/interaction effects, no Papyrus per author; distance simplification and limited counts. Prior plugin name change means old items/piles do not carry over; follow author migration/removal instructions and keep save backup. Exact 1.10.6 changes not isolated; no runtime performance proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.10.6",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -131088,6 +131343,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:206180:collection:6cba6d582b9cc1059688",
+      "entity_id": "nexus:skyrimspecialedition:mod:206180",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206180",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & roleplaying\",\"completeness\":\"partial\",\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 3:48PM (display timezone unspecified). Work in progress: switch between followers or up to 10 custom characters, preserving individual gear, skills, perks, voice and bounties; quests stay with original player, optional permanent death off by default. Author asks backup save before first switch and switch back before uninstall. Exact 1.1.0 changelog not isolated; no independent save-safety proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:206182:20261229:skyrim-radar-reviewed-2026-12",
       "entity_id": "nexus:skyrimspecialedition:mod:206182",
       "source_id": "skyrim-radar-reviewed-2026-12",
@@ -131151,6 +131419,19 @@
       "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:42161:collection:a9d4956041d3da36baae",
+      "entity_id": "nexus:skyrimspecialedition:mod:42161",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/42161",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"mod_version\":\"2.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 7:04PM (display timezone unspecified); official indexed changelog mentions potential missing-terrain regression fix. Grass caching avoids repeated generation, cache must be rebuilt after relevant mod or terrain changes; author recommends Community Shaders Grass Optimization and correct seasonal cache helper where applicable. Exact runtime and FPS not measured.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.3.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:50258:20260820:skyrim-animation-tools-reviewed-2026-08",
@@ -132606,9 +132887,9 @@
     "nasuno04-public-video-channel": "nasuno04-reviewed-factual-links-2026-11-29",
     "nexus-skyrimse-mages-daily-outfit-credit": "nasuno04-reviewed-factual-links-2026-11-29",
     "github-reviewed-public-facts": "reviewed-github-public-facts-2026-11-15",
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
     "cyberpunk2077-github-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29",
     "cyberpunk2077-nexus-reviewed": "cyberpunk2077-reviewed-public-facts-2026-12-29",
-    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-f4se-silverlock-org": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-loot-readthedocs-io": "manual-reviewed-public-facts-2026-12-29",

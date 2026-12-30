@@ -38,6 +38,12 @@
       "name": "Animation Injector"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:198373",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Khajiit Ears HDT SMP"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -50,6 +56,12 @@
       "name": "MO2 Conflict Resolution - Mutagen Conflict Check"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:204689",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Nature Calls - Dynamic Animal Droppings"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:204991",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -60,6 +72,18 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Skyrim Nanite - Mesh Rendering and LODs"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206180",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Fus Ro Swap - GTA like character swap"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:42161",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "NGIO - No Grass In Objects"
     }
   ],
   "observations": [
@@ -129,6 +153,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:198373:collection:929e5b2b71f397a04f15",
+      "entity_id": "nexus:skyrimspecialedition:mod:198373",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/198373",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Body & animation\",\"completeness\":\"partial\",\"mod_version\":\"1.5\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 4:46PM (display timezone unspecified). Physical ear motion, supported vanilla/High Poly Head and multiple Khajiit race and NPC overhauls including Inigo; needs Faster HDT-SMP, load after supported mods. Individual 1.5 changelog not isolated; no performance claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921:collection:a4561f0ecad01d73a0b1",
       "entity_id": "nexus:skyrimspecialedition:mod:200921",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -151,6 +188,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204689:collection:5880ac910f6762c29fe9",
+      "entity_id": "nexus:skyrimspecialedition:mod:204689",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204689",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Immersion\",\"completeness\":\"partial\",\"mod_version\":\"1.10.6\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 4:06PM (display timezone unspecified). Animal-specific droppings, weather/decay/interaction effects, no Papyrus per author; distance simplification and limited counts. Prior plugin name change means old items/piles do not carry over; follow author migration/removal instructions and keep save backup. Exact 1.10.6 changes not isolated; no runtime performance proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.10.6",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -203,6 +253,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:206180:collection:6cba6d582b9cc1059688",
+      "entity_id": "nexus:skyrimspecialedition:mod:206180",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/206180",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Gameplay & roleplaying\",\"completeness\":\"partial\",\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 3:48PM (display timezone unspecified). Work in progress: switch between followers or up to 10 custom characters, preserving individual gear, skills, perks, voice and bounties; quests stay with original player, optional permanent death off by default. Author asks backup save before first switch and switch back before uninstall. Exact 1.1.0 changelog not isolated; no independent save-safety proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:42161:collection:a9d4956041d3da36baae",
+      "entity_id": "nexus:skyrimspecialedition:mod:42161",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/42161",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"completeness\":\"partial\",\"mod_version\":\"2.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Latest public header Dec29 7:04PM (display timezone unspecified); official indexed changelog mentions potential missing-terrain regression fix. Grass caching avoids repeated generation, cache must be rebuilt after relevant mod or terrain changes; author recommends Community Shaders Grass Optimization and correct seasonal cache helper where applicable. Exact runtime and FPS not measured.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "2.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }

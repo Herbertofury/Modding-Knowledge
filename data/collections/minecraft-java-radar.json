@@ -5,10 +5,12 @@
     "minecraft-java": "Minecraft Java Edition"
   },
   "sources": {
-    "manual-facts-api-modrinth-com": "https://api.modrinth.com/"
+    "manual-facts-api-modrinth-com": "https://api.modrinth.com/",
+    "manual-facts-modrinth-com": "https://modrinth.com/"
   },
   "source_policy_revisions": {
-    "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-api-modrinth-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-modrinth-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
     {
@@ -46,6 +48,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Knot"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Antarchy"
     },
     {
       "id": "modrinth:project:g96Z4WVZ",
@@ -939,6 +947,110 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4",
       "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:463c41ec121fc4778104",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/QWwrSjK0",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+26.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/QWwrSjK0\",\"release_date\":\"2026-12-29T23:32:51.911445Z\",\"release_id\":\"QWwrSjK0\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "2.6.4+26.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:49582b0d62105be06277",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2QoMXpdK",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+26.3-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/2QoMXpdK\",\"release_date\":\"2026-12-29T23:33:43.275995Z\",\"release_id\":\"2QoMXpdK\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.6.4+26.3-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:573c80ade532f14eb09f",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/E2eoi4qG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+26.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/E2eoi4qG\",\"release_date\":\"2026-12-29T23:32:31.479260Z\",\"release_id\":\"E2eoi4qG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "2.6.4+26.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:7cb677e5dee55f57efe6",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1kJ7l0E2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"2.6.4+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/1kJ7l0E2\",\"release_date\":\"2026-12-29T23:31:59.972091Z\",\"release_id\":\"1kJ7l0E2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.6.4+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:91fe14a0ab05ab1c25f8",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/LFYZsHXH",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"2.6.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/LFYZsHXH\",\"release_date\":\"2026-12-29T23:31:42.717144Z\",\"release_id\":\"LFYZsHXH\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.6.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:e73f1413713f0442ed89",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/hQGxbC8t",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/hQGxbC8t\",\"release_date\":\"2026-12-29T23:32:18.761395Z\",\"release_id\":\"hQGxbC8t\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.6.4+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:ee266125d55a2d645809",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/antarchy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"downloads\":74911,\"followers\":435,\"license\":\"LicenseRef-All-Rights-Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:bnrJEOg5:collection:f81916cf53e5677c8c77",
+      "entity_id": "modrinth:project:bnrJEOg5",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fwvULNNy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Adventure & mobs\",\"completeness\":\"partial\",\"game_versions\":[\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.6.4+26.3-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/antarchy/version/fwvULNNy\",\"release_date\":\"2026-12-29T23:34:08.525881Z\",\"release_id\":\"fwvULNNy\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Insect-themed exploration expansion. Developer reports 45+ mobs, 8+ bosses and 3 dimensions. 2.6.4 changes boss attacks and fixes long-running boss movement, pets/despawn and lingering attacks between dimensions; no game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.3",
+      "mod_version": "2.6.4+26.3-neoforge",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

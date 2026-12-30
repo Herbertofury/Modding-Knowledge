@@ -1,0 +1,36 @@
+{
+  "schema": "athena-reviewed-observations-v1",
+  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
+  "games": {
+    "cyberpunk2077": "Cyberpunk 2077"
+  },
+  "sources": {
+    "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/"
+  },
+  "source_policy_revisions": {
+    "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29"
+  },
+  "entities": [
+    {
+      "id": "nexus:cyberpunk2077:mod:40227",
+      "game_id": "cyberpunk2077",
+      "kind": "mod",
+      "name": "Immersive Phone (GTA VI Like Smartphone)"
+    }
+  ],
+  "observations": [
+    {
+      "id": "nexus:cyberpunk2077:mod:40227:collection:1c7ab81d282fc82c224d",
+      "entity_id": "nexus:cyberpunk2077:mod:40227",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/40227",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"2.51\",\"category\":\"Immersion & UI\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus public header Dec29 3:53PM (display timezone unspecified)\",\"mod_version\":\"1.7.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile or game-tested conclusion.\",\"summary\":\"Public author notes for 1.7.0: live Holocall video on 3D phone across five themes with vanilla HUD fallback; two-way Mod Settings/CET/phone customization, optional SpiderRedeye patch and Eviction Notice SMS support, motion/hand stabilization and controller dialogue skip fixes. Requires RED4ext, REDGraph0.7.4+, redscript, ArchiveXL, Codeware, CET and VC++ x64; Mod Settings optional. Missing/outdated REDGraph can black-screen phone. FOMOD choose existing compatible patches; no runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "2.51",
+      "mod_version": "1.7.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    }
+  ]
+}
