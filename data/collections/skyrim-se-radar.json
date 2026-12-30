@@ -6,18 +6,74 @@
   },
   "sources": {
     "manual-facts-www-nexusmods-com": "https://www.nexusmods.com/",
-    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+    "manual-facts-github-com": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "manual-facts-modholdmods-com": "https://modholdmods.com/"
   },
   "source_policy_revisions": {
     "manual-facts-www-nexusmods-com": "manual-reviewed-public-facts-2026-12-29",
-    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-github-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-modholdmods-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "modhold:skyrim-se:mod:1012",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "WARHOLD - Army Builder"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Modhold Core"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:198",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Amber - Skilled Fence Follower"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:351",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Landlord"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:691",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Seren - Voiced Skilled Enchanter Follower"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:6910",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Wolves of Jorrvaskr - QUESTHOLD"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:117155",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Conjuration Limit Fix"
+    },
     {
       "id": "nexus:skyrimspecialedition:mod:148123",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Terrain Variation - Community Shaders"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:156032",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Coherent Fight Reactions - Anti and Dynamic Friendly Fire"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174643",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Faster Decompression"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:175062",
@@ -32,6 +88,18 @@
       "name": "Racemenu Enhancer"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:194402",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Detailed 3D MiniMap and LocalMap"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196293",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "ReSaver Plus Plus - made with AI"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:197945",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -44,10 +112,22 @@
       "name": "Khajiit Ears HDT SMP"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200726",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "MORWHA - Unique NPCs. Genetics. Growing Kids Framework"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Multithreaded Physics NG"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:203922",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Follower Dialogue Expansion - Karliah"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204453",
@@ -88,6 +168,97 @@
   ],
   "observations": [
     {
+      "id": "modhold:skyrim-se:mod:1012:collection:176788b0be15bd290403",
+      "entity_id": "modhold:skyrim-se:mod:1012",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1012/warhold-army-builder",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.1.34\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free public listing; author reports troops cap24 follow by default and beta, do not remove mid-playthrough. Requires SKSE, Address Library, Magelight or Prisma UI, ESL-flagged plugin. Public score9.7 from31 ratings, scale not normalized. Changelog cached0.1.33; no specific0.1.34 fix asserted.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.34",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341:collection:d407a89705b09aa3866f",
+      "entity_id": "modhold:skyrim-se:mod:1341",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1341/modhold-core",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.276\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Official public Dec29 changelog confirms deed UI theme update for Landlord; no runtime test or universal compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.276",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:198:collection:459c9c84e8eeeb49e248",
+      "entity_id": "modhold:skyrim-se:mod:198",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/198/amber-skilled-fence-follower",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.13\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free public listing; voiced thief follower with quest/fence role. SKSE/Papyrus Extender and asset dependencies per author; current changelog not available, no patch fix inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.13",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:351:collection:3cdd3e16f0e02fc0d2b7",
+      "entity_id": "modhold:skyrim-se:mod:351",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/351/landlord",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.3.19\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Supporter beta public listing, EoS0.1.21+ SKSE/Address Library/Magelight≥1.6 or Prisma/UIHOLD settings. Core1.0.276 public changelog new deed UI theme; no gated beta patch details.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.19",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:6910:collection:b48db60ea32ad3839c89",
+      "entity_id": "modhold:skyrim-se:mod:6910",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/6910/wolves-of-jorrvaskr-questhold",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.1.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Supporter beta public listing, continuation of Companions after Glory of the Dead; author lists10 quests/3 endings/management. Requires SKSE, Address Library, Dawnguard, Dragonborn; full plugin, optional EoS, rebuilt Jorrvaskr interiors may obstruct placements. No gated contents copied.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:691:collection:27da2b510c7e63bfd497",
+      "entity_id": "modhold:skyrim-se:mod:691",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/691/seren-voiced-skilled-enchanter-follower-followers-companions",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"0.1.14\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free early access public listing; frost mage follower and enchanter. BEES required for older than1.6.1130 per author, optional no-body-physics and Warband1.2.27+ skilled post. Current changelog stale; no patch fix invented.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:117155:collection:d2ff612136e785ca2b42",
+      "entity_id": "nexus:skyrimspecialedition:mod:117155",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/117155",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Magic & gameplay\",\"compatibility\":\"1.5 and 1.6.1170 author-tested; 1.7 expected, not verified; VR unknown\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus public header timezone unspecified\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/MaybeAsrak/SummonActorLimitOverhaul\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public mod header v1.5.0, Dec29 9:11PM display time. Independent keyword-based summon/reanimation actor pools prevent displacing unrelated conjurations; new perk entry points. Author reports tested 1.5 and 1.6.1170 and expects 1.7 compatibility, VR unknown. Requires PEPE, Address Library, SKSE, PO3 Tweaks, Scrambled Bugs. Exact 1.5.0 patch details not isolated. Only three vanilla MGEF archetypes, not arbitrary scripted spells.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:148123:collection:112aee1f688dd1d8eed7",
       "entity_id": "nexus:skyrimspecialedition:mod:148123",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -97,6 +268,32 @@
       "observed_unix": 1798567680,
       "applicable_build": "unverified",
       "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:156032:collection:7d33b2780dd26bad4eb0",
+      "entity_id": "nexus:skyrimspecialedition:mod:156032",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/156032",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Combat & followers\",\"completeness\":\"partial\",\"mod_version\":\"4.8\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec29 6:42AM display time. SKSE-based follower alliance and temporary neutral-faction handling, dynamic friendly-fire toggle; ESL-flagged ESP changes CurrentFollowerFaction. Exact 4.8 changes and runtime builds not independently isolated. Test in disposable mod profile.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174643:collection:87562b6f40101f99a899",
+      "entity_id": "nexus:skyrimspecialedition:mod:174643",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/174643",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & loading\",\"compatibility\":\"VR/SE/GOG/AE author claim; exact sub-build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-30\",\"public_bug_url\":\"https://www.nexusmods.com/skyrimspecialedition/mods/174643?tab=bugs\",\"release_date\":\"2026-12-26\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec26 11:16AM display time. Replaces zlib with zlib-ng/libdeflate and LZ4 with1.10; universal VR/SE/GOG/AE author claim. Diagnostic baseline/logging options; public bug report marks Hendraheim disappearance from1.5.0 fixed1.5.1. No matched loading benchmark, exact runtime sub-build unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -140,6 +337,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:194402:collection:60202e7b61391e5f122a",
+      "entity_id": "nexus:skyrimspecialedition:mod:194402",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/194402",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & maps\",\"completeness\":\"partial\",\"mod_version\":\"3.0.2\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec28 11:51PM display time. 3D world-based minimap/local map, optional fog, routes, configurable icons, background redraw when needed. Requires SKSE64/Address Library; optional SKSE Menu Framework. Compatible claimed with QuickLoot, Legacy of the Dragonborn, Flat World Map Framework, other local map replacers may conflict. No ESP; author claims modded world/LOD support; no measured FPS or exact runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "3.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196293:collection:42080b9c723e86cfcbc4",
+      "entity_id": "nexus:skyrimspecialedition:mod:196293",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/196293",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Save tools & recovery\",\"completeness\":\"partial\",\"license\":\"Apache-2.0\",\"mod_version\":\"140\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/Tonycubed2/ResaverPP\",\"source_commit\":\"https://github.com/Tonycubed2/ResaverPP/commit/7c2e22d16e7da8f984c1aed85469916a36edb59c\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author source commit Dec30 03:27 UTC fixes SE saves containing empty change-form type byte 0xFF with omitted length fields; unchanged write preserves field. Windows10/11 x64 standalone outside Data. Back up and test copies; no general save-safety claim. Optional CK compiler/live helper only where needed.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "140",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:197945:collection:1bd19bb59ddac4b90115",
       "entity_id": "nexus:skyrimspecialedition:mod:197945",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -166,6 +389,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200726:collection:210f28b96b322623c491",
+      "entity_id": "nexus:skyrimspecialedition:mod:200726",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/200726",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"NPC framework\",\"compatibility\":\"Author-listed broad versions; exact binary unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://github.com/tetherball88/morwha/releases/tag/v1.1.0\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/tetherball88/morwha\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author GitHub release Dec29 18:45 UTC. ESP-free C++23 SKSE framework for procedural NPC synthesis, resemblance, custom races and maturation. Improved face variation, save/reload/revert, high-poly/race compatibility and sanity tests. Does not populate world automatically. Requires SKSE64, Address Library, DPF RE non-ESL/uncompacted and Face Discoloration Fix. Author SE1.5.97/AE1.6.x/1.7.x/VR; exact sub-build binary unverified. Source-available custom license, no reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921:collection:a4561f0ecad01d73a0b1",
       "entity_id": "nexus:skyrimspecialedition:mod:200921",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -175,6 +411,19 @@
       "observed_unix": 1798502400,
       "applicable_build": "unverified",
       "mod_version": "1.2.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:203922:collection:75b163cda04f0bcca66e",
+      "entity_id": "nexus:skyrimspecialedition:mod:203922",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/203922",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Followers & dialogue\",\"completeness\":\"partial\",\"mod_version\":\"1.4.1-LATEST\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-27\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author public header Dec27 2:03PM display time. 770 dialogue lines, light plugin/ESL, exact game runtime or current file ID unverified; no specific update delta asserted.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.4.1-LATEST",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -240,6 +489,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "1.5.97, 1.6.1170",
       "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:ddd073650afa630836eb",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"compatibility\":\"Author SE1.5.97 and AE1.6.1170\",\"completeness\":\"partial\",\"license\":\"GPL-3.0\",\"mod_version\":\"0.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/theosw/SkyrimNanite\",\"source_commit\":\"https://github.com/theosw/SkyrimNanite/commit/2f9c303a2aa2ae2b45f3ce66ca6f73abc0ce9630\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public beta source Dec30 03:23 UTC adds CPU-only background atlas building and hot load,6GB free RAM guard, all-worlds option, pending list, CGID grass rotation/order corrections and NGIO overlap warning, builder path fix. Older .2.1–.3.2 caches usable unchanged, rebuild for corrected rotations. Author supports SE1.5.97/AE1.6.1170; no matched 0.3.3 benchmark or VR/1.7 proof. Keep DynDOLOD/TexGen terrain/maps and copied profile. Prior RC1 fixed LoreRim comparisons 4080S14.84 vs14.57ms DynDOLOD,1070Ti23.40 vs22.83, not speed win.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

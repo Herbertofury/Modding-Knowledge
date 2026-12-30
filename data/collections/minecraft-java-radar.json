@@ -20,6 +20,12 @@
       "name": "Pixelmon"
     },
     {
+      "id": "modrinth:project:6CCeZxnF",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Hotwire"
+    },
+    {
       "id": "modrinth:project:AtOSAunf",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -115,6 +121,32 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "9.4.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6CCeZxnF:collection:5ebbfb1831a27263e55e",
+      "entity_id": "modrinth:project:6CCeZxnF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jYxIXZGs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1\",\"category\":\"Mod management & hot reload\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-Modified-Polyform-Strict-1.0.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.9.8.3-beta.10+mc26.1-26.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/irenehotwire/version/jYxIXZGs\",\"release_date\":\"2026-12-30T04:38:50.424555Z\",\"release_id\":\"jYxIXZGs\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Beta 10 adds startup recovery prompting to re-enable disabled required dependencies, fixes an EntityCulling addition with Polydium on 26.2 or newer, and a Chest Tracker toggle crash with Jade. Client-only beta: no blanket hot-reload compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1",
+      "mod_version": "0.9.8.3-beta.10+mc26.1-26.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6CCeZxnF:collection:76fb9a5939598d0f7178",
+      "entity_id": "modrinth:project:6CCeZxnF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jmyhDdT4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11, 1.21.10, 1.21.8, 1.21.5, 1.21.4, 1.21.1\",\"category\":\"Mod management & hot reload\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\",\"1.21.10\",\"1.21.8\",\"1.21.5\",\"1.21.4\",\"1.21.1\"],\"license\":\"LicenseRef-Modified-Polyform-Strict-1.0.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.9.8.3-beta.10+mc1.21.1-1.21.11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/irenehotwire/version/jmyhDdT4\",\"release_date\":\"2026-12-30T04:38:48.384917Z\",\"release_id\":\"jmyhDdT4\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Beta 10 adds startup recovery prompting to re-enable disabled required dependencies, fixes an EntityCulling addition with Polydium on 26.2 or newer, and a Chest Tracker toggle crash with Jade. Client-only beta: no blanket hot-reload compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11, 1.21.10, 1.21.8, 1.21.5, 1.21.4, 1.21.1",
+      "mod_version": "0.9.8.3-beta.10+mc1.21.1-1.21.11",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -912,6 +944,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:06e5fde4cb53bfd30dd7",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qziKLCc2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"23.6.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/qziKLCc2\",\"release_date\":\"2026-12-30T05:21:39.090230Z\",\"release_id\":\"qziKLCc2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds JEI/REI recipe-entry click callbacks and runtime category refresh, synchronizes server-provided translation entries to clients on join/reload/refresh, and shows full recipe labels in tooltips. This release lists Minecraft 26.4 only, not 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "23.6.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:41f1f8a21359b8d5e65d",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -921,6 +966,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4",
       "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:6979ad9eae1ef0bf5678",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/psCJEfNx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"23.6.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/psCJEfNx\",\"release_date\":\"2026-12-30T05:21:39.159188Z\",\"release_id\":\"psCJEfNx\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds JEI/REI recipe-entry click callbacks and runtime category refresh, synchronizes server-provided translation entries to clients on join/reload/refresh, and shows full recipe labels in tooltips. This release lists Minecraft 26.4 only, not 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "23.6.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1159,6 +1217,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:r08h81s4:collection:15d5a7bfb01d2f17b8b3",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jqhSr3Wp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.3.0+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/jqhSr3Wp\",\"release_date\":\"2026-12-30T02:23:58.864836Z\",\"release_id\":\"jqhSr3Wp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3.0+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:160876e1814d6ba754af",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IkiwuJaq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+26.1.2-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/IkiwuJaq\",\"release_date\":\"2026-12-30T02:23:59.626253Z\",\"release_id\":\"IkiwuJaq\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.3.0+26.1.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:5630563d12af27f6354d",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JATClymc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+26.1.2-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/JATClymc\",\"release_date\":\"2026-12-30T02:23:59.494183Z\",\"release_id\":\"JATClymc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.3.0+26.1.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:76b20f9c2ac20a11e3f4",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8caf5Guu",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/8caf5Guu\",\"release_date\":\"2026-12-30T02:23:59.448402Z\",\"release_id\":\"8caf5Guu\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.0+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:9b697835ed92574ce72f",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tbK7BEbY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/tbK7BEbY\",\"release_date\":\"2026-12-30T02:23:58.961103Z\",\"release_id\":\"tbK7BEbY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:b4fd7023614ddf79f44a",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ubkvFe5u",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+26.4.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/ubkvFe5u\",\"release_date\":\"2026-12-30T02:23:59.842584Z\",\"release_id\":\"ubkvFe5u\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "1.3.0+26.4.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:r08h81s4:collection:b98c51fd06bebeb2cba4",
       "entity_id": "modrinth:project:r08h81s4",
       "source_id": "manual-facts-api-modrinth-com",
@@ -1168,6 +1304,32 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "1.2.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:e6d3c25d7b11cd0baa71",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/uxbx5sRP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/uxbx5sRP\",\"release_date\":\"2026-12-30T02:23:59.043205Z\",\"release_id\":\"uxbx5sRP\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3.0+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:ec26cc49a8a15f7c52bf",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/o1lsZNcM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+26.4.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/o1lsZNcM\",\"release_date\":\"2026-12-30T02:23:59.786972Z\",\"release_id\":\"o1lsZNcM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "1.3.0+26.4.1-fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },

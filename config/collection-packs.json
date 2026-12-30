@@ -50,7 +50,7 @@
       "games": [
         "fallout4"
       ],
-      "sha256_lf": "a2a9974f65ae1c177bca47fab82e5a83e42f8e2e889530728d7aea32810e5c79",
+      "sha256_lf": "8b168322ca8a1dcae20bded655f1b00320d569c8baf9e0797af219a9a98f8b03",
       "sources": {
         "manual-facts-www-nexusmods-com": {
           "allow_publish": true,
@@ -260,7 +260,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "a1aff7b89163690894fbefe666096156a0ccfa57fd1ec2d719f1a361278511fd",
+      "sha256_lf": "6660e2db9d814bad758de2ce7cfc5328ee7d2d96577865487d57d6eb8b91a777",
       "sources": {
         "manual-facts-api-modrinth-com": {
           "allow_publish": true,
@@ -462,8 +462,18 @@
       "games": [
         "sims4"
       ],
-      "sha256_lf": "1c5da0e8216ccb6f9c0136d0e907737e58de9958d8595659465d7be119fb27e8",
+      "sha256_lf": "2b3e103f79679916bdcfcf9f74994fdf05d0c93c593e5b333e2833cae71df3ca",
       "sources": {
+        "manual-facts-www-curseforge-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.curseforge.com"
+          ],
+          "policy_url": "https://www.curseforge.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
         "manual-facts-www-patreon-com": {
           "allow_publish": true,
           "allow_retain": true,
@@ -471,6 +481,16 @@
             "www.patreon.com"
           ],
           "policy_url": "https://www.patreon.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-www-tyjokr-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.tyjokr.com"
+          ],
+          "policy_url": "https://www.tyjokr.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         }
@@ -508,7 +528,7 @@
       "games": [
         "skyrim-se"
       ],
-      "sha256_lf": "72845f726e88ae0a39c0986b6d7982b54183ec6a9c95fb3fce6e6840b1b4d05d",
+      "sha256_lf": "357eee3a81137cb77600182571e4e5754e77bd986ccc14fb392d5035126ea79b",
       "sources": {
         "manual-facts-github-com": {
           "allow_publish": true,
@@ -517,6 +537,16 @@
             "github.com"
           ],
           "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        },
+        "manual-facts-modholdmods-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "modholdmods.com"
+          ],
+          "policy_url": "https://modholdmods.com/",
           "revision": "manual-reviewed-public-facts-2026-12-29",
           "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
         },

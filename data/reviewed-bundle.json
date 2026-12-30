@@ -57,7 +57,9 @@
     "manual-facts-www-nraas-net": "https://www.nraas.net/",
     "manual-facts-www-simlogical-com": "https://www.simlogical.com/",
     "manual-facts-www-thesimsresource-com": "https://www.thesimsresource.com/",
+    "manual-facts-www-tyjokr-com": "https://www.tyjokr.com/",
     "manual-facts-www-twistedmexi-com": "https://www.twistedmexi.com/",
+    "manual-facts-modholdmods-com": "https://modholdmods.com/",
     "skyrim-animation-tools-reviewed-2026-08": "https://www.nexusmods.com/skyrimspecialedition",
     "skyrim-radar-reviewed-2026-12": "https://www.nexusmods.com/skyrimspecialedition",
     "skyrim-repair-tools-reviewed-2026-11": "https://www.nexusmods.com/skyrimspecialedition"
@@ -180,6 +182,120 @@
       "kind": "mod",
       "name": "Vanilla Nocturnal SMP",
       "source_id": "nasuno04-public-blog"
+    },
+    {
+      "id": "curseforge:sims4:project:1086095",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "TS2 Turn-Ons"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Pregnancy Weight Gain"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Parenting & Discipline Extended"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Assertive & Passive Romance Styles + Dynamic WooHoo"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "WooHoo Walks"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Automatic Beard Shadows"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Romance Success Tweaks"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Tidy Pie Menu"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Jealousy Reactions & Fixes"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Deeper Social Autonomy"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Social Variety"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Tribes"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Automatic Body Hair"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Deeper Friendship"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "More Romance Styles"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Interests"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Avoid Me"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Autonomous Wants"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Refreshed Moodlet Panel"
     },
     {
       "id": "curseforge:sims4:project:build-with-me-v1-0-0",
@@ -38680,10 +38796,40 @@
       "name": "Minecraft Java rd-20090515"
     },
     {
+      "id": "modhold:skyrim-se:mod:1012",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "WARHOLD - Army Builder"
+    },
+    {
       "id": "modhold:skyrim-se:mod:1341",
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "Modhold Core"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:198",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Amber - Skilled Fence Follower"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:351",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Landlord"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:691",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Seren - Voiced Skilled Enchanter Follower"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:6910",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Wolves of Jorrvaskr - QUESTHOLD"
     },
     {
       "id": "modrinth:creator:6bGskxLV",
@@ -38822,6 +38968,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Trinkets"
+    },
+    {
+      "id": "modrinth:project:6CCeZxnF",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Hotwire"
     },
     {
       "id": "modrinth:project:6xwxDTgf",
@@ -39454,6 +39606,12 @@
       "name": "HUD Monitor"
     },
     {
+      "id": "nexus:fallout4:mod:102435",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Faster Decompression"
+    },
+    {
       "id": "nexus:fallout4:mod:110975",
       "game_id": "fallout4",
       "kind": "tool",
@@ -39652,6 +39810,12 @@
       "name": "BFCO - Attack Behavior Framework"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:117155",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Conjuration Limit Fix"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:118525",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -39713,6 +39877,12 @@
       "source_id": "nexus-skyrimse-mages-daily-outfit-credit"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:156032",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Coherent Fight Reactions - Anti and Dynamic Friendly Fire"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:158262",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -39765,6 +39935,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "FreeCamera Framework (FCFW)"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174643",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Faster Decompression"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:175062",
@@ -39833,6 +40009,18 @@
       "name": "Fast and High Quality Nif Explorer"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:194402",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Detailed 3D MiniMap and LocalMap"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196293",
+      "game_id": "skyrim-se",
+      "kind": "tool",
+      "name": "ReSaver Plus Plus - made with AI"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:196495",
       "game_id": "skyrim-se",
       "kind": "tool",
@@ -39863,6 +40051,12 @@
       "name": "SKSE-Bridge"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200726",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "MORWHA - Unique NPCs. Genetics. Growing Kids Framework"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921",
       "game_id": "skyrim-se",
       "kind": "mod",
@@ -39873,6 +40067,12 @@
       "game_id": "skyrim-se",
       "kind": "mod",
       "name": "SkyGolf"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:203922",
+      "game_id": "skyrim-se",
+      "kind": "mod",
+      "name": "Follower Dialogue Expansion - Karliah"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204453",
@@ -41250,6 +41450,500 @@
       "mod_version": "0-3",
       "completeness": "partial",
       "policy_revision": "nasuno04-reviewed-factual-links-2026-11-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1086095:collection:1bf4cd533538edf00ba3",
+      "entity_id": "curseforge:sims4:project:1086095",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/ts2-turn-ons\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Updates attraction questions and regional/service-Sim recognition, corrects several hair preference checks and penalties. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1086095:collection:730b3c511d074af770a8",
+      "entity_id": "curseforge:sims4:project:1086095",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/ts2-turn-ons",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1086095\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1086095. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397:collection:03c118f4a3bb1d78b757",
+      "entity_id": "curseforge:sims4:project:1103397",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/pregnancy-weight-gain\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects tuning; weight gain amounts unchanged. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397:collection:96650f3cbb65aa87104f",
+      "entity_id": "curseforge:sims4:project:1103397",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/pregnancy-weight-gain",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1103397\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1103397. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330:collection:4ac45692ca49d0a5a927",
+      "entity_id": "curseforge:sims4:project:1105330",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/parenting-discipline-extended\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects eligibility for homework and toy cleanup interactions. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330:collection:d7d211f96c9fa937d977",
+      "entity_id": "curseforge:sims4:project:1105330",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/parenting-discipline-extended",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1105330\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1105330. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955:collection:79420f8499c62bd034d2",
+      "entity_id": "curseforge:sims4:project:1108955",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/assertive-passive-romance-styles\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Restores missing Take Charge options with Passive Turn-On partners. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955:collection:a43923593cfd51853470",
+      "entity_id": "curseforge:sims4:project:1108955",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/assertive-passive-romance-styles",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1108955\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1108955. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574:collection:6dfeff4dff2a2ccb86ac",
+      "entity_id": "curseforge:sims4:project:1111574",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/woohoo-walks",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1111574\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1111574. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574:collection:bca439b3dfbf9bcf814c",
+      "entity_id": "curseforge:sims4:project:1111574",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/woohoo-walks\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects compatibility with Assertive & Passive preferences and removes obsolete telescope reference. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269:collection:a032cb521630c7cdbdd6",
+      "entity_id": "curseforge:sims4:project:1112269",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/automatic-beard-shadows\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: German and other translations corrected; unnecessary moodlet sounds removed in Birthmark version. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269:collection:d1771335dfe630f3d173",
+      "entity_id": "curseforge:sims4:project:1112269",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/automatic-beard-shadows",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1112269\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1112269. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800:collection:587318a73e169d29f9bc",
+      "entity_id": "curseforge:sims4:project:1115800",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/romance-success-tweaks\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects erroneous hygiene penalties for overlapping preferences. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800:collection:b112d8b1e96b52b0be3c",
+      "entity_id": "curseforge:sims4:project:1115800",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/romance-success-tweaks",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1115800\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1115800. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553:collection:613170896eccd74a21b1",
+      "entity_id": "curseforge:sims4:project:1118553",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/tidy-pie-menu\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects disabled Natural Living interaction display. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553:collection:a1f11a1095b8be378984",
+      "entity_id": "curseforge:sims4:project:1118553",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/tidy-pie-menu",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1118553\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1118553. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690:collection:1dc6d7b0f70bfb822599",
+      "entity_id": "curseforge:sims4:project:1174690",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/jealousy-reactions",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1174690\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1174690. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690:collection:2d782e3fef6221a4208a",
+      "entity_id": "curseforge:sims4:project:1174690",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/jealousy-reactions\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects friendship penalties after rejected advances, consecutive witnessed romance, Carefree recognition and unintended Hilarious multiplier. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413:collection:48ddfb47e3b5fd5a416a",
+      "entity_id": "curseforge:sims4:project:1260413",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/deeper-social-autonomy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1260413\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1260413. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413:collection:c31f551846e8704adcae",
+      "entity_id": "curseforge:sims4:project:1260413",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/deeper-social-autonomy\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Fixes post-loss Mean and untargeted Mischief autonomy and removes obsolete/duplicate tuning. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071:collection:1a84b962ee9120fc5890",
+      "entity_id": "curseforge:sims4:project:1264071",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/social-variety\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Fixes hair turn-offs incorrectly suppressing supportive facial/body hair interactions. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071:collection:67401ab782967156146f",
+      "entity_id": "curseforge:sims4:project:1264071",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/social-variety",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1264071\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1264071. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831:collection:400a4a6f31155ee96f8e",
+      "entity_id": "curseforge:sims4:project:1294831",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/tribes\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Preserves manual tribe selection and corrects selection, renunciation, preference and Lovestruck/TS2 Turn-Ons compatibility. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831:collection:dc675d517e0e1e8f0fe2",
+      "entity_id": "curseforge:sims4:project:1294831",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/tribes",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1294831\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1294831. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516:collection:5f650df8560cd232ec4c",
+      "entity_id": "curseforge:sims4:project:1301516",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/automatic-body-hair\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Prevents multiple assigned body hair colors and application to excluded occult forms. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516:collection:6e1f6eb376b0d992349f",
+      "entity_id": "curseforge:sims4:project:1301516",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/automatic-body-hair",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1301516\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1301516. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663:collection:8dcb782eb090e5fe40f1",
+      "entity_id": "curseforge:sims4:project:1357663",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/deeper-friendship",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1357663\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1357663. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663:collection:e58b3a179def04b803c0",
+      "entity_id": "curseforge:sims4:project:1357663",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/deeper-friendship\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects friendship cooldowns between children and older Sims, clarifies child Charisma notifications. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447:collection:21ee3dcf568b68758025",
+      "entity_id": "curseforge:sims4:project:1422447",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/more-romance-styles\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Improved compatibility with Relationship Satisfaction Tweaks; accounts for partner preferences for autonomous romance and satisfaction. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447:collection:8f8e4e285cb31c477bb5",
+      "entity_id": "curseforge:sims4:project:1422447",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/more-romance-styles",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1422447\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1422447. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306:collection:354fee92803c35fbb12b",
+      "entity_id": "curseforge:sims4:project:1465306",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/interests\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Restores Health interest boost for Active Sims. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306:collection:5b5c364ee85776f9dbf7",
+      "entity_id": "curseforge:sims4:project:1465306",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/interests",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1465306\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1465306. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418:collection:1a27962340efbc1f9a7e",
+      "entity_id": "curseforge:sims4:project:1471418",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/avoid-me",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1471418\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1471418. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418:collection:491ca91738c5887036a0",
+      "entity_id": "curseforge:sims4:project:1471418",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/avoid-me\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Keeps snowball, mud and water-balloon fights from interfering with Mischief avoidance. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100:collection:6f3b1d1468b065ffd5e1",
+      "entity_id": "curseforge:sims4:project:1630100",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/autonomous-wants",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1630100\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1630100. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100:collection:bf0d6392ef02dd4f45b5",
+      "entity_id": "curseforge:sims4:project:1630100",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/autonomous-wants\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Stops disruptive autonomous prompt actions and mail voting that could fulfill a want without casting a vote. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746:collection:c1c0fcb55f3ca4be9a43",
+      "entity_id": "curseforge:sims4:project:1672746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/refreshed-moodlet-panel",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1672746\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1672746. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746:collection:c23b2e507c005679acab",
+      "entity_id": "curseforge:sims4:project:1672746",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/refreshed-moodlet-panel\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Moodlet Panel Options follow game interface text colors. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "curseforge:sims4:project:build-with-me-v1-0-0:collection:37ce96b9b61a52259bfe",
@@ -127195,6 +127889,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modhold:skyrim-se:mod:1012:collection:176788b0be15bd290403",
+      "entity_id": "modhold:skyrim-se:mod:1012",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1012/warhold-army-builder",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.1.34\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free public listing; author reports troops cap24 follow by default and beta, do not remove mid-playthrough. Requires SKSE, Address Library, Magelight or Prisma UI, ESL-flagged plugin. Public score9.7 from31 ratings, scale not normalized. Changelog cached0.1.33; no specific0.1.34 fix asserted.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.34",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modhold:skyrim-se:mod:1341:20261229:skyrim-radar-reviewed-2026-12",
       "entity_id": "modhold:skyrim-se:mod:1341",
       "source_id": "skyrim-radar-reviewed-2026-12",
@@ -127206,6 +127913,71 @@
       "mod_version": "1.0.258",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:1341:collection:d407a89705b09aa3866f",
+      "entity_id": "modhold:skyrim-se:mod:1341",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/1341/modhold-core",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.276\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Official public Dec29 changelog confirms deed UI theme update for Landlord; no runtime test or universal compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.276",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:198:collection:459c9c84e8eeeb49e248",
+      "entity_id": "modhold:skyrim-se:mod:198",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/198/amber-skilled-fence-follower",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.0.13\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free public listing; voiced thief follower with quest/fence role. SKSE/Papyrus Extender and asset dependencies per author; current changelog not available, no patch fix inferred.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.0.13",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:351:collection:3cdd3e16f0e02fc0d2b7",
+      "entity_id": "modhold:skyrim-se:mod:351",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/351/landlord",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.3.19\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Supporter beta public listing, EoS0.1.21+ SKSE/Address Library/Magelight≥1.6 or Prisma/UIHOLD settings. Core1.0.276 public changelog new deed UI theme; no gated beta patch details.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.19",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:6910:collection:b48db60ea32ad3839c89",
+      "entity_id": "modhold:skyrim-se:mod:6910",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/6910/wolves-of-jorrvaskr-questhold",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Author SE1.5.97 and AE unspecified, VR untested\",\"completeness\":\"partial\",\"mod_version\":\"0.1.0\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Supporter beta public listing, continuation of Companions after Glory of the Dead; author lists10 quests/3 endings/management. Requires SKSE, Address Library, Dawnguard, Dragonborn; full plugin, optional EoS, rebuilt Jorrvaskr interiors may obstruct placements. No gated contents copied.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modhold:skyrim-se:mod:691:collection:27da2b510c7e63bfd497",
+      "entity_id": "modhold:skyrim-se:mod:691",
+      "source_id": "manual-facts-modholdmods-com",
+      "source_url": "https://modholdmods.com/g/skyrim-se/mods/691/seren-voiced-skilled-enchanter-follower-followers-companions",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Quest, follower & framework\",\"compatibility\":\"Exact build unverified\",\"completeness\":\"partial\",\"mod_version\":\"0.1.14\",\"observed_at\":\"2026-12-30\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Free early access public listing; frost mage follower and enchanter. BEES required for older than1.6.1130 per author, optional no-body-physics and Warband1.2.27+ skilled post. Current changelog stale; no patch fix invented.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.1.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "modrinth:creator:6bGskxLV:nmDcB62a:1798608365:membership",
@@ -128114,6 +128886,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6CCeZxnF:collection:5ebbfb1831a27263e55e",
+      "entity_id": "modrinth:project:6CCeZxnF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jYxIXZGs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1\",\"category\":\"Mod management & hot reload\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\",\"26.4\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LicenseRef-Modified-Polyform-Strict-1.0.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.9.8.3-beta.10+mc26.1-26.4\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/irenehotwire/version/jYxIXZGs\",\"release_date\":\"2026-12-30T04:38:50.424555Z\",\"release_id\":\"jYxIXZGs\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Beta 10 adds startup recovery prompting to re-enable disabled required dependencies, fixes an EntityCulling addition with Polydium on 26.2 or newer, and a Chest Tracker toggle crash with Jade. Client-only beta: no blanket hot-reload compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1, 26.4, 26.3, 26.2, 26.1.2, 26.1.1, 26.1",
+      "mod_version": "0.9.8.3-beta.10+mc26.1-26.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6CCeZxnF:collection:76fb9a5939598d0f7178",
+      "entity_id": "modrinth:project:6CCeZxnF",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jmyhDdT4",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.11, 1.21.10, 1.21.8, 1.21.5, 1.21.4, 1.21.1\",\"category\":\"Mod management & hot reload\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.11\",\"1.21.10\",\"1.21.8\",\"1.21.5\",\"1.21.4\",\"1.21.1\"],\"license\":\"LicenseRef-Modified-Polyform-Strict-1.0.0\",\"loaders\":[\"fabric\"],\"mod_version\":\"0.9.8.3-beta.10+mc1.21.1-1.21.11\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/irenehotwire/version/jmyhDdT4\",\"release_date\":\"2026-12-30T04:38:48.384917Z\",\"release_id\":\"jmyhDdT4\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Beta 10 adds startup recovery prompting to re-enable disabled required dependencies, fixes an EntityCulling addition with Polydium on 26.2 or newer, and a Chest Tracker toggle crash with Jade. Client-only beta: no blanket hot-reload compatibility claim.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.11, 1.21.10, 1.21.8, 1.21.5, 1.21.4, 1.21.1",
+      "mod_version": "0.9.8.3-beta.10+mc1.21.1-1.21.11",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -131056,6 +131854,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:V9WxBDCZ:collection:06e5fde4cb53bfd30dd7",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/qziKLCc2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"23.6.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/qziKLCc2\",\"release_date\":\"2026-12-30T05:21:39.090230Z\",\"release_id\":\"qziKLCc2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds JEI/REI recipe-entry click callbacks and runtime category refresh, synchronizes server-provided translation entries to clients on join/reload/refresh, and shows full recipe labels in tooltips. This release lists Minecraft 26.4 only, not 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "23.6.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:V9WxBDCZ:collection:41f1f8a21359b8d5e65d",
       "entity_id": "modrinth:project:V9WxBDCZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -131065,6 +131876,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.4",
       "mod_version": "23.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:V9WxBDCZ:collection:6979ad9eae1ef0bf5678",
+      "entity_id": "modrinth:project:V9WxBDCZ",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/psCJEfNx",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4\",\"category\":\"Loader interoperability & APIs\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"23.6.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/knot/version/psCJEfNx\",\"release_date\":\"2026-12-30T05:21:39.159188Z\",\"release_id\":\"psCJEfNx\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds JEI/REI recipe-entry click callbacks and runtime category refresh, synchronizes server-provided translation entries to clients on join/reload/refresh, and shows full recipe labels in tooltips. This release lists Minecraft 26.4 only, not 26.4.1.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4",
+      "mod_version": "23.6.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -133032,6 +133856,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:r08h81s4:collection:15d5a7bfb01d2f17b8b3",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jqhSr3Wp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.3.0+1.20.1-forge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/jqhSr3Wp\",\"release_date\":\"2026-12-30T02:23:58.864836Z\",\"release_id\":\"jqhSr3Wp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3.0+1.20.1-forge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:160876e1814d6ba754af",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/IkiwuJaq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+26.1.2-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/IkiwuJaq\",\"release_date\":\"2026-12-30T02:23:59.626253Z\",\"release_id\":\"IkiwuJaq\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.3.0+26.1.2-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:5630563d12af27f6354d",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/JATClymc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+26.1.2-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/JATClymc\",\"release_date\":\"2026-12-30T02:23:59.494183Z\",\"release_id\":\"JATClymc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.3.0+26.1.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:76b20f9c2ac20a11e3f4",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8caf5Guu",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+1.21.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/8caf5Guu\",\"release_date\":\"2026-12-30T02:23:59.448402Z\",\"release_id\":\"8caf5Guu\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.0+1.21.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:9b697835ed92574ce72f",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/tbK7BEbY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+1.21.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/tbK7BEbY\",\"release_date\":\"2026-12-30T02:23:58.961103Z\",\"release_id\":\"tbK7BEbY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.3.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:b4fd7023614ddf79f44a",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/ubkvFe5u",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.3.0+26.4.1-neoforge\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/ubkvFe5u\",\"release_date\":\"2026-12-30T02:23:59.842584Z\",\"release_id\":\"ubkvFe5u\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "1.3.0+26.4.1-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:r08h81s4:collection:b98c51fd06bebeb2cba4",
       "entity_id": "modrinth:project:r08h81s4",
       "source_id": "manual-facts-api-modrinth-com",
@@ -133041,6 +133943,32 @@
       "observed_unix": 1798502400,
       "applicable_build": "1.21.1",
       "mod_version": "1.2.0+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:e6d3c25d7b11cd0baa71",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/uxbx5sRP",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+1.20.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/uxbx5sRP\",\"release_date\":\"2026-12-30T02:23:59.043205Z\",\"release_id\":\"uxbx5sRP\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.3.0+1.20.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:r08h81s4:collection:ec26cc49a8a15f7c52bf",
+      "entity_id": "modrinth:project:r08h81s4",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/o1lsZNcM",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"World mapping & visualization\",\"completeness\":\"partial\",\"game_versions\":[\"26.4.1\"],\"license\":\"LGPL-3.0-only\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.3.0+26.4.1-fabric\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://modrinth.com/mod/landsyn/version/o1lsZNcM\",\"release_date\":\"2026-12-30T02:23:59.786972Z\",\"release_id\":\"o1lsZNcM\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public version factual evidence; no bulk provider republishing, raw assets or independent game test.\",\"summary\":\"Adds explored cave maps in 16-block vertical bands with independent cave markings and a level selector. Configurable map transition durations, author reports faster opening/closing without quantified timing, works on servers without the mod and preserves 1.2.0 maps.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "26.4.1",
+      "mod_version": "1.3.0+26.4.1-fabric",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -134163,6 +135091,19 @@
       "policy_revision": "cyberpunk2077-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "nexus:fallout4:mod:102435:collection:b6ad6fb8822394bcfbed",
+      "entity_id": "nexus:fallout4:mod:102435",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/102435",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & loading\",\"compatibility\":\"Author OG/AE/VR and Fallout London; exact tested build unverified\",\"completeness\":\"partial\",\"license\":\"GPL-3.0 source only\",\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-26\",\"repository\":\"https://github.com/1001Bits/FastDecompress\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public Dec26 13:52 site time: fixes startup black screen freeze from streaming decoder and occasional stalls on small compressed chunks. Author supports OG/AE/VR and Fallout London; F4SE or F4SEVR. Earlier1.4 changelog explicitly1.11.240; older Addictol<1.7.1 needs bLibDeflate=false per author; Faster Archives compatible reported. Baseline logging optional. No comparative benchmark or game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:fallout4:mod:110975:collection:914740f26917e1685714",
       "entity_id": "nexus:fallout4:mod:110975",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -134592,6 +135533,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:117155:collection:d2ff612136e785ca2b42",
+      "entity_id": "nexus:skyrimspecialedition:mod:117155",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/117155",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Magic & gameplay\",\"compatibility\":\"1.5 and 1.6.1170 author-tested; 1.7 expected, not verified; VR unknown\",\"completeness\":\"partial\",\"date_source_note\":\"Nexus public header timezone unspecified\",\"mod_version\":\"1.5.0\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/MaybeAsrak/SummonActorLimitOverhaul\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public mod header v1.5.0, Dec29 9:11PM display time. Independent keyword-based summon/reanimation actor pools prevent displacing unrelated conjurations; new perk entry points. Author reports tested 1.5 and 1.6.1170 and expects 1.7 compatibility, VR unknown. Requires PEPE, Address Library, SKSE, PO3 Tweaks, Scrambled Bugs. Exact 1.5.0 patch details not isolated. Only three vanilla MGEF archetypes, not arbitrary scripted spells.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:118525:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:118525",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -134709,6 +135663,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:156032:collection:7d33b2780dd26bad4eb0",
+      "entity_id": "nexus:skyrimspecialedition:mod:156032",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/156032",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Combat & followers\",\"completeness\":\"partial\",\"mod_version\":\"4.8\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec29 6:42AM display time. SKSE-based follower alliance and temporary neutral-faction handling, dynamic friendly-fire toggle; ESL-flagged ESP changes CurrentFollowerFaction. Exact 4.8 changes and runtime builds not independently isolated. Test in disposable mod profile.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "4.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:158262:20260820:skyrim-animation-tools-reviewed-2026-08",
       "entity_id": "nexus:skyrimspecialedition:mod:158262",
       "source_id": "skyrim-animation-tools-reviewed-2026-08",
@@ -134824,6 +135791,19 @@
       "mod_version": "1.0.0",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:174643:collection:87562b6f40101f99a899",
+      "entity_id": "nexus:skyrimspecialedition:mod:174643",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/174643",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & loading\",\"compatibility\":\"VR/SE/GOG/AE author claim; exact sub-build unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-30\",\"public_bug_url\":\"https://www.nexusmods.com/skyrimspecialedition/mods/174643?tab=bugs\",\"release_date\":\"2026-12-26\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec26 11:16AM display time. Replaces zlib with zlib-ng/libdeflate and LZ4 with1.10; universal VR/SE/GOG/AE author claim. Diagnostic baseline/logging options; public bug report marks Hendraheim disappearance from1.5.0 fixed1.5.1. No matched loading benchmark, exact runtime sub-build unverified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:175062:collection:e0e9bc42994eed3d696e",
@@ -134982,6 +135962,32 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:194402:collection:60202e7b61391e5f122a",
+      "entity_id": "nexus:skyrimspecialedition:mod:194402",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/194402",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Interface & maps\",\"completeness\":\"partial\",\"mod_version\":\"3.0.2\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-28\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public header Dec28 11:51PM display time. 3D world-based minimap/local map, optional fog, routes, configurable icons, background redraw when needed. Requires SKSE64/Address Library; optional SKSE Menu Framework. Compatible claimed with QuickLoot, Legacy of the Dragonborn, Flat World Map Framework, other local map replacers may conflict. No ESP; author claims modded world/LOD support; no measured FPS or exact runtime proof.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "3.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:196293:collection:42080b9c723e86cfcbc4",
+      "entity_id": "nexus:skyrimspecialedition:mod:196293",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/196293",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Save tools & recovery\",\"completeness\":\"partial\",\"license\":\"Apache-2.0\",\"mod_version\":\"140\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/Tonycubed2/ResaverPP\",\"source_commit\":\"https://github.com/Tonycubed2/ResaverPP/commit/7c2e22d16e7da8f984c1aed85469916a36edb59c\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author source commit Dec30 03:27 UTC fixes SE saves containing empty change-form type byte 0xFF with omitted length fields; unchanged write preserves field. Windows10/11 x64 standalone outside Data. Back up and test copies; no general save-safety claim. Optional CK compiler/live helper only where needed.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "140",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:196495:20261119:skyrim-repair-tools-reviewed-2026-11",
       "entity_id": "nexus:skyrimspecialedition:mod:196495",
       "source_id": "skyrim-repair-tools-reviewed-2026-11",
@@ -135047,6 +136053,19 @@
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
     },
     {
+      "id": "nexus:skyrimspecialedition:mod:200726:collection:210f28b96b322623c491",
+      "entity_id": "nexus:skyrimspecialedition:mod:200726",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/200726",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"NPC framework\",\"compatibility\":\"Author-listed broad versions; exact binary unverified\",\"completeness\":\"partial\",\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-30\",\"public_version_url\":\"https://github.com/tetherball88/morwha/releases/tag/v1.1.0\",\"release_date\":\"2026-12-29\",\"repository\":\"https://github.com/tetherball88/morwha\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author GitHub release Dec29 18:45 UTC. ESP-free C++23 SKSE framework for procedural NPC synthesis, resemblance, custom races and maturation. Improved face variation, save/reload/revert, high-poly/race compatibility and sanity tests. Does not populate world automatically. Requires SKSE64, Address Library, DPF RE non-ESL/uncompacted and Face Discoloration Fix. Author SE1.5.97/AE1.6.x/1.7.x/VR; exact sub-build binary unverified. Source-available custom license, no reuse.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "nexus:skyrimspecialedition:mod:200921:collection:a4561f0ecad01d73a0b1",
       "entity_id": "nexus:skyrimspecialedition:mod:200921",
       "source_id": "manual-facts-www-nexusmods-com",
@@ -135071,6 +136090,19 @@
       "mod_version": "0.1.25",
       "completeness": "partial",
       "policy_revision": "skyrim-collection-manual-fact-projection-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:203922:collection:75b163cda04f0bcca66e",
+      "entity_id": "nexus:skyrimspecialedition:mod:203922",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/203922",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Followers & dialogue\",\"completeness\":\"partial\",\"mod_version\":\"1.4.1-LATEST\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-27\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Author public header Dec27 2:03PM display time. 770 dialogue lines, light plugin/ESL, exact game runtime or current file ID unverified; no specific update delta asserted.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.4.1-LATEST",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
       "id": "nexus:skyrimspecialedition:mod:204453:collection:aa77bce9b97c4d6c712c",
@@ -135147,6 +136179,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "1.5.97, 1.6.1170",
       "mod_version": "0.3.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "nexus:skyrimspecialedition:mod:204993:collection:ddd073650afa630836eb",
+      "entity_id": "nexus:skyrimspecialedition:mod:204993",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/skyrimspecialedition/mods/204993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Graphics & LODs\",\"compatibility\":\"Author SE1.5.97 and AE1.6.1170\",\"completeness\":\"partial\",\"license\":\"GPL-3.0\",\"mod_version\":\"0.3.3\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-30\",\"repository\":\"https://github.com/theosw/SkyrimNanite\",\"source_commit\":\"https://github.com/theosw/SkyrimNanite/commit/2f9c303a2aa2ae2b45f3ce66ca6f73abc0ce9630\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public beta source Dec30 03:23 UTC adds CPU-only background atlas building and hot load,6GB free RAM guard, all-worlds option, pending list, CGID grass rotation/order corrections and NGIO overlap warning, builder path fix. Older .2.1–.3.2 caches usable unchanged, rebuild for corrected rotations. Author supports SE1.5.97/AE1.6.1170; no matched 0.3.3 benchmark or VR/1.7 proof. Keep DynDOLOD/TexGen terrain/maps and copied profile. Prior RC1 fixed LoreRim comparisons 4080S14.84 vs14.57ms DynDOLOD,1070Ti23.40 vs22.83, not speed win.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "0.3.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -136810,7 +137855,9 @@
     "manual-facts-www-nraas-net": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-simlogical-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-thesimsresource-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-tyjokr-com": "manual-reviewed-public-facts-2026-12-29",
     "manual-facts-www-twistedmexi-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-modholdmods-com": "manual-reviewed-public-facts-2026-12-29",
     "skyrim-animation-tools-reviewed-2026-08": "skyrim-collection-manual-fact-projection-2026-12-29",
     "skyrim-radar-reviewed-2026-12": "skyrim-collection-manual-fact-projection-2026-12-29",
     "skyrim-repair-tools-reviewed-2026-11": "skyrim-collection-manual-fact-projection-2026-12-29"

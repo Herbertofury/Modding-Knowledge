@@ -1,16 +1,134 @@
 {
   "schema": "athena-reviewed-observations-v1",
-  "scope": "Manually reviewed public release facts; exact version and source identity retained; no independently game-tested claim.",
+  "scope": "Manually reviewed public factual observations. Partial source coverage; not independently game-tested.",
   "games": {
     "sims4": "The Sims 4"
   },
   "sources": {
-    "manual-facts-www-patreon-com": "https://www.patreon.com/"
+    "manual-facts-www-patreon-com": "https://www.patreon.com/",
+    "manual-facts-www-curseforge-com": "https://www.curseforge.com/",
+    "manual-facts-www-tyjokr-com": "https://www.tyjokr.com/"
   },
   "source_policy_revisions": {
-    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29"
+    "manual-facts-www-patreon-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-curseforge-com": "manual-reviewed-public-facts-2026-12-29",
+    "manual-facts-www-tyjokr-com": "manual-reviewed-public-facts-2026-12-29"
   },
   "entities": [
+    {
+      "id": "curseforge:sims4:project:1086095",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "TS2 Turn-Ons"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Pregnancy Weight Gain"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Parenting & Discipline Extended"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Assertive & Passive Romance Styles + Dynamic WooHoo"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "WooHoo Walks"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Automatic Beard Shadows"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Romance Success Tweaks"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Tidy Pie Menu"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Jealousy Reactions & Fixes"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Deeper Social Autonomy"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Social Variety"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Tribes"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Automatic Body Hair"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Deeper Friendship"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "More Romance Styles"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Interests"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Avoid Me"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Autonomous Wants"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746",
+      "game_id": "sims4",
+      "kind": "mod",
+      "name": "Refreshed Moodlet Panel"
+    },
     {
       "id": "patreon:post:174782864",
       "game_id": "sims4",
@@ -19,6 +137,500 @@
     }
   ],
   "observations": [
+    {
+      "id": "curseforge:sims4:project:1086095:collection:1bf4cd533538edf00ba3",
+      "entity_id": "curseforge:sims4:project:1086095",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/ts2-turn-ons\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Updates attraction questions and regional/service-Sim recognition, corrects several hair preference checks and penalties. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1086095:collection:730b3c511d074af770a8",
+      "entity_id": "curseforge:sims4:project:1086095",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/ts2-turn-ons",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1086095\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1086095. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397:collection:03c118f4a3bb1d78b757",
+      "entity_id": "curseforge:sims4:project:1103397",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/pregnancy-weight-gain\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects tuning; weight gain amounts unchanged. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1103397:collection:96650f3cbb65aa87104f",
+      "entity_id": "curseforge:sims4:project:1103397",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/pregnancy-weight-gain",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1103397\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1103397. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330:collection:4ac45692ca49d0a5a927",
+      "entity_id": "curseforge:sims4:project:1105330",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/parenting-discipline-extended\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects eligibility for homework and toy cleanup interactions. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1105330:collection:d7d211f96c9fa937d977",
+      "entity_id": "curseforge:sims4:project:1105330",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/parenting-discipline-extended",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1105330\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1105330. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955:collection:79420f8499c62bd034d2",
+      "entity_id": "curseforge:sims4:project:1108955",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/assertive-passive-romance-styles\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Restores missing Take Charge options with Passive Turn-On partners. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1108955:collection:a43923593cfd51853470",
+      "entity_id": "curseforge:sims4:project:1108955",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/assertive-passive-romance-styles",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1108955\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1108955. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574:collection:6dfeff4dff2a2ccb86ac",
+      "entity_id": "curseforge:sims4:project:1111574",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/woohoo-walks",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1111574\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1111574. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1111574:collection:bca439b3dfbf9bcf814c",
+      "entity_id": "curseforge:sims4:project:1111574",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/woohoo-walks\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects compatibility with Assertive & Passive preferences and removes obsolete telescope reference. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269:collection:a032cb521630c7cdbdd6",
+      "entity_id": "curseforge:sims4:project:1112269",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/automatic-beard-shadows\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: German and other translations corrected; unnecessary moodlet sounds removed in Birthmark version. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1112269:collection:d1771335dfe630f3d173",
+      "entity_id": "curseforge:sims4:project:1112269",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/automatic-beard-shadows",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1112269\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1112269. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800:collection:587318a73e169d29f9bc",
+      "entity_id": "curseforge:sims4:project:1115800",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/romance-success-tweaks\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects erroneous hygiene penalties for overlapping preferences. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1115800:collection:b112d8b1e96b52b0be3c",
+      "entity_id": "curseforge:sims4:project:1115800",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/romance-success-tweaks",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1115800\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1115800. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553:collection:613170896eccd74a21b1",
+      "entity_id": "curseforge:sims4:project:1118553",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/tidy-pie-menu\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects disabled Natural Living interaction display. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1118553:collection:a1f11a1095b8be378984",
+      "entity_id": "curseforge:sims4:project:1118553",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/tidy-pie-menu",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1118553\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1118553. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690:collection:1dc6d7b0f70bfb822599",
+      "entity_id": "curseforge:sims4:project:1174690",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/jealousy-reactions",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1174690\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1174690. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1174690:collection:2d782e3fef6221a4208a",
+      "entity_id": "curseforge:sims4:project:1174690",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/jealousy-reactions\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects friendship penalties after rejected advances, consecutive witnessed romance, Carefree recognition and unintended Hilarious multiplier. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413:collection:48ddfb47e3b5fd5a416a",
+      "entity_id": "curseforge:sims4:project:1260413",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/deeper-social-autonomy",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1260413\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1260413. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1260413:collection:c31f551846e8704adcae",
+      "entity_id": "curseforge:sims4:project:1260413",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/deeper-social-autonomy\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Fixes post-loss Mean and untargeted Mischief autonomy and removes obsolete/duplicate tuning. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071:collection:1a84b962ee9120fc5890",
+      "entity_id": "curseforge:sims4:project:1264071",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/social-variety\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Fixes hair turn-offs incorrectly suppressing supportive facial/body hair interactions. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1264071:collection:67401ab782967156146f",
+      "entity_id": "curseforge:sims4:project:1264071",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/social-variety",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1264071\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1264071. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831:collection:400a4a6f31155ee96f8e",
+      "entity_id": "curseforge:sims4:project:1294831",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/tribes\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Preserves manual tribe selection and corrects selection, renunciation, preference and Lovestruck/TS2 Turn-Ons compatibility. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1294831:collection:dc675d517e0e1e8f0fe2",
+      "entity_id": "curseforge:sims4:project:1294831",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/tribes",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1294831\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1294831. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516:collection:5f650df8560cd232ec4c",
+      "entity_id": "curseforge:sims4:project:1301516",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/automatic-body-hair\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Prevents multiple assigned body hair colors and application to excluded occult forms. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1301516:collection:6e1f6eb376b0d992349f",
+      "entity_id": "curseforge:sims4:project:1301516",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/automatic-body-hair",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1301516\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1301516. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663:collection:8dcb782eb090e5fe40f1",
+      "entity_id": "curseforge:sims4:project:1357663",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/deeper-friendship",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1357663\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1357663. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1357663:collection:e58b3a179def04b803c0",
+      "entity_id": "curseforge:sims4:project:1357663",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/deeper-friendship\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Corrects friendship cooldowns between children and older Sims, clarifies child Charisma notifications. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447:collection:21ee3dcf568b68758025",
+      "entity_id": "curseforge:sims4:project:1422447",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/more-romance-styles\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Improved compatibility with Relationship Satisfaction Tweaks; accounts for partner preferences for autonomous romance and satisfaction. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1422447:collection:8f8e4e285cb31c477bb5",
+      "entity_id": "curseforge:sims4:project:1422447",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/more-romance-styles",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1422447\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1422447. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306:collection:354fee92803c35fbb12b",
+      "entity_id": "curseforge:sims4:project:1465306",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/interests\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Restores Health interest boost for Active Sims. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1465306:collection:5b5c364ee85776f9dbf7",
+      "entity_id": "curseforge:sims4:project:1465306",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/interests",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1465306\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1465306. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418:collection:1a27962340efbc1f9a7e",
+      "entity_id": "curseforge:sims4:project:1471418",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/avoid-me",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1471418\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1471418. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1471418:collection:491ca91738c5887036a0",
+      "entity_id": "curseforge:sims4:project:1471418",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/avoid-me\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Keeps snowball, mud and water-balloon fights from interfering with Mischief avoidance. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100:collection:6f3b1d1468b065ffd5e1",
+      "entity_id": "curseforge:sims4:project:1630100",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/autonomous-wants",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1630100\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1630100. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1630100:collection:bf0d6392ef02dd4f45b5",
+      "entity_id": "curseforge:sims4:project:1630100",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Behavior, autonomy & gameplay\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/autonomous-wants\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Stops disruptive autonomous prompt actions and mail voting that could fulfill a want without casting a vote. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746:collection:c1c0fcb55f3ca4be9a43",
+      "entity_id": "curseforge:sims4:project:1672746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/sims4/mods/refreshed-moodlet-panel",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1672746\",\"license\":\"All Rights Reserved\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_rating\":null,\"release_date\":\"2026-12-29\",\"review_count\":null,\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public CurseForge project identity; author tyjokr, project ID 1672746. Latest file/version not independently verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:sims4:project:1672746:collection:c23b2e507c005679acab",
+      "entity_id": "curseforge:sims4:project:1672746",
+      "source_id": "manual-facts-www-tyjokr-com",
+      "source_url": "https://www.tyjokr.com/updates",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Appearance & user interface\",\"completeness\":\"partial\",\"creator_reported_game_version\":\"1.130.87\",\"creator_status_source\":\"https://www.tyjokr.com/\",\"mod_version\":\"unverified\",\"observed_at\":\"2026-12-30\",\"public_file_availability\":\"unverified\",\"public_project_url\":\"https://www.curseforge.com/sims4/mods/refreshed-moodlet-panel\",\"release_date\":\"2026-12-29\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Creator Dec29 public changelog: Moodlet Panel Options follow game interface text colors. Creator site global status1.130.87; no package-specific build test or numeric version verified.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "patreon:post:174782864:collection:7f72e4b95e76b9eb5c0f",
       "entity_id": "patreon:post:174782864",

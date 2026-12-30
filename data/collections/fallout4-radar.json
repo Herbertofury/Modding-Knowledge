@@ -12,6 +12,12 @@
   },
   "entities": [
     {
+      "id": "nexus:fallout4:mod:102435",
+      "game_id": "fallout4",
+      "kind": "mod",
+      "name": "Faster Decompression"
+    },
+    {
       "id": "nexus:fallout4:mod:111985",
       "game_id": "fallout4",
       "kind": "mod",
@@ -43,6 +49,19 @@
     }
   ],
   "observations": [
+    {
+      "id": "nexus:fallout4:mod:102435:collection:b6ad6fb8822394bcfbed",
+      "entity_id": "nexus:fallout4:mod:102435",
+      "source_id": "manual-facts-www-nexusmods-com",
+      "source_url": "https://www.nexusmods.com/fallout4/mods/102435",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Performance & loading\",\"compatibility\":\"Author OG/AE/VR and Fallout London; exact tested build unverified\",\"completeness\":\"partial\",\"license\":\"GPL-3.0 source only\",\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-30\",\"release_date\":\"2026-12-26\",\"repository\":\"https://github.com/1001Bits/FastDecompress\",\"source_scope\":\"Individually reviewed public author/distributor factual evidence; no private profile, asset copying, or independent game-tested conclusion.\",\"summary\":\"Public Dec26 13:52 site time: fixes startup black screen freeze from streaming decoder and occasional stalls on small compressed chunks. Author supports OG/AE/VR and Fallout London; F4SE or F4SEVR. Earlier1.4 changelog explicitly1.11.240; older Addictol<1.7.1 needs bLibDeflate=false per author; Faster Archives compatible reported. Baseline logging optional. No comparative benchmark or game test.\"}",
+      "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
     {
       "id": "nexus:fallout4:mod:111985:collection:c80ef07454ca56cb294d",
       "entity_id": "nexus:fallout4:mod:111985",
