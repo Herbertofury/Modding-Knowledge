@@ -30,6 +30,12 @@
       "name": "Aether Addon: Protect Your Moa"
     },
     {
+      "id": "curseforge:minecraft-java:project:1035901",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Caves Delight"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1073197",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -46,6 +52,24 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Adaptive Optimization"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1149554",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alexs Caves: Fallout Edition"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1170233",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Caves Better Combat"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1171602",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alshanex's Familiars"
     },
     {
       "id": "curseforge:minecraft-java:project:1194669",
@@ -114,6 +138,18 @@
       "name": "AE2-Ftbquest-Detector"
     },
     {
+      "id": "curseforge:minecraft-java:project:1424576",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Animal Brush"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1484768",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Mobs Delight"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1534642",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -126,10 +162,46 @@
       "name": "AE2 Buddycards"
     },
     {
+      "id": "curseforge:minecraft-java:project:1562614",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Anime angel by Anoosh"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1570919",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Anime bride"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1611566",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "[AMT] | Alex's Mobs: Tweaks"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1615912",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "AE2 Crafting Priority"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Mobs Continued"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Caves Continued"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1717297",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alice's Wonderland"
     },
     {
       "id": "curseforge:minecraft-java:project:223796",
@@ -162,6 +234,12 @@
       "name": "Advanced Rocketry"
     },
     {
+      "id": "curseforge:minecraft-java:project:243363",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "[ANGRY PIXEL] The Betweenlands"
+    },
+    {
       "id": "curseforge:minecraft-java:project:250577",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -180,6 +258,12 @@
       "name": "The Aether"
     },
     {
+      "id": "curseforge:minecraft-java:project:261199",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Animania Base"
+    },
+    {
       "id": "curseforge:minecraft-java:project:304024",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -190,6 +274,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Advent of Ascension (Nevermine)"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:313970",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Apotheosis"
     },
     {
       "id": "curseforge:minecraft-java:project:318602",
@@ -204,6 +294,12 @@
       "name": "AdventureZ"
     },
     {
+      "id": "curseforge:minecraft-java:project:426558",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Mobs"
+    },
+    {
       "id": "curseforge:minecraft-java:project:431725",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -214,6 +310,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "AbyssalCraft"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:556448",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Delight"
     },
     {
       "id": "curseforge:minecraft-java:project:609977",
@@ -228,6 +330,12 @@
       "name": "Aardvark's Better Bovines"
     },
     {
+      "id": "curseforge:minecraft-java:project:633823",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Almost Unified"
+    },
+    {
       "id": "curseforge:minecraft-java:project:635042",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -238,6 +346,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Ad Astra: Giselle Addon"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:739795",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Animalistic"
     },
     {
       "id": "curseforge:minecraft-java:project:820300",
@@ -258,10 +372,34 @@
       "name": "Aether Addon: Enhanced Extinguishing"
     },
     {
+      "id": "curseforge:minecraft-java:project:886751",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Ancient Aether"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Amendments"
+    },
+    {
       "id": "curseforge:minecraft-java:project:916028",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Aether Addon: Emissivity"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:924854",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Caves"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:927064",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "All the Wizard Gear"
     },
     {
       "id": "curseforge:minecraft-java:project:938917",
@@ -286,6 +424,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "AAA Particles"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:990013",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Alex's Caves: Stuff & Torpedoes"
     }
   ],
   "observations": [
@@ -459,6 +603,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:1035901:collection:5449e42dd40c0e6eb81d",
+      "entity_id": "curseforge:minecraft-java:project:1035901",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-delight/files/6602388",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1035901\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.0.27-final\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-05-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6602388\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Exact 1.21.1 NeoForge and 1.20.1 Forge only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.27-final",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1035901:collection:87dd6b86c4bd7295a5ce",
+      "entity_id": "curseforge:minecraft-java:project:1035901",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-delight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact 1.21.1 NeoForge and 1.20.1 Forge only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1035901\",\"downloads\":3780223,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Farmer's Delight integration with food, kitchen furnishings and items.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1035901:collection:c2cef1abc197cd99f382",
+      "entity_id": "curseforge:minecraft-java:project:1035901",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-delight/files/7649611",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1035901\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.0.28\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-02-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"7649611\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Exact 1.21.1 NeoForge and 1.20.1 Forge only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.28",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1073197:collection:225450ea4c78dfd002fb",
       "entity_id": "curseforge:minecraft-java:project:1073197",
       "source_id": "manual-facts-www-curseforge-com",
@@ -585,6 +768,110 @@
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1149554:collection:b1e512808028ef62e4ac",
+      "entity_id": "curseforge:minecraft-java:project:1149554",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-fallout-edition",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Official counter 33971 last-week crawl; freshness limited. No runtime test.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1149554\",\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Alex's Caves themed world-generation addon with hostile wasteland biomes.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1149554:collection:f10b36ca5ecde1bbd6b1",
+      "entity_id": "curseforge:minecraft-java:project:1149554",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-fallout-edition/files/8537996",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1149554\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"alexscavesfallout-trenchesandstations.jar\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-07-30\",\"release_date_precision\":\"date-only\",\"release_id\":\"8537996\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Official counter 33971 last-week crawl; freshness limited. No runtime test.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "alexscavesfallout-trenchesandstations.jar",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1170233:collection:19e50b348db1c15074a4",
+      "entity_id": "curseforge:minecraft-java:project:1170233",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-better-combat/files/6045423",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1170233\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT License\",\"loaders\":[\"Forge\"],\"mod_version\":\"Initial Release (unversioned alexscavesbettercombat.jar)\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-01-02\",\"release_date_precision\":\"date-only\",\"release_id\":\"6045423\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. 1.20.1 release filename unversioned, official changelog Initial Release.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "Initial Release (unversioned alexscavesbettercombat.jar)",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1170233:collection:cc65a4f793a63193cc2b",
+      "entity_id": "curseforge:minecraft-java:project:1170233",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-better-combat",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"1.20.1 release filename unversioned, official changelog Initial Release.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1170233\",\"downloads\":1753721,\"environment\":\"Server\",\"license\":\"MIT License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Better Combat compatibility for in-game items.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1170233:collection:ff3c4496f01fe5552eb0",
+      "entity_id": "curseforge:minecraft-java:project:1170233",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-better-combat/files/8569172",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1170233\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT License\",\"loaders\":[\"Fabric\",\"NeoForge\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-08-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"8569172\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): Fabric, NeoForge. 1.20.1 release filename unversioned, official changelog Initial Release.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1171602:collection:40e4f6282f4325eb8d2d",
+      "entity_id": "curseforge:minecraft-java:project:1171602",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alshanexs-familiars",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Author labels Forge branch discontinued but later official Forge file exists.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1171602\",\"downloads\":6525031,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Iron's Spells 'n Spellbooks addon adds tameable spell-casting familiars via Familiarslib.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1171602:collection:e5cdc4f8408f5913c75d",
+      "entity_id": "curseforge:minecraft-java:project:1171602",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alshanexs-familiars/files/9681347",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1171602\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"5.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-18\",\"release_date_precision\":\"date-only\",\"release_id\":\"9681347\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Author labels Forge branch discontinued but later official Forge file exists.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1171602:collection:e7b0b70b19e0e7214c18",
+      "entity_id": "curseforge:minecraft-java:project:1171602",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alshanexs-familiars/files/9762602",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1171602\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"4.1.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-22\",\"release_date_precision\":\"date-only\",\"release_id\":\"9762602\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Author labels Forge branch discontinued but later official Forge file exists.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "4.1.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -927,6 +1214,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:1424576:collection:1275651c41ccabb9e171",
+      "entity_id": "curseforge:minecraft-java:project:1424576",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animal-brush/files/7437446",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1424576\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-01-09\",\"release_date_precision\":\"date-only\",\"release_id\":\"7437446\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Fabric 1.21.1 release listing lacks verified numeric file ID; held separately.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1424576:collection:6ca0dced5adb846250c5",
+      "entity_id": "curseforge:minecraft-java:project:1424576",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animal-brush",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Fabric 1.21.1 release listing lacks verified numeric file ID; held separately.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1424576\",\"downloads\":2762,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Rerolls animal appearances while retaining NBT data.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1424576:collection:a61cf4e81fbd53324e2b",
+      "entity_id": "curseforge:minecraft-java:project:1424576",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animal-brush/files/7437457",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1424576\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-01-09\",\"release_date_precision\":\"date-only\",\"release_id\":\"7437457\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Fabric 1.21.1 release listing lacks verified numeric file ID; held separately.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1424576:collection:c639d349bf60335d11da",
+      "entity_id": "curseforge:minecraft-java:project:1424576",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animal-brush/files/7437433",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2, 1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1424576\",\"game_versions\":[\"1.20.6\",\"1.20.5\",\"1.20.4\",\"1.20.3\",\"1.20.2\",\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Fabric\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-01-09\",\"release_date_precision\":\"date-only\",\"release_id\":\"7437433\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2, 1.20.1; loader(s): Fabric. Fabric 1.21.1 release listing lacks verified numeric file ID; held separately.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.6, 1.20.5, 1.20.4, 1.20.3, 1.20.2, 1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1484768:collection:2a06cfe31b2ea606500e",
+      "entity_id": "curseforge:minecraft-java:project:1484768",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-delight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Distinct from Alex's Delight.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1484768\",\"downloads\":860800,\"environment\":\"Client & Server\",\"license\":\"LGPL-3.0\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Compatibility between Alex's Mobs and Farmer's Delight.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1484768:collection:d2338f2fccf67c139cd0",
+      "entity_id": "curseforge:minecraft-java:project:1484768",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-delight/files/8847896",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1484768\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.1.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-09-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"8847896\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Distinct from Alex's Delight.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1534642:collection:4c026feac6ba68443b3e",
       "entity_id": "curseforge:minecraft-java:project:1534642",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1005,6 +1370,110 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:1562614:collection:26a678a1ad6d7e6c553a",
+      "entity_id": "curseforge:minecraft-java:project:1562614",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-angel-by-anoosh/files/8191172",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1562614\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-06-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"8191172\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Display version 2.0.0 conflicts with raw filename 1.0.0; record official display only, embedded version unverified.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1562614:collection:3e0b4e0b6255888d86e5",
+      "entity_id": "curseforge:minecraft-java:project:1562614",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-angel-by-anoosh/files/8191176",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1562614\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-06-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"8191176\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Display version 2.0.0 conflicts with raw filename 1.0.0; record official display only, embedded version unverified.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1562614:collection:a371818499f2eb23a1d2",
+      "entity_id": "curseforge:minecraft-java:project:1562614",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-angel-by-anoosh",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Display version 2.0.0 conflicts with raw filename 1.0.0; record official display only, embedded version unverified.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1562614\",\"downloads\":11656,\"environment\":\"Client & Server\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Tameable celestial mob with normal and flame variants; GeckoLib required.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1570919:collection:0d7eea05e39012a3e0fa",
+      "entity_id": "curseforge:minecraft-java:project:1570919",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-bride/files/8226358",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1570919\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-06-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"8226358\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Public project metadata, no runtime verification.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1570919:collection:20e6750da68e605a96bd",
+      "entity_id": "curseforge:minecraft-java:project:1570919",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-bride/files/8226357",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1570919\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-06-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"8226357\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Public project metadata, no runtime verification.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1570919:collection:d2a4cfe31c9fb342d22d",
+      "entity_id": "curseforge:minecraft-java:project:1570919",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/anime-bride",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Public project metadata, no runtime verification.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1570919\",\"downloads\":21420,\"environment\":\"Not Set\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Cherry Grove companion mob with baking and dancing; GeckoLib required.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1611566:collection:23066d164f0637112158",
+      "entity_id": "curseforge:minecraft-java:project:1611566",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amt",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"No independent performance proof; exact multi-loader file.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1611566\",\"downloads\":485362,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Maintainer describes performance fixes for Alex's Mobs and Citadel.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1611566:collection:5e454e069b87d2f02131",
+      "entity_id": "curseforge:minecraft-java:project:1611566",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amt/files/10373998",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.1, 1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1611566\",\"game_versions\":[\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.1\",\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"Forge\",\"Fabric\",\"NeoForge\"],\"mod_version\":\"1.3.12\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-17\",\"release_date_precision\":\"date-only\",\"release_id\":\"10373998\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.1, 1.20.1; loader(s): Forge, Fabric, NeoForge. No independent performance proof; exact multi-loader file.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.1, 1.20.1",
+      "mod_version": "1.3.12",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1615912:collection:37518497c0e3a34bce73",
       "entity_id": "curseforge:minecraft-java:project:1615912",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1050,6 +1519,253 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/ae2-crafting-priority",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Eighteen list entries checked; exact selected files.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1615912\",\"environment\":\"Client & Server\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Per-job priorities for autocrafting.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:1e2052bccafc4460faaa",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9491012",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9491012\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2, 26.1.1, 26.1; loader(s): NeoForge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:278b4f1f197dc45d5400",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9491034",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9491034\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): Forge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:7b283bf6542888cc751d",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9491037",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9491037\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): NeoForge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:8b02550c541457719c74",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/8856190",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.1.12\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-09-11\",\"release_date_precision\":\"date-only\",\"release_id\":\"8856190\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): Forge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.1.12",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:977ceba10937c3c081a9",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9491016",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Fabric\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9491016\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2, 26.1.1, 26.1; loader(s): Fabric. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:cb24d453aa9243e3f051",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9491008",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2, 26.1.1, 26.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9491008\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2, 26.1.1, 26.1; loader(s): Forge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2, 26.1.1, 26.1",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:d67b27fa05c37b168e8a",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9490821",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Fabric\"],\"mod_version\":\"2.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-11-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"9490821\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): Fabric. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "2.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:dbf4d5e28a789ae4959d",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/9256253",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"1.21.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"2.2.4\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256253\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.2.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:e83f3afea4f38d20369c",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"downloads\":343253,\"environment\":\"Client & Server\",\"license\":\"LGPL-3.0\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Unofficial continuation porting animals and monsters, animations, behavior and items.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1635121:collection:f59969cf7a5f8b43781a",
+      "entity_id": "curseforge:minecraft-java:project:1635121",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs-continued/files/8906992",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1635121\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.2.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-09-17\",\"release_date_precision\":\"date-only\",\"release_id\":\"8906992\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Distinct continuation, no automatic alias to original. 26.x selected exact; 1.21.1 and 1.20.1 files historical verified only, latest older-build coverage unresolved.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:19d686488dd8040667b7",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/9256336",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.1.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256336\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): Forge. Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:8fb2c84fcbe0ac40bd70",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"downloads\":208231,\"environment\":\"Client & Server\",\"license\":\"LGPL-3.0\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Third-party port of original cave biome mod to newer builds and loaders.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:bc66627ec60cf9cd4dd6",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/9256347",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.1.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256347\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): NeoForge. Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:c4e1238e30e3052dd3a3",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/9256333",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Fabric\"],\"mod_version\":\"1.1.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256333\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): Fabric. Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:c63f4613063fe4b824c8",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/9256338",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"game_versions\":[\"26.1.2\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.1.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256338\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): NeoForge. Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1645389:collection:f7560414e3ecd03826bf",
+      "entity_id": "curseforge:minecraft-java:project:1645389",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-continued/files/9256107",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1645389\",\"game_versions\":[\"26.3\"],\"license\":\"LGPL-3.0\",\"loaders\":[\"Fabric\"],\"mod_version\":\"1.1.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"9256107\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): Fabric. Distinct project; 26.3 and 26.1.2 exact. Latest 1.21.1 and 1.20.1 exact file IDs unverified; held. No 26.4/26.4.1 listed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "1.1.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1717297:collection:10d7d8d84addd7e8d6b0",
+      "entity_id": "curseforge:minecraft-java:project:1717297",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alices-wonderland/files/9005892",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1717297\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-09-29\",\"release_date_precision\":\"date-only\",\"release_id\":\"9005892\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. 1.21.1 display filename only; no inferred semantic version.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1717297:collection:4e04ce59076c8913ab54",
+      "entity_id": "curseforge:minecraft-java:project:1717297",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alices-wonderland/files/9029765",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1717297\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"gamefantoms-alice-in-wonderland-1.21.1.jar\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-01\",\"release_date_precision\":\"date-only\",\"release_id\":\"9029765\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): Forge. 1.21.1 display filename only; no inferred semantic version.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "gamefantoms-alice-in-wonderland-1.21.1.jar",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1717297:collection:77d62d708f6c74c63644",
+      "entity_id": "curseforge:minecraft-java:project:1717297",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alices-wonderland",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"1.21.1 display filename only; no inferred semantic version.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1717297\",\"downloads\":355,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Animated Wonderland characters, furniture, dialogue and recipes.\"}",
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -1226,6 +1942,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:243363:collection:415a48c77b5d13bf0f24",
+      "entity_id": "curseforge:minecraft-java:project:243363",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/angry-pixel-the-betweenlands-mod",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Yesterday counter 27397869 not refreshed; legacy 1.12.2, 1.10.2 and 1.7.10 Forge only, target hold.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"243363\",\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Dark alternate dimension.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:250577:collection:041b3bdc7da7679ea496",
       "entity_id": "curseforge:minecraft-java:project:250577",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1343,6 +2072,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:261199:collection:1f38601400dbb99d01de",
+      "entity_id": "curseforge:minecraft-java:project:261199",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animania",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Old Forge 1.10.x–1.12.x only; no matching target files; project-only hold.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"261199\",\"downloads\":12476717,\"environment\":\"Not Set\",\"license\":\"LGPLv3\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Reworks passive animals with breeds, genders, behavior and species.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:304024:collection:5c5821b49120cc9a420d",
       "entity_id": "curseforge:minecraft-java:project:304024",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1391,6 +2133,58 @@
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:313970:collection:2b912c40677b45846d82",
+      "entity_id": "curseforge:minecraft-java:project:313970",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/6461960",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"313970\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"7.4.8\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-04-25\",\"release_date_precision\":\"date-only\",\"release_id\":\"6461960\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge, NeoForge. Separate enchantment, spawner and attribute projects are not merged.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "7.4.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:313970:collection:2fc4b029d11d7d4121fe",
+      "entity_id": "curseforge:minecraft-java:project:313970",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/10479740",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"313970\",\"game_versions\":[\"26.1.2\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"26.1.2-9.2.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-20\",\"release_date_precision\":\"date-only\",\"release_id\":\"10479740\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): NeoForge. Separate enchantment, spawner and attribute projects are not merged.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "26.1.2-9.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:313970:collection:53b9b25201a734f47bc0",
+      "entity_id": "curseforge:minecraft-java:project:313970",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Separate enchantment, spawner and attribute projects are not merged.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"313970\",\"downloads\":141066524,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"RPG progression through affixes, rarities, gems, sockets and world tiers.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:313970:collection:741137aca08729d315eb",
+      "entity_id": "curseforge:minecraft-java:project:313970",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/apotheosis/files/10463756",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"313970\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.21.1-8.9.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-20\",\"release_date_precision\":\"date-only\",\"release_id\":\"10463756\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Separate enchantment, spawner and attribute projects are not merged.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-8.9.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1486,6 +2280,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:426558:collection:bfb08aa0f13e4f29a23a",
+      "entity_id": "curseforge:minecraft-java:project:426558",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs/files/5698791",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"426558\",\"game_versions\":[\"1.20.1\"],\"license\":\"LGPLv3\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"1.22.9\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-09-06\",\"release_date_precision\":\"date-only\",\"release_id\":\"5698791\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge, NeoForge. No inferred compatibility beyond files.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.22.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:426558:collection:cd24b52451ea0d491b7e",
+      "entity_id": "curseforge:minecraft-java:project:426558",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-mobs",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"No inferred compatibility beyond files.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"426558\",\"downloads\":164238944,\"environment\":\"Not Set\",\"license\":\"LGPLv3\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds many mobs to Minecraft.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:431725:collection:383bc40ea64e31a10f29",
       "entity_id": "curseforge:minecraft-java:project:431725",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1538,6 +2358,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:556448:collection:347f1dac05e26eb7f59b",
+      "entity_id": "curseforge:minecraft-java:project:556448",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-delight/files/5028450",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"556448\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.5\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-01-13\",\"release_date_precision\":\"date-only\",\"release_id\":\"5028450\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Verified exact listed files.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:556448:collection:7170ed0352ecbeea7650",
+      "entity_id": "curseforge:minecraft-java:project:556448",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-delight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Verified exact listed files.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"556448\",\"downloads\":50562057,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Food and crafting compatibility addon between Alex's Mobs and Farmer's Delight.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:556448:collection:e8b54efa50fae8931b42",
+      "entity_id": "curseforge:minecraft-java:project:556448",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-delight/files/7612806",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"556448\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-02-12\",\"release_date_precision\":\"date-only\",\"release_id\":\"7612806\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Verified exact listed files.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:609977:collection:d4fc9cf73dd5f5811fe2",
       "entity_id": "curseforge:minecraft-java:project:609977",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1586,6 +2445,71 @@
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:633823:collection:3241489a55d732a11e33",
+      "entity_id": "curseforge:minecraft-java:project:633823",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/almostunified",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"1.20.1 beta only visible fallback; Dec release confirmed by exact file pages.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"633823\",\"downloads\":76123277,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Consolidates duplicate resources by tag and priority for recipes and loot.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:633823:collection:49a11c2aad6b782dc034",
+      "entity_id": "curseforge:minecraft-java:project:633823",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/almostunified/files/7430993",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"633823\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"0.11.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-01-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"7430993\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.20.1; loader(s): Forge, NeoForge. 1.20.1 beta only visible fallback; Dec release confirmed by exact file pages.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.11.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:633823:collection:4b418b1f471c7e75b75d",
+      "entity_id": "curseforge:minecraft-java:project:633823",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/almostunified/files/10655830",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"633823\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Fabric\"],\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"10655830\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): Fabric. 1.20.1 beta only visible fallback; Dec release confirmed by exact file pages.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:633823:collection:e3ab12609d3e54756596",
+      "entity_id": "curseforge:minecraft-java:project:633823",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/almostunified/files/10655828",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"633823\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.5.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"10655828\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. 1.20.1 beta only visible fallback; Dec release confirmed by exact file pages.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.5.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:633823:collection:f55d8ebffb1368fd851e",
+      "entity_id": "curseforge:minecraft-java:project:633823",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/almostunified/files/7430992",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"633823\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Fabric\"],\"mod_version\":\"0.11.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-01-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"7430992\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.20.1; loader(s): Fabric. 1.20.1 beta only visible fallback; Dec release confirmed by exact file pages.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.11.0",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -1720,6 +2644,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:739795:collection:562453dbec57b10bb1e7",
+      "entity_id": "curseforge:minecraft-java:project:739795",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animalistic/files/8883886",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"739795\",\"game_versions\":[\"26.1.2\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.3.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-09-15\",\"release_date_precision\":\"date-only\",\"release_id\":\"8883886\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): NeoForge. Exact selected files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "1.3.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:739795:collection:6a89abd9a4602abfbe80",
+      "entity_id": "curseforge:minecraft-java:project:739795",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animalistic/files/5027175",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"739795\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.2.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-01-12\",\"release_date_precision\":\"date-only\",\"release_id\":\"5027175\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Exact selected files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:739795:collection:6e57c8f5cd9398d53dc6",
+      "entity_id": "curseforge:minecraft-java:project:739795",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/animalistic",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact selected files only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"739795\",\"downloads\":876661,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds tameable, rideable and summonable animals.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:820300:collection:1795c5a3493a102363b5",
       "entity_id": "curseforge:minecraft-java:project:820300",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1837,6 +2800,123 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:886751:collection:2243a84d3c959e7da3e9",
+      "entity_id": "curseforge:minecraft-java:project:886751",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ancient-aether/files/6400544",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"886751\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"0.9.10\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-04-08\",\"release_date_precision\":\"date-only\",\"release_id\":\"6400544\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.20.1; loader(s): Forge, NeoForge. 3-day cached counter 3037708 not refreshed; latest visible 1.20.1 beta fallback.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "0.9.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:886751:collection:966d5432c8abbba49fdf",
+      "entity_id": "curseforge:minecraft-java:project:886751",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ancient-aether",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"3-day cached counter 3037708 not refreshed; latest visible 1.20.1 beta fallback.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"886751\",\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Aether expansion addon and world generation.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:1e0b2265be979aa3d0b5",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/10672951",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"26.1.2\"],\"license\":\"Custom License\",\"loaders\":[\"Fabric\"],\"mod_version\":\"3.1.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"10672951\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): Fabric. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:6ea2c7e8f76c1aac30dc",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/8657395",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"Fabric\"],\"mod_version\":\"2.2.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-08-15\",\"release_date_precision\":\"date-only\",\"release_id\":\"8657395\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Fabric. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.2.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:b1a3fb61140a2635760d",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/10672066",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"Fabric\"],\"mod_version\":\"2.3.8\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"10672066\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): Fabric. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.3.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:c40b6244cbb73ce4dbba",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"No inferred compatibility.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"downloads\":111184941,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Configurable vanilla block usability and visual changes.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:e394f9f94a37b299b7ca",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/10672067",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"2.3.8\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"10672067\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.3.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:e3d02bf8c6c09a8adf76",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/10672952",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.1.2\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"26.1.2\"],\"license\":\"Custom License\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"3.1.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"10672952\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.1.2; loader(s): NeoForge. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.1.2",
+      "mod_version": "3.1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:896746:collection:fab01a2e4ac72aa49da9",
+      "entity_id": "curseforge:minecraft-java:project:896746",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/amendments/files/8657397",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"896746\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"Forge\"],\"mod_version\":\"2.2.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-08-15\",\"release_date_precision\":\"date-only\",\"release_id\":\"8657397\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. No inferred compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.2.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:916028:collection:62a9a7e3c818e327d24b",
       "entity_id": "curseforge:minecraft-java:project:916028",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1885,6 +2965,84 @@
       "observed_unix": 1798675200,
       "applicable_build": "1.21.1",
       "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:924854:collection:269ae49d2348928ba5f0",
+      "entity_id": "curseforge:minecraft-java:project:924854",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves/files/5848216",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"924854\",\"game_versions\":[\"1.20.1\"],\"license\":\"GPL-3.0\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"2.0.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-10-26\",\"release_date_precision\":\"date-only\",\"release_id\":\"5848216\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge, NeoForge. Original 1.20.1 only, requires Citadel.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:924854:collection:d5cc3cfb5a3257d85a62",
+      "entity_id": "curseforge:minecraft-java:project:924854",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Original 1.20.1 only, requires Citadel.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"924854\",\"downloads\":37228798,\"environment\":\"Not Set\",\"license\":\"GPL-3.0\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Six rare underground biomes with unique mobs, resources and mechanics.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:927064:collection:2f68bd1678038747efe2",
+      "entity_id": "curseforge:minecraft-java:project:927064",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear/files/7564320",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"927064\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.1.12\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-02-02\",\"release_date_precision\":\"date-only\",\"release_id\":\"7564320\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Older multi-loader file also retained for explicit NeoForge 1.20.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.12",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:927064:collection:6139643295b91a5c2e79",
+      "entity_id": "curseforge:minecraft-java:project:927064",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear/files/8618227",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"927064\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"NeoForge\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-08-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"8618227\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): NeoForge. Older multi-loader file also retained for explicit NeoForge 1.20.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:927064:collection:89eb1ba2954f39d6d4a1",
+      "entity_id": "curseforge:minecraft-java:project:927064",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Older multi-loader file also retained for explicit NeoForge 1.20.1.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"927064\",\"downloads\":18397685,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"ATM9 compatibility for Iron's Spells 'n Spellbooks late-game armor.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:927064:collection:990ceeb77a7684d0b57e",
+      "entity_id": "curseforge:minecraft-java:project:927064",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-the-wizard-gear/files/5480567",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"927064\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\",\"NeoForge\"],\"mod_version\":\"1.1.4\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-06-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"5480567\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge, NeoForge. Older multi-loader file also retained for explicit NeoForge 1.20.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.1.4",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -2106,6 +3264,32 @@
       "observed_unix": 1798675200,
       "applicable_build": "1.21.1",
       "mod_version": "2.3.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:990013:collection:0695ffdca7bb420b7775",
+      "entity_id": "curseforge:minecraft-java:project:990013",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-torpedoes/files/8687886",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"990013\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"Forge\"],\"mod_version\":\"1.0.5\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-08-19\",\"release_date_precision\":\"date-only\",\"release_id\":\"8687886\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): Forge. Official public file facts only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:990013:collection:0f479cf2a240ffcbe358",
+      "entity_id": "curseforge:minecraft-java:project:990013",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alexs-caves-torpedoes",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Official public file facts only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"990013\",\"downloads\":4282284,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Fictional Minecraft expansion adding equipment and items to Alex's Caves.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     }
