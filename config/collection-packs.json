@@ -204,7 +204,7 @@
       "games": [
         "minecraft-java"
       ],
-      "sha256_lf": "0676ee404d2f7f9363f3147f8269527a4d1eeb7b4925a483749775d0065b9e6a",
+      "sha256_lf": "c17c50eb9e094211c42f1eff546239d1f35ab8e7cab0b79b48286f346e9259c1",
       "sources": {
         "manual-facts-www-curseforge-com": {
           "allow_publish": true,
