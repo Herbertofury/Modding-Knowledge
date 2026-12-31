@@ -2810,6 +2810,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:twkfQtEc:collection:52ba0b6d51ba316ab3b9",
+      "entity_id": "modrinth:project:twkfQtEc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gBioZPTS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mod library / compatibility\",\"caveat\":\"Exact listed stable Fabric and NeoForge 1.21.1 only; no independent game test or compatibility extrapolation.\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-LGPL-with-additional-dependency-clause\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.21.1-3.9.14\",\"modrinth_project_id\":\"twkfQtEc\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/moonlight/version/gBioZPTS\",\"release_date\":\"2026-12-30T23:51:28.936733Z\",\"release_date_precision\":\"exact UTC\",\"release_id\":\"gBioZPTS\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Moonlight Lib 1.21.1-3.9.14 reverts a breaking change in the wood type registry and uses improved icons for converted configuration screens.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-3.9.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:twkfQtEc:collection:620de04bc03c95faa7c5",
+      "entity_id": "modrinth:project:twkfQtEc",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/jqRgOmqq",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mod library / compatibility\",\"caveat\":\"Exact listed stable Fabric and NeoForge 1.21.1 only; no independent game test or compatibility extrapolation.\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"LicenseRef-LGPL-with-additional-dependency-clause\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.21.1-3.9.14\",\"modrinth_project_id\":\"twkfQtEc\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/moonlight/version/jqRgOmqq\",\"release_date\":\"2026-12-30T23:51:25.438659Z\",\"release_date_precision\":\"exact UTC\",\"release_id\":\"jqRgOmqq\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Moonlight Lib 1.21.1-3.9.14 reverts a breaking change in the wood type registry and uses improved icons for converted configuration screens.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.21.1-3.9.14",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:twkfQtEc:collection:b434c3e8cfa229b49056",
       "entity_id": "modrinth:project:twkfQtEc",
       "source_id": "manual-facts-api-modrinth-com",
@@ -2819,6 +2845,19 @@
       "observed_unix": 1798567680,
       "applicable_build": "26.1.2",
       "mod_version": "26.1.2-4.4.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:twkfQtEc:collection:e8d94e4f9bd9acd8cb19",
+      "entity_id": "modrinth:project:twkfQtEc",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/moonlight",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"unverified\",\"category\":\"Mod library / compatibility\",\"caveat\":\"Exact listed stable Fabric and NeoForge 1.21.1 only; no independent game test or compatibility extrapolation.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":46000894,\"followers\":1350,\"license\":\"LicenseRef-LGPL-with-additional-dependency-clause\",\"mod_version\":\"unverified\",\"modrinth_project_id\":\"twkfQtEc\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"release_date\":\"2026-12-31\",\"release_date_precision\":\"project metadata observation\",\"repository\":\"https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Official approved project metadata. Moonlight Lib 1.21.1-3.9.14 reverts a breaking change in the wood type registry and uses improved icons for converted configuration screens.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
