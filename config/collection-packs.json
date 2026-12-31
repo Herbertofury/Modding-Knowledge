@@ -200,6 +200,24 @@
         }
       }
     },
+    "minecraft-java-historical-curseforge-reviewed.json": {
+      "games": [
+        "minecraft-java"
+      ],
+      "sha256_lf": "5af5d120b2df2a7c23b1d73c91f7d339004dbb3336fdfbd2001148dc38e32a4e",
+      "sources": {
+        "manual-facts-www-curseforge-com": {
+          "allow_publish": true,
+          "allow_retain": true,
+          "hosts": [
+            "www.curseforge.com"
+          ],
+          "policy_url": "https://www.curseforge.com/",
+          "revision": "manual-reviewed-public-facts-2026-12-29",
+          "scope": "Owner-reviewed manually authored factual observations and direct public source references only; no provider bulk extraction or private data"
+        }
+      }
+    },
     "minecraft-java-historical-github-reviewed.json": {
       "games": [
         "minecraft-java"
