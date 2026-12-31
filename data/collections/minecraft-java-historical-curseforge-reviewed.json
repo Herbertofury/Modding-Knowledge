@@ -18,6 +18,24 @@
       "name": "Additional Jewelry (RPG Series Plus)"
     },
     {
+      "id": "curseforge:minecraft-java:project:1016302",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Treasure Reforging"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016303",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Protect Your Moa"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1073197",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Villages"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1084104",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -34,6 +52,18 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "A Zoological Project"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1237218",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Overworld Ores"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1293492",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Age Of Wisdom: Golden Cows"
     },
     {
       "id": "curseforge:minecraft-java:project:1306061",
@@ -60,6 +90,24 @@
       "name": "ADV's Spell Arts - Iron's Spells Addon"
     },
     {
+      "id": "curseforge:minecraft-java:project:1341330",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Beyond Parity"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1373693",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aethersteel in the Aether"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1376501",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "AI Girlfriend"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1377642",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -84,10 +132,28 @@
       "name": "AE2 Crafting Priority"
     },
     {
+      "id": "curseforge:minecraft-java:project:223796",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Aether II"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:225635",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "AgriCraft"
+    },
+    {
       "id": "curseforge:minecraft-java:project:228404",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Actually Additions"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "AI Improvements: Performance Tuning"
     },
     {
       "id": "curseforge:minecraft-java:project:236542",
@@ -96,16 +162,40 @@
       "name": "Advanced Rocketry"
     },
     {
+      "id": "curseforge:minecraft-java:project:250577",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Akashic Tome"
+    },
+    {
       "id": "curseforge:minecraft-java:project:252714",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Advanced Solar Panels"
     },
     {
+      "id": "curseforge:minecraft-java:project:255308",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Aether"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:304024",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "AE2 Wireless Terminal Library"
+    },
+    {
       "id": "curseforge:minecraft-java:project:311054",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Advent of Ascension (Nevermine)"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:318602",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether: Lost Content Addon"
     },
     {
       "id": "curseforge:minecraft-java:project:390991",
@@ -126,6 +216,12 @@
       "name": "AbyssalCraft"
     },
     {
+      "id": "curseforge:minecraft-java:project:609977",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "AE2 Things [Forge]"
+    },
+    {
       "id": "curseforge:minecraft-java:project:628916",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -144,10 +240,46 @@
       "name": "Ad Astra: Giselle Addon"
     },
     {
+      "id": "curseforge:minecraft-java:project:820300",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aethersteel"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:867237",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Aether: Redux"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:884860",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Enhanced Extinguishing"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:916028",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Addon: Emissivity"
+    },
+    {
       "id": "curseforge:minecraft-java:project:938917",
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Accessories"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:939005",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "alex cave addon"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:961108",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Aether Delight (A Farmer's Delight Add-on)"
     },
     {
       "id": "curseforge:minecraft-java:project:979809",
@@ -219,6 +351,162 @@
       "observed_unix": 1798675200,
       "applicable_build": "1.21.1",
       "mod_version": "2.4.1+1.21.1-fabric",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016302:collection:01399890a1fcd6b6c976",
+      "entity_id": "curseforge:minecraft-java:project:1016302",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging/files/6244445",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016302\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-02-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"6244445\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Selected exact listed target files, download count cached Dec30 omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016302:collection:223d367e25d0beb162ea",
+      "entity_id": "curseforge:minecraft-java:project:1016302",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging/files/5759738",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016302\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-09-26\",\"release_date_precision\":\"date-only\",\"release_id\":\"5759738\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Selected exact listed target files, download count cached Dec30 omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016302:collection:2971b72ac2a10371aa3b",
+      "entity_id": "curseforge:minecraft-java:project:1016302",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging/files/6040710",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016302\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-12-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6040710\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Selected exact listed target files, download count cached Dec30 omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016302:collection:3d1e5525d2d7521dd02b",
+      "entity_id": "curseforge:minecraft-java:project:1016302",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-treasure-reforging",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Selected exact listed target files, download count cached Dec30 omitted.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016302\",\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Recycle dungeon treasure by smelting or smithing materials.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016303:collection:2a35ed8f97f034347171",
+      "entity_id": "curseforge:minecraft-java:project:1016303",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-protect-your-moa",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Selected exact listed files only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016303\",\"downloads\":11974786,\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds craftable Moa armor and chest equipment.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016303:collection:5c615c3833b8191d338b",
+      "entity_id": "curseforge:minecraft-java:project:1016303",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-protect-your-moa/files/5343207",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016303\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-05-14\",\"release_date_precision\":\"date-only\",\"release_id\":\"5343207\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016303:collection:8374e79c5a29decd9ee8",
+      "entity_id": "curseforge:minecraft-java:project:1016303",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-protect-your-moa/files/6040716",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016303\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-12-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6040716\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1016303:collection:eff4cf768683f5e20764",
+      "entity_id": "curseforge:minecraft-java:project:1016303",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-protect-your-moa/files/6244720",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1016303\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-02-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"6244720\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1073197:collection:225450ea4c78dfd002fb",
+      "entity_id": "curseforge:minecraft-java:project:1073197",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-villages/files/5895492",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1073197\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.8\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-11-11\",\"release_date_precision\":\"date-only\",\"release_id\":\"5895492\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.21.1; loader(s): fabric. Seven visible files checked; beta 1.21.1 Architectury API required; 1.20.1 Forge stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1073197:collection:5dbd04fe2eb05b4ccff9",
+      "entity_id": "curseforge:minecraft-java:project:1073197",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-villages",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Seven visible files checked; beta 1.21.1 Architectury API required; 1.20.1 Forge stable.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1073197\",\"downloads\":18800340,\"environment\":\"Not Set\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds Aether temples and villages, requires Aether.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1073197:collection:ad817d03eae4de9a5372",
+      "entity_id": "curseforge:minecraft-java:project:1073197",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-villages/files/5895490",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1073197\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.8\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-11-11\",\"release_date_precision\":\"date-only\",\"release_id\":\"5895490\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.21.1; loader(s): neoforge. Seven visible files checked; beta 1.21.1 Architectury API required; 1.20.1 Forge stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.8",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1073197:collection:cdc7cf5abb90d8926880",
+      "entity_id": "curseforge:minecraft-java:project:1073197",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-villages/files/5707985",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.2, 1.20.1, 1.20\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1073197\",\"game_versions\":[\"1.20.2\",\"1.20.1\",\"1.20\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.7\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-09-09\",\"release_date_precision\":\"date-only\",\"release_id\":\"5707985\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.2, 1.20.1, 1.20; loader(s): forge. Seven visible files checked; beta 1.21.1 Architectury API required; 1.20.1 Forge stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.2, 1.20.1, 1.20",
+      "mod_version": "1.0.7",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -323,6 +611,71 @@
       "observed_unix": 1798675200,
       "applicable_build": "1.20.1",
       "mod_version": "1.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1237218:collection:1b52ae9e463fbbb7fadf",
+      "entity_id": "curseforge:minecraft-java:project:1237218",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-overworld-ores/files/6950255",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1237218\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-08-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6950255\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1237218:collection:1c40a7fae950030e9205",
+      "entity_id": "curseforge:minecraft-java:project:1237218",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-overworld-ores/files/6950257",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1237218\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.0.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-08-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6950257\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1237218:collection:74af51f645a3abad101e",
+      "entity_id": "curseforge:minecraft-java:project:1237218",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-overworld-ores",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Selected exact listed files only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1237218\",\"downloads\":428423,\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds naturally generating Holystone ore variants.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1293492:collection:0469c5634da052f46075",
+      "entity_id": "curseforge:minecraft-java:project:1293492",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/age-of-wisdom-golden-cows/files/6691250",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1293492\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-06-24\",\"release_date_precision\":\"date-only\",\"release_id\":\"6691250\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Only 1.20.1 Forge exact listed file.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1293492:collection:075bf27da875f23747f3",
+      "entity_id": "curseforge:minecraft-java:project:1293492",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/age-of-wisdom-golden-cows",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only 1.20.1 Forge exact listed file.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1293492\",\"downloads\":820,\"environment\":\"Client\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Adds apple variants of cows.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -470,6 +823,97 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:1341330:collection:8b4cc29ca49334e057fa",
+      "entity_id": "curseforge:minecraft-java:project:1341330",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-addon-beyond-parity/files/7062320",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1341330\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-10-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"7062320\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Only 1.21.1 NeoForge listed target.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1341330:collection:cfaa3442bbab21b10789",
+      "entity_id": "curseforge:minecraft-java:project:1341330",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-addon-beyond-parity",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only 1.21.1 NeoForge listed target.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1341330\",\"downloads\":14559,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Decorative and utility Aether blocks and vanilla-style variants.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1373693:collection:08bbac697742124c5308",
+      "entity_id": "curseforge:minecraft-java:project:1373693",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aethersteel-in-the-aether/files/7161194",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1373693\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-10-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"7161194\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Only 1.20.1 Forge listed exact target.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1373693:collection:f294f5a3cbfa9b0067bd",
+      "entity_id": "curseforge:minecraft-java:project:1373693",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aethersteel-in-the-aether",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only 1.20.1 Forge listed exact target.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1373693\",\"downloads\":54200,\"environment\":\"Not Set\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Alters Aether Debris generation and equipment balance.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1376501:collection:20efd7597de0970fa456",
+      "entity_id": "curseforge:minecraft-java:project:1376501",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-girlfriend/files/10557709",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1376501\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"2.0.4\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-23\",\"release_date_precision\":\"date-only\",\"release_id\":\"10557709\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Public ordinary gameplay description, local/offline and provider modes; no internal model behavior verified, no credentials/guidance included.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1376501:collection:2d80146101e2477b8b22",
+      "entity_id": "curseforge:minecraft-java:project:1376501",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-girlfriend",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Public ordinary gameplay description, local/offline and provider modes; no internal model behavior verified, no credentials/guidance included.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1376501\",\"downloads\":45611,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"AI gameplay companion that chats, remembers and performs gameplay tasks.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:1376501:collection:b74633a176c865287ef5",
+      "entity_id": "curseforge:minecraft-java:project:1376501",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-girlfriend/files/10557679",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"1376501\",\"game_versions\":[\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"2.0.4\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-23\",\"release_date_precision\":\"date-only\",\"release_id\":\"10557679\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Public ordinary gameplay description, local/offline and provider modes; no internal model behavior verified, no credentials/guidance included.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "2.0.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:1377642:collection:12dc8175af97e730f9e8",
       "entity_id": "curseforge:minecraft-java:project:1377642",
       "source_id": "manual-facts-www-curseforge-com",
@@ -613,6 +1057,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:223796:collection:16375bf106e520b8e9b3",
+      "entity_id": "curseforge:minecraft-java:project:223796",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-ii",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Provider Beta latest 26.1.2-alpha.4.2 is explicit alpha, not indexed as compatible; other visible prior alpha held.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"223796\",\"downloads\":7338361,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Sequel expands dimension biomes, creatures, progression and structures.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:225635:collection:189be7db74cee36de5fb",
+      "entity_id": "curseforge:minecraft-java:project:225635",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/agricraft/files/7257465",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"225635\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"4.0.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-11-24\",\"release_date_precision\":\"date-only\",\"release_id\":\"7257465\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Twelve filtered 1.20.1 results only Forge and Fabric non-alpha; NeoForge1.20.4 is outside target.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "4.0.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:225635:collection:a6ab4bce7d8d51c3e16f",
+      "entity_id": "curseforge:minecraft-java:project:225635",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/agricraft/files/7257463",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"225635\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"4.0.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-11-24\",\"release_date_precision\":\"date-only\",\"release_id\":\"7257463\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Twelve filtered 1.20.1 results only Forge and Fabric non-alpha; NeoForge1.20.4 is outside target.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "4.0.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:225635:collection:ef42dd546f9ccaa20c22",
+      "entity_id": "curseforge:minecraft-java:project:225635",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/agricraft",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Twelve filtered 1.20.1 results only Forge and Fabric non-alpha; NeoForge1.20.4 is outside target.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"225635\",\"downloads\":34929069,\"environment\":\"Client & Server\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Crop breeding and genetics.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:228404:collection:7801b23e465f2b357105",
       "entity_id": "curseforge:minecraft-java:project:228404",
       "source_id": "manual-facts-www-curseforge-com",
@@ -639,6 +1135,84 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:233019:collection:1ba4a4ab32318ac599e0",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements/files/10547156",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"game_versions\":[\"26.4.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.5\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-12-23\",\"release_date_precision\":\"date-only\",\"release_id\":\"10547156\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.4.1; loader(s): neoforge. Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.4.1",
+      "mod_version": "0.5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019:collection:3d086f8c4a63d454300f",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"downloads\":165014517,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Mob AI workload adjustments.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019:collection:5b8550475bb1b05c727c",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements/files/9045513",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"game_versions\":[\"26.3\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.5\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-10-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"9045513\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3; loader(s): neoforge. Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3",
+      "mod_version": "0.5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019:collection:83958251b4ff8b07ce08",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements/files/5426792",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"game_versions\":[\"1.21.4\",\"1.21.3\",\"1.21.2\",\"1.21.1\",\"1.21\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-06-14\",\"release_date_precision\":\"date-only\",\"release_id\":\"5426792\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21; loader(s): neoforge. Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.4, 1.21.3, 1.21.2, 1.21.1, 1.21",
+      "mod_version": "0.5.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019:collection:b04b6018f754af811819",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements/files/7878374",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.3, 26.2, 26.1.2, 26.1.1, 26.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"game_versions\":[\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"0.5.4\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-04-05\",\"release_date_precision\":\"date-only\",\"release_id\":\"7878374\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 26.3, 26.2, 26.1.2, 26.1.1, 26.1; loader(s): neoforge. Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.3, 26.2, 26.1.2, 26.1.1, 26.1",
+      "mod_version": "0.5.4",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:233019:collection:fccf48c4d69979d074a0",
+      "entity_id": "curseforge:minecraft-java:project:233019",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements/files/4578262",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.20\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"233019\",\"game_versions\":[\"1.20.1\",\"1.20\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"0.5.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2023-06-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"4578262\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1, 1.20; loader(s): forge. Author does not promise universal performance gain; no 26.4 exact file despite filename and no 1.20.1 NeoForge.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1, 1.20",
+      "mod_version": "0.5.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:236542:collection:d50bc260d885d147288e",
       "entity_id": "curseforge:minecraft-java:project:236542",
       "source_id": "manual-facts-www-curseforge-com",
@@ -652,12 +1226,129 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:250577:collection:041b3bdc7da7679ea496",
+      "entity_id": "curseforge:minecraft-java:project:250577",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/akashic-tome",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Selected exact listed files only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"250577\",\"downloads\":106201084,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Combines documentation books into one inventory item.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:250577:collection:8c6e48a95e7301c08f22",
+      "entity_id": "curseforge:minecraft-java:project:250577",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/akashic-tome/files/7773841",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"250577\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.8-30\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2026-03-17\",\"release_date_precision\":\"date-only\",\"release_id\":\"7773841\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.8-30",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:250577:collection:fb497c68e299701e7543",
+      "entity_id": "curseforge:minecraft-java:project:250577",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/akashic-tome/files/5605501",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"250577\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\"],\"mod_version\":\"1.7-27\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-08-07\",\"release_date_precision\":\"date-only\",\"release_id\":\"5605501\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Selected exact listed files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.7-27",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:252714:collection:335c03512592cad317e5",
       "entity_id": "curseforge:minecraft-java:project:252714",
       "source_id": "manual-facts-www-curseforge-com",
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/advanced-solar-panels",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Latest visible 1.12.2 Forge 4.2.1 Dec25 2018; no target match verified.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"252714\",\"downloads\":9992695,\"environment\":\"Not Set\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"IndustrialCraft2 upgraded solar panels.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:255308:collection:03cbb89481c66d929857",
+      "entity_id": "curseforge:minecraft-java:project:255308",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether/files/7043502",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"255308\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.5.10\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-09-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"7043502\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. 1.20.1 Fabric visible beta fallback, older stable absence not exhaustive; others listed stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.5.10",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:255308:collection:06e8fb667b4afd45ac59",
+      "entity_id": "curseforge:minecraft-java:project:255308",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether/files/6800393",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"255308\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.5.2-beta.9\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-07-22\",\"release_date_precision\":\"date-only\",\"release_id\":\"6800393\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.20.1; loader(s): fabric. 1.20.1 Fabric visible beta fallback, older stable absence not exhaustive; others listed stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.5.2-beta.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:255308:collection:1415acbacf119ad0c4f5",
+      "entity_id": "curseforge:minecraft-java:project:255308",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"1.20.1 Fabric visible beta fallback, older stable absence not exhaustive; others listed stable.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"255308\",\"downloads\":84327572,\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Sky dimension survival with dungeons, ores and fantasy creatures.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:255308:collection:2d1a4e8c75bdd2dea5e5",
+      "entity_id": "curseforge:minecraft-java:project:255308",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether/files/7062820",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"255308\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.5.11\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-10-03\",\"release_date_precision\":\"date-only\",\"release_id\":\"7062820\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. 1.20.1 Fabric visible beta fallback, older stable absence not exhaustive; others listed stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.5.11",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:255308:collection:54589935994572f452dc",
+      "entity_id": "curseforge:minecraft-java:project:255308",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether/files/6134920",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"255308\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.5.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-01-28\",\"release_date_precision\":\"date-only\",\"release_id\":\"6134920\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. 1.20.1 Fabric visible beta fallback, older stable absence not exhaustive; others listed stable.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.5.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:304024:collection:5c5821b49120cc9a420d",
+      "entity_id": "curseforge:minecraft-java:project:304024",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ae2wtlib",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact slug is old 1.12.2 Forge (2019), distinct from modern Applied Energistics 2 Wireless Terminals project459929; no target compatibility asserted.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"304024\",\"downloads\":38587867,\"environment\":\"Not Set\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Library for wireless AE2 add-ons and infinite-range terminals.\"}",
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -700,6 +1391,32 @@
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:318602:collection:7844352c8da1018a53c0",
+      "entity_id": "curseforge:minecraft-java:project:318602",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-lost-content",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only exact target 1.20.1; author notes Aether1.20.1-v1.0.0 compatibility, not game tested.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"318602\",\"downloads\":32868261,\"environment\":\"Client & Server\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Restores cut and unused Aether content.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:318602:collection:821ca4706fbff4497f26",
+      "entity_id": "curseforge:minecraft-java:project:318602",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-lost-content/files/4927038",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"318602\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.2.3\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2023-12-04\",\"release_date_precision\":\"date-only\",\"release_id\":\"4927038\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Only exact target 1.20.1; author notes Aether1.20.1-v1.0.0 compatibility, not game tested.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.3",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -814,6 +1531,45 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/abyssalcraft",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Latest visible stable 1.12.2, beta June 2026 also 1.12.2; no target match verified.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"53686\",\"downloads\":24298846,\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Horror-themed dimensions and exploration.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:609977:collection:d4fc9cf73dd5f5811fe2",
+      "entity_id": "curseforge:minecraft-java:project:609977",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ae2-things-forge/files/4616683",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"609977\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.2.1\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2023-06-29\",\"release_date_precision\":\"date-only\",\"release_id\":\"4616683\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. All18 listed files checked; 1.21.1 NeoForge beta only, 1.20.1 Forge stable. No 26.x target evidenced.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.2.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:609977:collection:e85a609a0fa10a519e45",
+      "entity_id": "curseforge:minecraft-java:project:609977",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ae2-things-forge/files/5637783",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"609977\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.4.2-beta\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-08-17\",\"release_date_precision\":\"date-only\",\"release_id\":\"5637783\",\"release_type\":\"beta\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed beta for 1.21.1; loader(s): neoforge. All18 listed files checked; 1.21.1 NeoForge beta only, 1.20.1 Forge stable. No 26.x target evidenced.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.4.2-beta",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:609977:collection:f5e2773298b0e462ca81",
+      "entity_id": "curseforge:minecraft-java:project:609977",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ae2-things-forge",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"All18 listed files checked; 1.21.1 NeoForge beta only, 1.20.1 Forge stable. No 26.x target evidenced.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"609977\",\"downloads\":38082740,\"environment\":\"Not Set\",\"license\":\"MIT\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"AE2 storage cells without type limit, crystal growth chamber and advanced inscriber.\"}",
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
@@ -964,6 +1720,175 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "curseforge:minecraft-java:project:820300:collection:1795c5a3493a102363b5",
+      "entity_id": "curseforge:minecraft-java:project:820300",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aethersteel/files/5309801",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"820300\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"5.5\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-05-02\",\"release_date_precision\":\"date-only\",\"release_id\":\"5309801\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Not necessarily an Aether dimension addon; latest target 5.6 newer than sidebar 5.5; first20/86 visible. Cached counter omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "5.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:820300:collection:5418b4ce822bb5372d75",
+      "entity_id": "curseforge:minecraft-java:project:820300",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aethersteel",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Not necessarily an Aether dimension addon; latest target 5.6 newer than sidebar 5.5; first20/86 visible. Cached counter omitted.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"820300\",\"environment\":\"Not Set\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Stronger netherite-tier equipment and ore.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:820300:collection:56bb1da88e24254a049c",
+      "entity_id": "curseforge:minecraft-java:project:820300",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aethersteel/files/6287958",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.3, 1.21.2, 1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"820300\",\"game_versions\":[\"1.21.3\",\"1.21.2\",\"1.21.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"neoforge\"],\"mod_version\":\"5.6\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-03-10\",\"release_date_precision\":\"date-only\",\"release_id\":\"6287958\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.3, 1.21.2, 1.21.1; loader(s): neoforge. Not necessarily an Aether dimension addon; latest target 5.6 newer than sidebar 5.5; first20/86 visible. Cached counter omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.3, 1.21.2, 1.21.1",
+      "mod_version": "5.6",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:867237:collection:081f828338f5fb9c937f",
+      "entity_id": "curseforge:minecraft-java:project:867237",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-redux",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only 1.20.1 exact target visible.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"867237\",\"downloads\":17910350,\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Expands Aether content and improvements.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:867237:collection:39070416e6dd27d028bb",
+      "entity_id": "curseforge:minecraft-java:project:867237",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-redux/files/6596294",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"867237\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"2.0.19\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-05-29\",\"release_date_precision\":\"date-only\",\"release_id\":\"6596294\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Only 1.20.1 exact target visible.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "2.0.19",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:884860:collection:5242a8d17802bd5463b1",
+      "entity_id": "curseforge:minecraft-java:project:884860",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-enhanced-extinguishing/files/4755648",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"884860\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2023-09-17\",\"release_date_precision\":\"date-only\",\"release_id\":\"4755648\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Seven listed file records visible; selected exact targets below.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:884860:collection:7f3e49c18f3479787732",
+      "entity_id": "curseforge:minecraft-java:project:884860",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-enhanced-extinguishing/files/6244448",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"884860\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-02-27\",\"release_date_precision\":\"date-only\",\"release_id\":\"6244448\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Seven listed file records visible; selected exact targets below.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:884860:collection:9b2b97525263a89c9472",
+      "entity_id": "curseforge:minecraft-java:project:884860",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-enhanced-extinguishing/files/6040713",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"884860\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-12-31\",\"release_date_precision\":\"date-only\",\"release_id\":\"6040713\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Seven listed file records visible; selected exact targets below.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:884860:collection:fa5f36b84f570e723aeb",
+      "entity_id": "curseforge:minecraft-java:project:884860",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-enhanced-extinguishing",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Seven listed file records visible; selected exact targets below.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"884860\",\"downloads\":18593338,\"environment\":\"Not Set\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Torches and lanterns convert to extinguished variants in the Aether.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:916028:collection:62a9a7e3c818e327d24b",
+      "entity_id": "curseforge:minecraft-java:project:916028",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-emissivity",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Listed target files only.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"916028\",\"downloads\":5704946,\"environment\":\"Client\",\"license\":\"Custom License\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Emissive textures for Aether items, blocks and equipment.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:916028:collection:b1b2f0e2433987940187",
+      "entity_id": "curseforge:minecraft-java:project:916028",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-emissivity/files/4765812",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"916028\",\"game_versions\":[\"1.20.1\"],\"license\":\"Custom License\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2023-09-23\",\"release_date_precision\":\"date-only\",\"release_id\":\"4765812\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Listed target files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:916028:collection:cbfb780dbbbaea091c77",
+      "entity_id": "curseforge:minecraft-java:project:916028",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-emissivity/files/6964811",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"916028\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-09-05\",\"release_date_precision\":\"date-only\",\"release_id\":\"6964811\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): fabric. Listed target files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:916028:collection:f1da32bc45c299c2839e",
+      "entity_id": "curseforge:minecraft-java:project:916028",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-emissivity/files/6964812",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"916028\",\"game_versions\":[\"1.21.1\"],\"license\":\"Custom License\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.2\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2025-09-05\",\"release_date_precision\":\"date-only\",\"release_id\":\"6964812\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Listed target files only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "curseforge:minecraft-java:project:938917:collection:3e8967016f1dd21ae922",
       "entity_id": "curseforge:minecraft-java:project:938917",
       "source_id": "manual-facts-www-curseforge-com",
@@ -1038,6 +1963,58 @@
       "observed_unix": 1798675200,
       "applicable_build": "1.20.1, 1.20",
       "mod_version": "1.0.0-beta.49+1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:939005:collection:88f8d6ea0103ade035e3",
+      "entity_id": "curseforge:minecraft-java:project:939005",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alex-cave-addon/files/5814248",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"939005\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\",\"neoforge\"],\"mod_version\":\"5.1.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-10-15\",\"release_date_precision\":\"date-only\",\"release_id\":\"5814248\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge, neoforge. Only 1.20.1 exact listed file; counter cached yesterday omitted.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "5.1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:939005:collection:d4a6d079f93faedeb527",
+      "entity_id": "curseforge:minecraft-java:project:939005",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/alex-cave-addon",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Only 1.20.1 exact listed file; counter cached yesterday omitted.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"939005\",\"environment\":\"Client & Server\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Configurable mob and utility changes for Alex's Caves.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:961108:collection:c514fdb96f3179f78959",
+      "entity_id": "curseforge:minecraft-java:project:961108",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-delight/files/5029396",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"curseforge_project_id\":\"961108\",\"game_versions\":[\"1.20.1\"],\"license\":\"All Rights Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.0\",\"observed_at\":\"2026-12-31\",\"release_date\":\"2024-01-13\",\"release_date_precision\":\"date-only\",\"release_id\":\"5029396\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Latest visible Jan13 2024, only 1.20.1 Forge exact target.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "curseforge:minecraft-java:project:961108:collection:ca2ed72c9cbd1b5c1657",
+      "entity_id": "curseforge:minecraft-java:project:961108",
+      "source_id": "manual-facts-www-curseforge-com",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/aether-delight",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Latest visible Jan13 2024, only 1.20.1 Forge exact target.\",\"completeness\":\"partial\",\"curseforge_project_id\":\"961108\",\"downloads\":7598764,\"environment\":\"Not Set\",\"license\":\"All Rights Reserved\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"review_count\":null,\"source_scope\":\"Individually reviewed official public CurseForge project and selected exact file facts. Partial visible listing coverage, no bulk provider ingestion, download, runtime test or benchmark. Provider download count is not a user rating.\",\"summary\":\"Farmer's Delight recipes, food and knives using Aether materials.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
