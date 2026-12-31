@@ -168,6 +168,12 @@
       "name": "JourneyMap"
     },
     {
+      "id": "modrinth:project:mOgUt4GM",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Mod Menu"
+    },
+    {
       "id": "modrinth:project:o0kOtaIS",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -2416,6 +2422,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.4.1",
       "mod_version": "26.4.1-6.0.13+neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:mOgUt4GM:collection:75df71e085b229dc950a",
+      "entity_id": "modrinth:project:mOgUt4GM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Rs4sM3lN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"26.4, 26.4.1\",\"category\":\"Inventory / management interface\",\"caveat\":\"No public changelog on version endpoint; no specific fix or runtime compatibility inferred.\",\"completeness\":\"partial\",\"game_versions\":[\"26.4\",\"26.4.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\",\"quilt\"],\"mod_version\":\"22.0.0\",\"modrinth_project_id\":\"mOgUt4GM\",\"observed_at\":\"2026-12-31\",\"public_rating\":null,\"public_version_url\":\"https://modrinth.com/mod/modmenu/version/Rs4sM3lN\",\"release_date\":\"2026-12-31T04:16:49.476332Z\",\"release_date_precision\":\"exact UTC\",\"release_id\":\"Rs4sM3lN\",\"release_type\":\"release\",\"review_count\":null,\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Stable client-side Mod Menu version 22.0.0, exact Fabric and Quilt 26.4/26.4.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "26.4, 26.4.1",
+      "mod_version": "22.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:mOgUt4GM:collection:7a76b2d8bdc26c8e5f7c",
+      "entity_id": "modrinth:project:mOgUt4GM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/project/mOgUt4GM",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Inventory / management interface\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":174156629,\"license\":\"MIT\",\"modrinth_project_id\":\"mOgUt4GM\",\"observed_at\":\"2026-12-31\",\"public_project_url\":\"https://modrinth.com/mod/modmenu\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed public original project/file facts; source release metadata only, no independent game test.\",\"summary\":\"Adds a menu for viewing installed mods.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
