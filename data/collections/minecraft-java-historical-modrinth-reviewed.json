@@ -332,6 +332,12 @@
       "name": "Totem is all"
     },
     {
+      "id": "modrinth:project:2aBDweGI",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Tools n Weapons"
+    },
+    {
       "id": "modrinth:project:2boSKiaE",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -584,6 +590,18 @@
       "name": "Do a Barrel Roll"
     },
     {
+      "id": "modrinth:project:6LTD3fWC",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Weapons"
+    },
+    {
+      "id": "modrinth:project:6QkgNmAj",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Arms Race Reborn"
+    },
+    {
       "id": "modrinth:project:6cEnKtmZ",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -626,6 +644,12 @@
       "name": "Mowzie's Cataclysm"
     },
     {
+      "id": "modrinth:project:7qOxePw2",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Oppenheimered"
+    },
+    {
       "id": "modrinth:project:7tG215v7",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -648,6 +672,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Yes Steve Model"
+    },
+    {
+      "id": "modrinth:project:8Ay0NgdD",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "One Piece Devil Fruits | Totem CIT"
     },
     {
       "id": "modrinth:project:8VB25q6g",
@@ -1058,6 +1088,12 @@
       "name": "Pipez Optimizer"
     },
     {
+      "id": "modrinth:project:HVjHFmDU",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "JustTimm's Lightsaber Workshop"
+    },
+    {
       "id": "modrinth:project:HVnmMxH1",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1110,6 +1146,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Inmis"
+    },
+    {
+      "id": "modrinth:project:I4n2u9ai",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Weapons pack rp"
     },
     {
       "id": "modrinth:project:IH47Cs5W",
@@ -1376,6 +1418,12 @@
       "name": "QuickStack"
     },
     {
+      "id": "modrinth:project:NfNRq27B",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Finn Scarlet Sword"
+    },
+    {
       "id": "modrinth:project:NkGaQMDA",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1518,6 +1566,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Quick Stack Inventory"
+    },
+    {
+      "id": "modrinth:project:QHB4kBBS",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Touhou Little Maid: Spell"
     },
     {
       "id": "modrinth:project:QHce5PbN",
@@ -1676,6 +1730,12 @@
       "name": "Carpet"
     },
     {
+      "id": "modrinth:project:TZT5uzVb",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "The Ancient Greatsword"
+    },
+    {
       "id": "modrinth:project:The3aFE5",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1796,6 +1856,12 @@
       "name": "Quest Items"
     },
     {
+      "id": "modrinth:project:X3UfPprl",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Arms Race"
+    },
+    {
       "id": "modrinth:project:X4sUmv4N",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1868,6 +1934,12 @@
       "name": "Iris Shaders"
     },
     {
+      "id": "modrinth:project:YSGTipzW",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Fantasy Weaponry"
+    },
+    {
       "id": "modrinth:project:Yr4sE2HE",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -1878,6 +1950,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Proximity Crafting"
+    },
+    {
+      "id": "modrinth:project:ZJOurrcG",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "LegendSmith"
     },
     {
       "id": "modrinth:project:ZZlLIcJY",
@@ -1896,6 +1974,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Packed Up (Backpacks)"
+    },
+    {
+      "id": "modrinth:project:ZcYPIdaM",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "thouhou chatty maids"
     },
     {
       "id": "modrinth:project:Zdp9LMYf",
@@ -2066,6 +2150,12 @@
       "name": "Simple Storage Network"
     },
     {
+      "id": "modrinth:project:cYMFDZ0A",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Create: Mass Munitions"
+    },
+    {
       "id": "modrinth:project:csg2BIgk",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -2130,6 +2220,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Bows to Magic Staves CIT"
+    },
+    {
+      "id": "modrinth:project:dxKDOy0X",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Police NPC"
     },
     {
       "id": "modrinth:project:eaEY6D9a",
@@ -2330,6 +2426,12 @@
       "name": "LazyDFU"
     },
     {
+      "id": "modrinth:project:iEwt8nJR",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "UMU Little Maid"
+    },
+    {
       "id": "modrinth:project:iM50gcBD",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -2406,6 +2508,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Spider Overhaul"
+    },
+    {
+      "id": "modrinth:project:jROIL51o",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "MTW's Pirates CIT Pack"
     },
     {
       "id": "modrinth:project:jURjbCaq",
@@ -2520,6 +2628,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "MineFortress"
+    },
+    {
+      "id": "modrinth:project:lkRQJUTl",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Onepiece CIT Totem Pack"
     },
     {
       "id": "modrinth:project:lxR8qB7G",
@@ -2786,6 +2900,12 @@
       "name": "Jewelry (RPG Series)"
     },
     {
+      "id": "modrinth:project:sOO2VWSm",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Touhou Little Maid: Tasks Addon (Orihime)"
+    },
+    {
       "id": "modrinth:project:sbJh4AZw",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -2930,6 +3050,12 @@
       "name": "Jaden's Nether Expansion"
     },
     {
+      "id": "modrinth:project:vBzuFrvu",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "DOOM Custom Items"
+    },
+    {
       "id": "modrinth:project:vRO5Udz3",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -3002,6 +3128,12 @@
       "name": "Storage Labels"
     },
     {
+      "id": "modrinth:project:x70SGc9M",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Artifacts 3D"
+    },
+    {
       "id": "modrinth:project:xO4qs4xy",
       "game_id": "minecraft-java",
       "kind": "mod",
@@ -3012,6 +3144,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Cravings!"
+    },
+    {
+      "id": "modrinth:project:y1fRuqOt",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "TLM:Maid-Survival"
     },
     {
       "id": "modrinth:project:y9vDr4Th",
@@ -3090,6 +3228,12 @@
       "game_id": "minecraft-java",
       "kind": "mod",
       "name": "Prettier Cows"
+    },
+    {
+      "id": "modrinth:project:zcKIrnXr",
+      "game_id": "minecraft-java",
+      "kind": "mod",
+      "name": "Wind Earth Dagger"
     },
     {
       "id": "modrinth:project:zihaHIdn",
@@ -7753,6 +7897,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:2aBDweGI:collection:034f166c24f6f392b459",
+      "entity_id": "modrinth:project:2aBDweGI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/fd0dltow",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.0.1-1.21.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/createtools-n-weapons/version/fd0dltow\",\"release_date\":\"2026-01-09T16:55:41.182189Z\",\"release_id\":\"fd0dltow\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact listed 1.21.1 NeoForge and 1.20.1 Forge/Fabric builds, no runtime compatibility verification.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.0.1-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2aBDweGI:collection:3693e097c5e391ec0881",
+      "entity_id": "modrinth:project:2aBDweGI",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/createtools-n-weapons",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact listed 1.21.1 NeoForge and 1.20.1 Forge/Fabric builds, no runtime compatibility verification.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":47334,\"followers\":42,\"license\":\"MIT\",\"modrinth_project_id\":\"2aBDweGI\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Brassburg/create-tools-n-weapons\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Create addon supplies additional fictional in-game tools and equipment.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2aBDweGI:collection:58ff9b87ffe026d3db7d",
+      "entity_id": "modrinth:project:2aBDweGI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/rSchgTag",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.1-1.20.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/createtools-n-weapons/version/rSchgTag\",\"release_date\":\"2025-03-31T21:23:25.162080Z\",\"release_id\":\"rSchgTag\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact listed 1.21.1 NeoForge and 1.20.1 Forge/Fabric builds, no runtime compatibility verification.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.1-1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:2aBDweGI:collection:f9af371b07a8d0be9059",
+      "entity_id": "modrinth:project:2aBDweGI",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/WjIYFkRr",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0.1-1.20.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/createtools-n-weapons/version/WjIYFkRr\",\"release_date\":\"2025-03-26T19:59:53.109313Z\",\"release_id\":\"WjIYFkRr\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Exact listed 1.21.1 NeoForge and 1.20.1 Forge/Fabric builds, no runtime compatibility verification.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.1-1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:2boSKiaE:collection:2a3030a1a980fb74daf0",
       "entity_id": "modrinth:project:2boSKiaE",
       "source_id": "manual-facts-api-modrinth-com",
@@ -10457,6 +10653,58 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:6LTD3fWC:collection:13bb4a2a67fd02f5ac1a",
+      "entity_id": "modrinth:project:6LTD3fWC",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/NrYRGZbN",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.19+\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/weapons/version/NrYRGZbN\",\"release_date\":\"2025-07-12T10:15:27.111056Z\",\"release_id\":\"NrYRGZbN\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1; loader(s): minecraft. Only exact declared versions; no 26.x claim.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1",
+      "mod_version": "1.19+",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6LTD3fWC:collection:9d3d1253999ff96f5fdc",
+      "entity_id": "modrinth:project:6LTD3fWC",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/weapons",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Only exact declared versions; no 26.x claim.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":7510,\"followers\":46,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"6LTD3fWC\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Renaming fictional game items changes appearance only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6QkgNmAj:collection:15821c47aabb1cd04924",
+      "entity_id": "modrinth:project:6QkgNmAj",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-arms-race-reborn",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact declared Forge builds, no runtime evaluation.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":24379,\"followers\":13,\"license\":\"MIT\",\"modrinth_project_id\":\"6QkgNmAj\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/asdf-hash/CreateArmsRace-moreguns\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Minecraft Create and TACZ fictional gameplay integration.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:6QkgNmAj:collection:55e36efaf4f6355ba021",
+      "entity_id": "modrinth:project:6QkgNmAj",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/y1cDRwEE",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.2.0\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/create-arms-race-reborn/version/y1cDRwEE\",\"release_date\":\"2025-12-22T23:55:48.693961Z\",\"release_id\":\"y1cDRwEE\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6; loader(s): forge. Exact declared Forge builds, no runtime evaluation.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6",
+      "mod_version": "1.2.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:6cEnKtmZ:collection:2c7ee0bca3f711bb411a",
       "entity_id": "modrinth:project:6cEnKtmZ",
       "source_id": "manual-facts-api-modrinth-com",
@@ -10886,6 +11134,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:7qOxePw2:collection:01b1acc9ae05fa5e8ebc",
+      "entity_id": "modrinth:project:7qOxePw2",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/WEGRWbrc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.5\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/create-oppenheimered/version/WEGRWbrc\",\"release_date\":\"2024-12-28T08:57:03.461735Z\",\"release_id\":\"WEGRWbrc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact Forge 1.20.1 only, no runtime evaluation.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.5",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:7qOxePw2:collection:2a2970a10c18a0dd632b",
+      "entity_id": "modrinth:project:7qOxePw2",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-oppenheimered",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact Forge 1.20.1 only, no runtime evaluation.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":306878,\"followers\":107,\"license\":\"MIT\",\"modrinth_project_id\":\"7qOxePw2\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/FrozenHydrant/create-oppenheimered\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Minecraft Create and Alex's Caves crafting compatibility.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:7tG215v7:collection:1b1614814af61092ee94",
       "entity_id": "modrinth:project:7tG215v7",
       "source_id": "manual-facts-api-modrinth-com",
@@ -11129,6 +11403,45 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.1.2",
       "mod_version": "2.6.5-neoforge+mc26.1-hotfix",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:8Ay0NgdD:collection:17a7cba808c3c2587648",
+      "entity_id": "modrinth:project:8Ay0NgdD",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/VYBgPUiG",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.2\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/one-piece-devil-fruits-totem-cit/version/VYBgPUiG\",\"release_date\":\"2026-03-31T01:17:43.287925Z\",\"release_id\":\"VYBgPUiG\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1; loader(s): minecraft. Exact listed stable 1.20.1 and 1.21.1 only among targets. Author requires OptiFine or CIT Resewn below 1.21.5. No runtime proof or asset reuse inferred.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21, 1.21.1",
+      "mod_version": "1.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:8Ay0NgdD:collection:7bf2a0e5abf5fb4887bd",
+      "entity_id": "modrinth:project:8Ay0NgdD",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/one-piece-devil-fruits-totem-cit",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Exact listed stable 1.20.1 and 1.21.1 only among targets. Author requires OptiFine or CIT Resewn below 1.21.5. No runtime proof or asset reuse inferred.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":5190,\"followers\":2,\"license\":\"CC-BY-NC-4.0\",\"modrinth_project_id\":\"8Ay0NgdD\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Renamed Totem of Undying items receive fictional One Piece fruit appearances.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:8Ay0NgdD:collection:96ff6671142a1c400297",
+      "entity_id": "modrinth:project:8Ay0NgdD",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/2qpVPqQd",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.2\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/one-piece-devil-fruits-totem-cit/version/2qpVPqQd\",\"release_date\":\"2026-03-31T01:18:06.106548Z\",\"release_id\":\"2qpVPqQd\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1; loader(s): minecraft. Exact listed stable 1.20.1 and 1.21.1 only among targets. Author requires OptiFine or CIT Resewn below 1.21.5. No runtime proof or asset reuse inferred.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20, 1.20.1",
+      "mod_version": "1.2",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -15826,6 +16139,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:HVjHFmDU:collection:ae98ee8043fdcf44cf90",
+      "entity_id": "modrinth:project:HVjHFmDU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/5u6qYhMk",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 25w41a, 25w42a\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.4\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.10\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"25w41a\",\"25w42a\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"2.6.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/justtimms-lightsaber-workshop/version/5u6qYhMk\",\"release_date\":\"2025-10-16T15:01:54.466058Z\",\"release_id\":\"5u6qYhMk\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 25w41a, 25w42a; loader(s): minecraft. Author describes OptiFine CIT for 1.20.2–1.21.4 and vanilla CIT from 1.21.5; verify exact release. All Rights Reserved; no asset reuse or download performed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 25w41a, 25w42a",
+      "mod_version": "2.6.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:HVjHFmDU:collection:b3b00083c0fe0e1ec9fb",
+      "entity_id": "modrinth:project:HVjHFmDU",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/heHnARk2",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.2\",\"1.20.4\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.10\",\"1.21.11\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"3.2.2\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/justtimms-lightsaber-workshop/version/heHnARk2\",\"release_date\":\"2026-09-15T22:28:55.381531Z\",\"release_id\":\"heHnARk2\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3; loader(s): minecraft. Author describes OptiFine CIT for 1.20.2–1.21.4 and vanilla CIT from 1.21.5; verify exact release. All Rights Reserved; no asset reuse or download performed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.2, 1.20.4, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3",
+      "mod_version": "3.2.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:HVjHFmDU:collection:db7729f4a9e4d19037c3",
+      "entity_id": "modrinth:project:HVjHFmDU",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/justtimms-lightsaber-workshop",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Author describes OptiFine CIT for 1.20.2–1.21.4 and vanilla CIT from 1.21.5; verify exact release. All Rights Reserved; no asset reuse or download performed.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":23908,\"followers\":67,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"HVjHFmDU\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Star Wars-inspired fictional lightsaber appearances.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:HVnmMxH1:collection:d1b997b2094378a4283a",
       "entity_id": "modrinth:project:HVnmMxH1",
       "source_id": "manual-facts-modrinth-com",
@@ -16134,6 +16486,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "1.21.1",
       "mod_version": "2.8.2-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:I4n2u9ai:collection:788accc7d6c56f452607",
+      "entity_id": "modrinth:project:I4n2u9ai",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/weapons-pack",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Only exact declared resourcepack versions.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":14159,\"followers\":27,\"license\":\"MIT\",\"modrinth_project_id\":\"I4n2u9ai\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Cosmetic replacement of fictional in-game equipment models.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:I4n2u9ai:collection:98b599dcac653c7a103a",
+      "entity_id": "modrinth:project:I4n2u9ai",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/nYbLCT4p",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\"],\"license\":\"MIT\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.4\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/weapons-pack/version/nYbLCT4p\",\"release_date\":\"2024-10-03T10:19:38.128611Z\",\"release_id\":\"nYbLCT4p\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4; loader(s): minecraft. Only exact declared resourcepack versions.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4",
+      "mod_version": "1.4",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -18933,6 +19311,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:NfNRq27B:collection:7834030bd921531751bf",
+      "entity_id": "modrinth:project:NfNRq27B",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/finn-scarlet-sword",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Author describes vanilla operation without mods; verify exact listed game versions. All Rights Reserved; no asset reuse or download performed.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1516,\"followers\":7,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"NfNRq27B\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adventure Time-inspired fictional Scarlet Sword appearance pack.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:NfNRq27B:collection:7bd6080372ffa065f187",
+      "entity_id": "modrinth:project:NfNRq27B",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/80JqtQ8D",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.5, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.5\",\"26.3\",\"26.2\",\"26.1.2\",\"26.1.1\",\"26.1\",\"1.21.11\",\"1.21.10\",\"1.21.9\",\"1.21.8\",\"1.21.7\",\"1.21.6\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"3.2\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/finn-scarlet-sword/version/80JqtQ8D\",\"release_date\":\"2026-12-03T01:34:54.160753Z\",\"release_id\":\"80JqtQ8D\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.5, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6; loader(s): minecraft. Author describes vanilla operation without mods; verify exact listed game versions. All Rights Reserved; no asset reuse or download performed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.5, 26.3, 26.2, 26.1.2, 26.1.1, 26.1, 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6",
+      "mod_version": "3.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:NkGaQMDA:collection:141988f72865db1feb26",
       "entity_id": "modrinth:project:NkGaQMDA",
       "source_id": "manual-facts-api-modrinth-com",
@@ -20714,6 +21118,45 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:QHB4kBBS:collection:137e67b27e7be8536734",
+      "entity_id": "modrinth:project:QHB4kBBS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/lQuRUn9U",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.1\"],\"license\":\"MIT\",\"loaders\":[\"neoforge\"],\"mod_version\":\"1.9.2-neoforge\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/touhou-little-maid-spell/version/lQuRUn9U\",\"release_date\":\"2026-11-28T17:41:29.992033Z\",\"release_id\":\"lQuRUn9U\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.1; loader(s): neoforge. Exact 1.21.1 NeoForge and 1.20.1 Forge; no 26.x.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.1",
+      "mod_version": "1.9.2-neoforge",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QHB4kBBS:collection:559c8b5d065c137a31eb",
+      "entity_id": "modrinth:project:QHB4kBBS",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/NPDEeuCc",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.9.4.2\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/touhou-little-maid-spell/version/NPDEeuCc\",\"release_date\":\"2026-12-03T14:40:39.975736Z\",\"release_id\":\"NPDEeuCc\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact 1.21.1 NeoForge and 1.20.1 Forge; no 26.x.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.9.4.2",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:QHB4kBBS:collection:d778ffeddd6656c7cbd2",
+      "entity_id": "modrinth:project:QHB4kBBS",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/touhou-little-maid-spell",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact 1.21.1 NeoForge and 1.20.1 Forge; no 26.x.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1514105,\"followers\":55,\"license\":\"MIT\",\"modrinth_project_id\":\"QHB4kBBS\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/yimeng261/Touhou-Little-Maid-Spell\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds fictional spellcasting to maid companions.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:QHce5PbN:collection:5cae8ba0197c0262c228",
       "entity_id": "modrinth:project:QHce5PbN",
       "source_id": "manual-facts-modrinth-com",
@@ -22040,6 +22483,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:TZT5uzVb:collection:26e053a0feb30bdf8085",
+      "entity_id": "modrinth:project:TZT5uzVb",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1es8JvSo",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.7, 1.21.8, 1.21.9\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21\",\"1.21.1\",\"1.21.10\",\"1.21.11\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.7\",\"1.21.8\",\"1.21.9\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"0.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/the-ancient-greatsword/version/1es8JvSo\",\"release_date\":\"2026-06-09T10:26:34.596218Z\",\"release_id\":\"1es8JvSo\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.7, 1.21.8, 1.21.9; loader(s): minecraft. Exact listed stable 1.21.1 only among targets; author requires OptiFine or CIT Resewn and restricts redistribution. No runtime proof or assets copied.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.7, 1.21.8, 1.21.9",
+      "mod_version": "0.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:TZT5uzVb:collection:b8b9a82ee75395f1535d",
+      "entity_id": "modrinth:project:TZT5uzVb",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/the-ancient-greatsword",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Exact listed stable 1.21.1 only among targets; author requires OptiFine or CIT Resewn and restricts redistribution. No runtime proof or assets copied.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":142,\"followers\":0,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"TZT5uzVb\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds a fictional RPG-themed 3D item appearance.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:The3aFE5:collection:8789dab2ede535e6f7e5",
       "entity_id": "modrinth:project:The3aFE5",
       "source_id": "manual-facts-modrinth-com",
@@ -23145,6 +23614,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:X3UfPprl:collection:9c1d8d17df5d14159c53",
+      "entity_id": "modrinth:project:X3UfPprl",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-arms-race",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact Forge 1.20.1 metadata; no runtime evaluation.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":88033,\"followers\":61,\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"X3UfPprl\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/ArsenicPurple/CreateArmsRace\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Minecraft Create compatibility with the Timeless and Classics Zero fictional gameplay mod.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:X3UfPprl:collection:e35f36ce8033e7c5b759",
+      "entity_id": "modrinth:project:X3UfPprl",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/Mg3hSxRC",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"GPL-3.0-only\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/create-arms-race/version/Mg3hSxRC\",\"release_date\":\"2024-10-19T07:31:23.551253Z\",\"release_id\":\"Mg3hSxRC\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact Forge 1.20.1 metadata; no runtime evaluation.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:X4sUmv4N:collection:105810697f0b00f7f695",
       "entity_id": "modrinth:project:X4sUmv4N",
       "source_id": "manual-facts-api-modrinth-com",
@@ -23717,6 +24212,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:YSGTipzW:collection:771ce8060360cfdf32a1",
+      "entity_id": "modrinth:project:YSGTipzW",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/fantasy-weaponry",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Cosmetic resourcepack, not a gameplay mod. All Rights Reserved; no asset reuse or download performed.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":3080,\"followers\":8,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"YSGTipzW\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Fantasy-themed visual redesign of Minecraft equipment.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:YSGTipzW:collection:9e26dad578de6ad9763f",
+      "entity_id": "modrinth:project:YSGTipzW",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/K5NE5wOO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.2, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 1.20.3, 1.20.4, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14potato, 24w14a, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.5, 1.20.6, 24w18a, 24w19a, 24w19b, 24w20a, 1.21, 1.21.1, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 1.21.2-pre1, 1.21.2-pre2, 1.21.2, 1.21.3, 24w44a, 24w45a, 24w46a, 1.21.4, 1.21.5, 1.21.11, 1.21.10, 1.21.8, 1.21.9, 1.21.7, 1.21.6, 26.1.2, 26.1.1, 26.1, 26.2, 26.3, 1.20, 1.20.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.2\",\"23w42a\",\"23w43a\",\"23w43b\",\"23w44a\",\"23w45a\",\"23w46a\",\"1.20.3\",\"1.20.4\",\"24w03a\",\"24w03b\",\"24w04a\",\"24w05a\",\"24w05b\",\"24w06a\",\"24w07a\",\"24w09a\",\"24w10a\",\"24w11a\",\"24w12a\",\"24w13a\",\"24w14potato\",\"24w14a\",\"1.20.5-pre1\",\"1.20.5-pre2\",\"1.20.5-pre3\",\"1.20.5\",\"1.20.6\",\"24w18a\",\"24w19a\",\"24w19b\",\"24w20a\",\"1.21\",\"1.21.1\",\"24w33a\",\"24w34a\",\"24w35a\",\"24w36a\",\"24w37a\",\"24w38a\",\"24w39a\",\"24w40a\",\"1.21.2-pre1\",\"1.21.2-pre2\",\"1.21.2\",\"1.21.3\",\"24w44a\",\"24w45a\",\"24w46a\",\"1.21.4\",\"1.21.5\",\"1.21.11\",\"1.21.10\",\"1.21.8\",\"1.21.9\",\"1.21.7\",\"1.21.6\",\"26.1.2\",\"26.1.1\",\"26.1\",\"26.2\",\"26.3\",\"1.20\",\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"v3.3\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/fantasy-weaponry/version/K5NE5wOO\",\"release_date\":\"2026-11-21T14:09:38.149873Z\",\"release_id\":\"K5NE5wOO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.2, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 1.20.3, 1.20.4, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14potato, 24w14a, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.5, 1.20.6, 24w18a, 24w19a, 24w19b, 24w20a, 1.21, 1.21.1, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 1.21.2-pre1, 1.21.2-pre2, 1.21.2, 1.21.3, 24w44a, 24w45a, 24w46a, 1.21.4, 1.21.5, 1.21.11, 1.21.10, 1.21.8, 1.21.9, 1.21.7, 1.21.6, 26.1.2, 26.1.1, 26.1, 26.2, 26.3, 1.20, 1.20.1; loader(s): minecraft. Cosmetic resourcepack, not a gameplay mod. All Rights Reserved; no asset reuse or download performed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.2, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 1.20.3, 1.20.4, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14potato, 24w14a, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.5, 1.20.6, 24w18a, 24w19a, 24w19b, 24w20a, 1.21, 1.21.1, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 1.21.2-pre1, 1.21.2-pre2, 1.21.2, 1.21.3, 24w44a, 24w45a, 24w46a, 1.21.4, 1.21.5, 1.21.11, 1.21.10, 1.21.8, 1.21.9, 1.21.7, 1.21.6, 26.1.2, 26.1.1, 26.1, 26.2, 26.3, 1.20, 1.20.1",
+      "mod_version": "v3.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:Yr4sE2HE:collection:1fa1ea1f06ffb795a5b1",
       "entity_id": "modrinth:project:Yr4sE2HE",
       "source_id": "manual-facts-modrinth-com",
@@ -23763,6 +24284,32 @@
       "predicate": "collection_summary",
       "value": "{\"category\":\"Inventory & crafting\",\"caveat\":\"Forge legacy only per published listing; requires client/server. No runtime validation or ratings.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1013,\"followers\":3,\"license\":\"GPL-3.0-only\",\"modrinth_project_id\":\"ZFhd1VFL\",\"observed_at\":\"2026-12-30\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Maeiro/Proximity-Crafting\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Special crafting table consumes ingredients from nearby containers and compatible backpack/storage inventories.\"}",
       "observed_unix": 1798588800,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZJOurrcG:collection:d8a3a5d03be554915978",
+      "entity_id": "modrinth:project:ZJOurrcG",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/K5gVxgSs",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.10, 1.10.1, 1.10.2, 1.11, 1.11.1, 1.11.2, 1.12, 1.12.1, 1.12.2, 1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.2-pre1, 1.20.3, 1.20.4, 1.20.5, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.2-pre1, 1.21.2-pre2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.6.1, 1.6.2, 1.6.4, 1.7.10, 1.7.2, 1.7.3, 1.7.4, 1.7.5, 1.7.6, 1.7.7, 1.7.8, 1.7.9, 1.8, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.8.7, 1.8.8, 1.8.9, 1.9, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 22w42a, 22w43a, 22w44a, 23w14a, 23w16a, 23w31a, 23w32a, 23w33a, 23w35a, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14a, 24w14potato, 24w18a, 24w19a, 24w19b, 24w20a, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 24w44a, 24w45a, 24w46a, 26.1, 26.1.1, 26.1.2, 26.2\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.10\",\"1.10.1\",\"1.10.2\",\"1.11\",\"1.11.1\",\"1.11.2\",\"1.12\",\"1.12.1\",\"1.12.2\",\"1.13\",\"1.13.1\",\"1.13.2\",\"1.14\",\"1.14.1\",\"1.14.2\",\"1.14.3\",\"1.14.4\",\"1.15\",\"1.15.1\",\"1.15.2\",\"1.16\",\"1.16.1\",\"1.16.2\",\"1.16.3\",\"1.16.4\",\"1.16.5\",\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.2-pre1\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.5-pre1\",\"1.20.5-pre2\",\"1.20.5-pre3\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.10\",\"1.21.11\",\"1.21.2\",\"1.21.2-pre1\",\"1.21.2-pre2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"1.6.1\",\"1.6.2\",\"1.6.4\",\"1.7.10\",\"1.7.2\",\"1.7.3\",\"1.7.4\",\"1.7.5\",\"1.7.6\",\"1.7.7\",\"1.7.8\",\"1.7.9\",\"1.8\",\"1.8.1\",\"1.8.2\",\"1.8.3\",\"1.8.4\",\"1.8.5\",\"1.8.6\",\"1.8.7\",\"1.8.8\",\"1.8.9\",\"1.9\",\"1.9.1\",\"1.9.2\",\"1.9.3\",\"1.9.4\",\"22w42a\",\"22w43a\",\"22w44a\",\"23w14a\",\"23w16a\",\"23w31a\",\"23w32a\",\"23w33a\",\"23w35a\",\"23w42a\",\"23w43a\",\"23w43b\",\"23w44a\",\"23w45a\",\"23w46a\",\"24w03a\",\"24w03b\",\"24w04a\",\"24w05a\",\"24w05b\",\"24w06a\",\"24w07a\",\"24w09a\",\"24w10a\",\"24w11a\",\"24w12a\",\"24w13a\",\"24w14a\",\"24w14potato\",\"24w18a\",\"24w19a\",\"24w19b\",\"24w20a\",\"24w33a\",\"24w34a\",\"24w35a\",\"24w36a\",\"24w37a\",\"24w38a\",\"24w39a\",\"24w40a\",\"24w44a\",\"24w45a\",\"24w46a\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.6.9\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/void-legendsmith/version/K5gVxgSs\",\"release_date\":\"2026-07-15T09:09:48.947526Z\",\"release_id\":\"K5gVxgSs\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.10, 1.10.1, 1.10.2, 1.11, 1.11.1, 1.11.2, 1.12, 1.12.1, 1.12.2, 1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.2-pre1, 1.20.3, 1.20.4, 1.20.5, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.2-pre1, 1.21.2-pre2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.6.1, 1.6.2, 1.6.4, 1.7.10, 1.7.2, 1.7.3, 1.7.4, 1.7.5, 1.7.6, 1.7.7, 1.7.8, 1.7.9, 1.8, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.8.7, 1.8.8, 1.8.9, 1.9, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 22w42a, 22w43a, 22w44a, 23w14a, 23w16a, 23w31a, 23w32a, 23w33a, 23w35a, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14a, 24w14potato, 24w18a, 24w19a, 24w19b, 24w20a, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 24w44a, 24w45a, 24w46a, 26.1, 26.1.1, 26.1.2, 26.2; loader(s): minecraft. Only declared resourcepack builds; no 26.3 or 26.4.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.10, 1.10.1, 1.10.2, 1.11, 1.11.1, 1.11.2, 1.12, 1.12.1, 1.12.2, 1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.2-pre1, 1.20.3, 1.20.4, 1.20.5, 1.20.5-pre1, 1.20.5-pre2, 1.20.5-pre3, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.2-pre1, 1.21.2-pre2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.6.1, 1.6.2, 1.6.4, 1.7.10, 1.7.2, 1.7.3, 1.7.4, 1.7.5, 1.7.6, 1.7.7, 1.7.8, 1.7.9, 1.8, 1.8.1, 1.8.2, 1.8.3, 1.8.4, 1.8.5, 1.8.6, 1.8.7, 1.8.8, 1.8.9, 1.9, 1.9.1, 1.9.2, 1.9.3, 1.9.4, 22w42a, 22w43a, 22w44a, 23w14a, 23w16a, 23w31a, 23w32a, 23w33a, 23w35a, 23w42a, 23w43a, 23w43b, 23w44a, 23w45a, 23w46a, 24w03a, 24w03b, 24w04a, 24w05a, 24w05b, 24w06a, 24w07a, 24w09a, 24w10a, 24w11a, 24w12a, 24w13a, 24w14a, 24w14potato, 24w18a, 24w19a, 24w19b, 24w20a, 24w33a, 24w34a, 24w35a, 24w36a, 24w37a, 24w38a, 24w39a, 24w40a, 24w44a, 24w45a, 24w46a, 26.1, 26.1.1, 26.1.2, 26.2",
+      "mod_version": "1.6.9",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZJOurrcG:collection:fb969e2d87630bc90c92",
+      "entity_id": "modrinth:project:ZJOurrcG",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/void-legendsmith",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Only declared resourcepack builds; no 26.3 or 26.4.1.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":614,\"followers\":2,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"ZJOurrcG\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"repository\":\"https://github.com/Voidronox/LegendSmith/tree/main\",\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Cosmetic game-inspired item customization.\"}",
+      "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
       "completeness": "partial",
@@ -24753,6 +25300,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.1, 26.1.1, 26.1.2",
       "mod_version": "1.1.4-forge-mc26.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZcYPIdaM:collection:02b145fff4c138201083",
+      "entity_id": "modrinth:project:ZcYPIdaM",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/8AozdsDt",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"fabric\"],\"mod_version\":\"1.0-fabric-1.20.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/thouhou-chatty-maids/version/8AozdsDt\",\"release_date\":\"2026-07-23T14:27:46.154666Z\",\"release_id\":\"8AozdsDt\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): fabric. Exact listed Fabric1.20.1 only; no other build or loader inferred.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0-fabric-1.20.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:ZcYPIdaM:collection:bb35e4ace3991c4f7d9d",
+      "entity_id": "modrinth:project:ZcYPIdaM",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/thouhou-chatty-maids",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact listed Fabric1.20.1 only; no other build or loader inferred.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":990,\"followers\":1,\"license\":\"MIT\",\"modrinth_project_id\":\"ZcYPIdaM\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/KinFire320/touhou-chatty-maids\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds configurable in-game chat responses and task orders for Touhou Little Maid Orihime.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -26824,6 +27397,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:cYMFDZ0A:collection:764b241d235da4cba9b3",
+      "entity_id": "modrinth:project:cYMFDZ0A",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/1MRaCPuS",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\"],\"license\":\"Apache-2.0\",\"loaders\":[\"forge\"],\"mod_version\":\"1.20.1-1.0.0\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/create-mass-munitions/version/1MRaCPuS\",\"release_date\":\"2024-12-05T03:01:42.517193Z\",\"release_id\":\"1MRaCPuS\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6; loader(s): forge. Author compatibility claim, exact declared Forge releases only.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6",
+      "mod_version": "1.20.1-1.0.0",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:cYMFDZ0A:collection:7c57c8484c772c4c54db",
+      "entity_id": "modrinth:project:cYMFDZ0A",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/create-mass-munitions",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Author compatibility claim, exact declared Forge releases only.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":6141,\"followers\":18,\"license\":\"Apache-2.0\",\"modrinth_project_id\":\"cYMFDZ0A\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/MelodicCougar7/Create-Mass-Munitions\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Create compatibility with other in-game equipment mods.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:csg2BIgk:collection:439989d1c3ed9fa863e8",
       "entity_id": "modrinth:project:csg2BIgk",
       "source_id": "manual-facts-modrinth-com",
@@ -27457,6 +28056,32 @@
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:dxKDOy0X:collection:723d8f4456cbfd0afa0b",
+      "entity_id": "modrinth:project:dxKDOy0X",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/police-npc",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"Exact Forge1.20.1 metadata only, no runtime claim.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":5467,\"followers\":8,\"license\":\"MIT\",\"modrinth_project_id\":\"dxKDOy0X\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Fictional in-game NPC defenders against monsters.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:dxKDOy0X:collection:a669b1bf763a5e7ca064",
+      "entity_id": "modrinth:project:dxKDOy0X",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/bNUSHrdp",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"MIT\",\"loaders\":[\"forge\"],\"mod_version\":\"1.0.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/police-npc/version/bNUSHrdp\",\"release_date\":\"2026-06-01T22:09:26.262088Z\",\"release_id\":\"bNUSHrdp\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. Exact Forge1.20.1 metadata only, no runtime claim.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.0.1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -29476,6 +30101,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:iEwt8nJR:collection:9bbf1237398b4133a3dc",
+      "entity_id": "modrinth:project:iEwt8nJR",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/umu-little-maid",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"No eligible stable or beta version on requested exact builds, no compatibility inference.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":1852411,\"followers\":138,\"license\":\"LicenseRef-UMU-Little-Maid-License\",\"modrinth_project_id\":\"iEwt8nJR\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"repository\":\"https://github.com/Zemelua/UMU-Little-Maid\",\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Companion mod based on LittleMaidMob.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:iM50gcBD:collection:7bba2bee63e0fa2aa96f",
       "entity_id": "modrinth:project:iM50gcBD",
       "source_id": "manual-facts-modrinth-com",
@@ -30525,6 +31163,45 @@
       "observed_unix": 1798588800,
       "applicable_build": "26.3",
       "mod_version": "0.1.1-NeoForge-v26.3",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:jROIL51o:collection:3ed52e286b2020b8114e",
+      "entity_id": "modrinth:project:jROIL51o",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/mtws-pirates-cit-pack",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Exact listed stable 26.3, 26.1.2, 1.21.1 and 1.20.1; no 26.4.1 target. Author describes vanilla from 1.21.5 and CIT Resewn for older builds. Declared file loader minecraft; no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":13788,\"followers\":28,\"license\":\"CC-BY-NC-4.0\",\"modrinth_project_id\":\"jROIL51o\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Pirate-themed fictional item appearances and headwear in a vanilla-inspired visual style.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:jROIL51o:collection:6ab67de9f1a4d63db0d5",
+      "entity_id": "modrinth:project:jROIL51o",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/asFXujLO",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20, 1.20.1, 1.20.2, 1.20.4, 1.21, 1.21.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.4\",\"1.21\",\"1.21.1\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"minecraft\"],\"mod_version\":\"v1.1+1.20.x-1.21.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/mtws-pirates-cit-pack/version/asFXujLO\",\"release_date\":\"2025-04-20T21:13:16.946695Z\",\"release_id\":\"asFXujLO\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20, 1.20.1, 1.20.2, 1.20.4, 1.21, 1.21.1; loader(s): minecraft. Exact listed stable 26.3, 26.1.2, 1.21.1 and 1.20.1; no 26.4.1 target. Author describes vanilla from 1.21.5 and CIT Resewn for older builds. Declared file loader minecraft; no runtime proof.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20, 1.20.1, 1.20.2, 1.20.4, 1.21, 1.21.1",
+      "mod_version": "v1.1+1.20.x-1.21.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:jROIL51o:collection:a3e7b948bbb3c5ce6fbd",
+      "entity_id": "modrinth:project:jROIL51o",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/EIlJyo0k",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.21.10, 1.21.11, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.21.10\",\"1.21.11\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\",\"26.3\"],\"license\":\"CC-BY-NC-4.0\",\"loaders\":[\"minecraft\"],\"mod_version\":\"v1.2+1.21.5+\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/mtws-pirates-cit-pack/version/EIlJyo0k\",\"release_date\":\"2025-11-01T17:36:39.775805Z\",\"release_id\":\"EIlJyo0k\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.21.10, 1.21.11, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3; loader(s): minecraft. Exact listed stable 26.3, 26.1.2, 1.21.1 and 1.20.1; no 26.4.1 target. Author describes vanilla from 1.21.5 and CIT Resewn for older builds. Declared file loader minecraft; no runtime proof.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.21.10, 1.21.11, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2, 26.3",
+      "mod_version": "v1.2+1.21.5+",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -31747,6 +32424,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lkRQJUTl:collection:06578b0bb1414acdf141",
+      "entity_id": "modrinth:project:lkRQJUTl",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/straw-hat-crew-cit-totem-pack",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Exact listed stable 1.20.1 and 1.21.1 only among targets. Project describes OptiFine CIT requirement. Client resource pack, no runtime proof.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":438,\"followers\":2,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"lkRQJUTl\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Adds alternate Totem of Undying character designs inspired by One Piece.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:lkRQJUTl:collection:c42418628005bf5d1793",
+      "entity_id": "modrinth:project:lkRQJUTl",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/KP1lb3PR",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.13\",\"1.13.1\",\"1.13.2\",\"1.14\",\"1.14.1\",\"1.14.2\",\"1.14.3\",\"1.14.4\",\"1.15\",\"1.15.1\",\"1.15.2\",\"1.16\",\"1.16.1\",\"1.16.2\",\"1.16.3\",\"1.16.4\",\"1.16.5\",\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/straw-hat-crew-cit-totem-pack/version/KP1lb3PR\",\"release_date\":\"2025-08-21T13:22:13.634467Z\",\"release_id\":\"KP1lb3PR\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8; loader(s): minecraft. Exact listed stable 1.20.1 and 1.21.1 only among targets. Project describes OptiFine CIT requirement. Client resource pack, no runtime proof.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8",
+      "mod_version": "1",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -35027,6 +35730,19 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:sOO2VWSm:collection:1db6065a6e881ab4d5f6",
+      "entity_id": "modrinth:project:sOO2VWSm",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/touhou-little-maid-addon-fabric",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"No stable or beta release on requested targets. Sole listed 1.20.1 Fabric release CkYSUQoB is alpha 1.1.0-alpha.1, excluded by release policy.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":6391,\"followers\":5,\"license\":\"MIT\",\"modrinth_project_id\":\"sOO2VWSm\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Tasks addon for the unofficial Fabric port Touhou Little Maid Orihime.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:sbJh4AZw:collection:22637f03f9100a03b167",
       "entity_id": "modrinth:project:sbJh4AZw",
       "source_id": "manual-facts-api-modrinth-com",
@@ -37003,6 +37719,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:vBzuFrvu:collection:04332016bcfc73979cbc",
+      "entity_id": "modrinth:project:vBzuFrvu",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/gTcM1yZY",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.13\",\"1.13.1\",\"1.13.2\",\"1.14\",\"1.14.1\",\"1.14.2\",\"1.14.3\",\"1.14.4\",\"1.15\",\"1.15.1\",\"1.15.2\",\"1.16\",\"1.16.1\",\"1.16.2\",\"1.16.3\",\"1.16.4\",\"1.16.5\",\"1.17\",\"1.17.1\",\"1.18\",\"1.18.1\",\"1.18.2\",\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/doom-custom-items/version/gTcM1yZY\",\"release_date\":\"2023-07-16T07:13:30.664940Z\",\"release_id\":\"gTcM1yZY\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1; loader(s): minecraft. Author describes OptiFine or CIT Resewn plus Custom Entity Models; verify requirements on exact release, not inferred loader support. All Rights Reserved; no asset reuse or download performed.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.13, 1.13.1, 1.13.2, 1.14, 1.14.1, 1.14.2, 1.14.3, 1.14.4, 1.15, 1.15.1, 1.15.2, 1.16, 1.16.1, 1.16.2, 1.16.3, 1.16.4, 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1",
+      "mod_version": "1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:vBzuFrvu:collection:df6d503df3edb6baaf46",
+      "entity_id": "modrinth:project:vBzuFrvu",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/doom-custom-items",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Author describes OptiFine or CIT Resewn plus Custom Entity Models; verify requirements on exact release, not inferred loader support. All Rights Reserved; no asset reuse or download performed.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":4932,\"followers\":13,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"vBzuFrvu\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"DOOM-inspired fictional item-model appearance pack.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:vRO5Udz3:collection:b11077c01856d98a71df",
       "entity_id": "modrinth:project:vRO5Udz3",
       "source_id": "manual-facts-api-modrinth-com",
@@ -37822,6 +38564,32 @@
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
     {
+      "id": "modrinth:project:x70SGc9M:collection:01c19f064fc0e33f4ab9",
+      "entity_id": "modrinth:project:x70SGc9M",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/kYgAZhY6",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2\",\"category\":\"Resource packs / item and visual compatibility\",\"completeness\":\"partial\",\"game_versions\":[\"1.19\",\"1.19.1\",\"1.19.2\",\"1.19.3\",\"1.19.4\",\"1.20\",\"1.20.1\",\"1.20.2\",\"1.20.3\",\"1.20.4\",\"1.20.5\",\"1.20.6\",\"1.21\",\"1.21.1\",\"1.21.10\",\"1.21.11\",\"1.21.2\",\"1.21.3\",\"1.21.4\",\"1.21.5\",\"1.21.6\",\"1.21.7\",\"1.21.8\",\"1.21.9\",\"26.1\",\"26.1.1\",\"26.1.2\",\"26.2\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"minecraft\"],\"mod_version\":\"1.1\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/resourcepack/artifacts-3d/version/kYgAZhY6\",\"release_date\":\"2026-09-07T17:15:25.110965Z\",\"release_id\":\"kYgAZhY6\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2; loader(s): minecraft. Resourcepack metadata only, no Fabric/Forge inference or 26.3/26.4.1.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.10, 1.21.11, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 26.1, 26.1.1, 26.1.2, 26.2",
+      "mod_version": "1.1",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:x70SGc9M:collection:864c42ed2ad7c67839a8",
+      "entity_id": "modrinth:project:x70SGc9M",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/artifacts-3d",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"Resourcepack metadata only, no Fabric/Forge inference or 26.3/26.4.1.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":2830,\"followers\":35,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"x70SGc9M\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"3D item models for Artifacts mod.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
       "id": "modrinth:project:xO4qs4xy:collection:4d5c1ee280548971627a",
       "entity_id": "modrinth:project:xO4qs4xy",
       "source_id": "manual-facts-api-modrinth-com",
@@ -37909,6 +38677,32 @@
       "observed_unix": 1798588800,
       "applicable_build": "unverified",
       "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:y1fRuqOt:collection:088c6a9d75445ed99966",
+      "entity_id": "modrinth:project:y1fRuqOt",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/mod/tlm-maid-survival",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Mods / historical review\",\"caveat\":\"All Rights Reserved; exact listed Forge1.20.1 only. Dependencies and runtime not tested.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":9342,\"followers\":5,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"y1fRuqOt\",\"observed_at\":\"2026-12-31\",\"project_type\":\"mod\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"required\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Expands maid NPC item switching, navigation, following and task-management behavior.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:y1fRuqOt:collection:13d911c04f3587e73c85",
+      "entity_id": "modrinth:project:y1fRuqOt",
+      "source_id": "manual-facts-api-modrinth-com",
+      "source_url": "https://api.modrinth.com/v2/version/VUn6jCLF",
+      "predicate": "collection_summary",
+      "value": "{\"applicable_build\":\"1.20.1\",\"category\":\"Mods / historical review\",\"completeness\":\"partial\",\"game_versions\":[\"1.20.1\"],\"license\":\"LicenseRef-All-Rights-Reserved\",\"loaders\":[\"forge\"],\"mod_version\":\"1.9.5\",\"observed_at\":\"2026-12-31\",\"public_version_url\":\"https://modrinth.com/mod/tlm-maid-survival/version/VUn6jCLF\",\"release_date\":\"2026-08-05T10:03:32.892211Z\",\"release_id\":\"VUn6jCLF\",\"release_type\":\"release\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Official listed release for 1.20.1; loader(s): forge. All Rights Reserved; exact listed Forge1.20.1 only. Dependencies and runtime not tested.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "1.20.1",
+      "mod_version": "1.9.5",
       "completeness": "partial",
       "policy_revision": "manual-reviewed-public-facts-2026-12-29"
     },
@@ -38452,6 +39246,19 @@
       "source_url": "https://modrinth.com/resourcepack/prettier-cows",
       "predicate": "collection_summary",
       "value": "{\"category\":\"Resource packs / visuals and decor\",\"caveat\":\"Needs OptiFine or Entity Texture Features plus Entity Model Features. Author notes baby cows can look incorrect with OptiFine and recommends EMF. Declared minecraft resourcepack, no inferred loader. No 26.3/26.4.1 listed.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":9467,\"followers\":49,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"zVouYurx\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Remodels cows and mooshrooms with visual variants for climates and biomes, including yak-like cows, mooblooms and calf models.\"}",
+      "observed_unix": 1798675200,
+      "applicable_build": "unverified",
+      "mod_version": "unverified",
+      "completeness": "partial",
+      "policy_revision": "manual-reviewed-public-facts-2026-12-29"
+    },
+    {
+      "id": "modrinth:project:zcKIrnXr:collection:aafaafb82a80483b17e6",
+      "entity_id": "modrinth:project:zcKIrnXr",
+      "source_id": "manual-facts-modrinth-com",
+      "source_url": "https://modrinth.com/resourcepack/wind-earth-dagger",
+      "predicate": "collection_summary",
+      "value": "{\"category\":\"Resource packs / item and visual compatibility\",\"caveat\":\"No eligible stable or beta version on requested builds, only 1.21.6–1.21.11, no inference.\",\"client_side\":\"required\",\"completeness\":\"partial\",\"downloads\":89,\"followers\":1,\"license\":\"LicenseRef-All-Rights-Reserved\",\"modrinth_project_id\":\"zcKIrnXr\",\"observed_at\":\"2026-12-31\",\"project_type\":\"resourcepack\",\"public_rating\":null,\"review_count\":null,\"server_side\":\"unsupported\",\"source_scope\":\"Individually reviewed official public Modrinth project and selected exact version metadata; historical guide candidates, no bulk provider ingestion, game test, or performance claim. Provider counters are not reviews.\",\"summary\":\"Fictional game item appearance resource pack.\"}",
       "observed_unix": 1798675200,
       "applicable_build": "unverified",
       "mod_version": "unverified",
